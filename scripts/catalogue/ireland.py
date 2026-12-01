@@ -122,7 +122,7 @@ tcd("bus", "MSc in Entrepreneurship and Innovation", "24,000", "https://www.tcd.
 tcd("bus", "MSc in Accounting and Analytics", "24,000", "https://www.tcd.ie/business/programmes/masters-programmes/msc-in-accounting-and-analytics-/fees/")
 tcd("cs", "MSc in Computer Science (Intelligent Systems)", None, "https://www.tcd.ie/scss/courses/postgraduate/computer-science/application-requirements/",
     ("في الذكاء الاصطناعي وتعلم الآلة؛ يُشترط تقدير 2.1 في الحاسب أو تخصص قريب جداً", "AI and machine learning; requires a 2.1 honours degree in computing or a strongly related discipline"),
-    ("لدفعة 2026/2027 فتح التقديم 1 نوفمبر 2025 وأُغلق 30 يونيو 2026 (مواعيد 2027 للتحقق)", "For 2026/2027 applications opened on 1 November 2025 and closed on 30 June 2026 (2027 dates to verify)"))
+    ("لدفعة سبتمبر 2027: آخر موعد 30 يونيو 2027، وقد تمتلئ المقاعد قبل ذلك", "September 2027 intake: closing date 30 June 2027; places may fill before the deadline"))
 
 # University of Galway
 GAL_FEES = "https://universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
