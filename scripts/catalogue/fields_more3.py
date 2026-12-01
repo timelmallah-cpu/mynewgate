@@ -97,7 +97,7 @@ ba("lt", "Physiotherapy", "Lithuanian University of Health Sciences (LSMU)", "Ka
    ("4 سنوات (240 ساعة معتمدة)", "4 years (240 credits)"),
    ("4,201 يورو سنوياً", "€4,201 a year"),
    ("رسوم طلب 150 يورو غير مستردة", "€150 non-refundable application fee"),
-   ("30 يوليو 2026 (دورة 2026)؛ بوابة التقديم تفتح 1 نوفمبر 2026 لدفعة 2027 (الموعد للتحقق)", "30 July 2026 (2026 cycle); the portal opens on 1 November 2026 for 2027 (deadline to verify)"),
+   ("لدفعة 2027: التقديم الإلكتروني من 1 نوفمبر 2026 حتى 6 يوليو 2027 (بعده فقط إذا بقيت أماكن)", "2027 entry: online applications 1 November 2026 - 6 July 2027 (later only if places remain)"),
    ("مستوى B1 على الأقل", "At least B1"),
    ("علاج طبيعي في أكبر مستشفى جامعي في دول البلطيق؛ خطاب دافع وقد تُطلب مقابلة أونلاين ومعادلة الشهادة من SKVC", "Physiotherapy at the largest clinical hospital in the Baltics; motivation letter, possibly an online interview and SKVC recognition"),
    ("التقديم على apply.lsmuni.lt ورفع المستندات، ثم تصريح الإقامة المؤقتة", "Apply on apply.lsmuni.lt and upload documents, then the temporary residence permit"),

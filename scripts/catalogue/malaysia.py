@@ -86,8 +86,8 @@ for field, name, usd, other in [
 UTM = "Universiti Teknologi Malaysia (UTM)"
 UTM_DUR = ("3 فصول دراسية (سنة ونصف تقريباً؛ فصلان في السنة)", "3 semesters (about 1.5 years; two semesters a year)")
 UTM_ADM = ("بكالوريوس في مجال مناسب حسب شروط البرنامج", "A bachelor's in a suitable field per the programme's conditions")
-UTM_DL = ("مواعيد دفعة فبراير 2027 لم تُنشر بعد؛ في الدورة الماضية كان التقديم للطلاب الدوليين لدفعة فبراير 2026 من 1 نوفمبر حتى 31 ديسمبر 2025، ولدفعة سبتمبر 2026 من 1 أبريل حتى 31 يوليو 2026",
-          "February 2027 intake dates not out yet; last cycle international applications for February 2026 ran 1 November - 31 December 2025 and for September 2026 1 April - 31 July 2026")
+UTM_DL = ("دفعة فبراير 2027: التقديم للطلاب الدوليين من 1 نوفمبر حتى 31 ديسمبر 2026؛ مواعيد دفعة سبتمبر 2027 لم تُنشر بعد",
+          "February 2027 intake: international applications 1 November - 31 December 2026; September 2027 dates not out yet")
 UTM_EN = ("IELTS أكاديمي 6.0 أو TOEFL iBT 79 (أو PBT 550)؛ من لا يستوفي المستوى يدرس برنامج إنجليزية مكثفاً في الجامعة؛ لغة التدريس الإنجليزية للطلاب الدوليين (للتحقق مع البرنامج)",
           "IELTS Academic 6.0 or TOEFL iBT 79 (or PBT 550); those below the level take an intensive English programme at the university; language of teaching English for international students (check with the programme)")
 UTM_HOW = ("التقديم أونلاين على نظام UTM-SMARt من موقع القبول؛ الطلبات بعد تاريخ الإغلاق تُحوَّل للدفعة التالية؛ الرسوم لا تشمل السكن والتأشيرة والكفالة الشخصية",
