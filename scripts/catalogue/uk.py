@@ -124,7 +124,7 @@ def nfee(gbp):
 
 
 for field, name, slug, gbp, adm, other, en in [
-    ("food", "MSc Food Production Management", "food-production-management-msc", 34800,
+    ("food", "MSc Food Production Management", "food-innovation-and-management-msc", 34800,
      ("بكالوريوس بتقدير 2:2 أو أعلى في العلوم الطبيعية أو التطبيقية أو الهندسة (كيميائية أو زراعية أو هندسة أغذية مثلاً)", "A 2:2 or above in a natural or applied science or an engineering discipline (e.g. chemical, agricultural or food engineering)"),
      ("علوم الأغذية مع الإدارة في الصناعات الغذائية، بالاشتراك مع كلية الأعمال", "Food science with management for the food industry, taught with the business school"), N_EN),
     ("food", "MSc Nutritional Sciences", "nutritional-sciences-msc", 34800,
