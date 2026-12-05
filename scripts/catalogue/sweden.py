@@ -33,8 +33,8 @@ add(MA, "cs", "Master's Programme in Computer Science", "Uppsala University", "U
     EN, ("منحة Uppsala University Global Scholarship تغطي الرسوم كاملة لعدد قليل، لكن ليس المعيشة", "The Uppsala University Global Scholarship covers the full fee for a few students, but not living costs"),
     HOW, "https://www.uu.se/en/study/programme/masters-programme-computer-science.html")
 add(MA, "cs", "Master's Programme in Computer Science", "KTH Royal Institute of Technology", "Stockholm", MSC, MSC2,
-    ("342,000 كرونة سويدية للبرنامج كاملاً لغير الأوروبيين حسب صفحة رسوم البرنامج (تأكد من الرقم لدفعة 2027)", "SEK 342,000 for the whole programme for non-EU/EEA students per the programme's fee page (confirm the figure for the 2027 intake)"),
-    APPFEE, DL, EN, NP, HOW, "https://www.kth.se/en/studies/2.23106/master/computer-science/fees-communication-systems-1.909945", "https://kth.se/apply")
+    ("385,000 كرونة سويدية للبرنامج كاملاً لغير الأوروبيين حسب صفحة رسوم البرنامج (الصفحة لا تذكر الدفعة؛ تأكد من الرقم لدفعة 2027) (للتحقق)", "SEK 385,000 for the whole programme for non-EU/EEA students per the programme's fee page (the page does not name the intake; confirm the figure for the 2027 intake) (to verify)"),
+    APPFEE, DL, EN, NP, HOW, "https://www.kth.se/en/studies/master/computer-science/fees-communication-systems-1.909945", "https://kth.se/apply")
 add(MA, "bus", "Master's Programme in Data Analytics and Business Economics", "Lund University", "Lund",
     ("ماجستير (سنة واحدة)", "Master's degree (one year)"), ONE, T("150,000", "75,000"), APPFEE, DL, EN,
     ("منح Lund University Global Scholarship للمتفوقين", "Lund University Global Scholarships for high achievers"), HOW,

@@ -19,10 +19,10 @@ DL = ("الجامعة تقول إن المواعيد تختلف حسب البر�
 EN = ("حسب صفحة متطلبات اللغة الإنجليزية في الجامعة", "Per the university's English language requirements page")
 HOW = ("التقديم أونلاين على بوابة جامعة مالطا، ومكتب الطلاب الدوليين يساعد في التأشيرة والسكن بعد القبول", "Apply online on the University of Malta portal; the International Office helps with the visa and housing after an offer")
 
-ECN = "https://www.um.edu.mt/courses/overview/pmscecnftt5-2026-7-o/"
+ECN = "https://um.edu.mt/fema/economics/studyeconomics"
 add(MA, "econ", "Master of Science in Economics", "University of Malta (UM)", "Msida", MSC, SEM3,
-    ("10,800 يورو للبرنامج كاملاً لغير الأوروبيين (2026/2027)", "€10,800 for the full programme for non-EU students (2026/2027)"),
-    NP, DL, EN,
+    ("10,800 يورو للبرنامج كاملاً لغير الأوروبيين (2026/2027؛ صفحة البرنامج لم تعد منشورة، للتحقق لدفعة 2027/2028)", "€10,800 for the full programme for non-EU students (2026/2027; the course page is no longer online, to verify for 2027/2028)"),
+    NP, ("لدفعة أكتوبر 2027: آخر موعد لغير الأوروبيين الذين يحتاجون تأشيرة 1 يوليو 2027 (الساعة 14:00)، والموعد العام 21 يوليو 2027", "For October 2027 entry: non-EU applicants who need a visa apply by 1 July 2027 (14:00); the general deadline is 21 July 2027"), EN,
     ("دوام كامل وأغلبه دراسة مقررات؛ يشترط بكالوريوس تجارة أو اقتصاد بتقدير Second Class Honours أو ما يعادله، وقد تُطلب مقررات تكميلية حتى 12 ساعة معتمدة", "Full-time and mainly taught; requires a commerce or economics bachelor's with at least Second Class Honours or equivalent, and supplementary units of up to 12 ECTS may be required"),
     HOW, NP, NP, ECN, ECN)
 

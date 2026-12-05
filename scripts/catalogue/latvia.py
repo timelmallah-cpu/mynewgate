@@ -54,7 +54,7 @@ RSU = "Rīga Stradiņš University"
 RSU_ADM = ("رسوم طلب 100 يورو غير مستردة", "€100 non-refundable application fee")
 RSU_HOW = ("طلب أونلاين على موقع الجامعة، ثم دفع الرسوم خلال أسبوعين من عرض القبول", "Online application on the university website, then pay within two weeks of the offer")
 RSU_DL = ("من 1 سبتمبر 2026 حتى 1 مايو 2027 لمعظم غير الأوروبيين (1 أبريل لمواطني دول «التقييم الإضافي»)", "1 September 2026 to 1 May 2027 for most non-EU applicants (1 April for citizens of 'additional assessment' countries)")
-RSU_FEES = "https://www.rsu.lv/en/node/4941"
+RSU_FEES = "https://www.rsu.lv/en/study-here/admissions/tuition-fees-studies-english"
 RSU_WHEN = "https://www.rsu.lv/en/node/4937"
 add(BA, "med", "Medicine", RSU, "Riga", ("درجة طبيب (Medical Doctor)", "Medical Doctor"), MED6, Y("13,500"),
     ("رسوم طلب 100 يورو + رسوم تسجيل إدارية 1,800 يورو غير مستردة لطلاب الطب", "€100 application fee + €1,800 non-refundable registration administration fee for Medicine"),

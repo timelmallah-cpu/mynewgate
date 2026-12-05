@@ -124,7 +124,7 @@ def nfee(gbp):
 
 
 for field, name, slug, gbp, adm, other, en in [
-    ("food", "MSc Food Production Management", "food-production-management-msc", 34800,
+    ("food", "MSc Food Production Management", "food-innovation-and-management-msc", 34800,
      ("بكالوريوس بتقدير 2:2 أو أعلى في العلوم الطبيعية أو التطبيقية أو الهندسة (كيميائية أو زراعية أو هندسة أغذية مثلاً)", "A 2:2 or above in a natural or applied science or an engineering discipline (e.g. chemical, agricultural or food engineering)"),
      ("علوم الأغذية مع الإدارة في الصناعات الغذائية، بالاشتراك مع كلية الأعمال", "Food science with management for the food industry, taught with the business school"), N_EN),
     ("food", "MSc Nutritional Sciences", "nutritional-sciences-msc", 34800,
@@ -137,7 +137,7 @@ for field, name, slug, gbp, adm, other, en in [
      ("بكالوريوس بتقدير 2:1 في أي تخصص، ومنها الأعمال والإدارة", "A 2:1 in any discipline, including business and management"),
      ("إدارة وتسويق السياحة الدولية في كلية نوتنغهام للأعمال (الأماكن محدودة وقد يُغلق التقديم مبكراً)", "International tourism management and marketing at Nottingham University Business School (limited places; applications may close early)"),
      ("غير منشور في المصدر (صفحة البرنامج لا تذكر مستوى الإنجليزية)", "Not published in the source (the course page does not state the English level)")),
-    ("cs", "MSc Computer Science", "2026/computer-science-or-computer-science-artificial-intelligence-msc", 34800,
+    ("cs", "MSc Computer Science", "computer-science-or-computer-science-artificial-intelligence-msc", 34800,
      ("بكالوريوس بتقدير 2:1 مع اهتمام أو قدرة على البرمجة؛ ويُنظر في خريجي العلوم والهندسة بمتوسط 55% (للتحقق من صفحة البرنامج)", "A 2:1 with evidence of interest or aptitude for programming; science or engineering graduates considered with a 55% average (to verify on the course page)"),
      ("علوم الحاسب، مع مسار للذكاء الاصطناعي", "Computer science, with an artificial intelligence pathway"), N_EN),
 ]:

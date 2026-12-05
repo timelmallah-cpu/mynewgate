@@ -56,10 +56,10 @@ TAU_HOW = ("طلب أونلاين على Studyinfo.fi ثم دفع رسوم ال�
 TAU_APPLY = "https://www.tuni.fi/en/tau/masters-programmes/applying"
 add(MA, "cs", "AI-native Software - Computing Sciences and Electrical Engineering", TAU, "Tampere", MSC, MSC2, Y("12,000"), APPFEE, TAU_DL, TAU_EN,
     ("الحضور في الحرم الجامعي مطلوب", "On-campus attendance required"), TAU_HOW,
-    "https://www.tuni.fi/en/study-with-us/software-web-cloud-computing-sciences-0", TAU_APPLY)
+    "https://www.tuni.fi/en/tau/masters-programmes/ai-native-software-computing-sciences-and-electrical-engineering", TAU_APPLY)
 add(MA, "eng", "Wireless Communications and RF Systems - Computing Sciences and Electrical Engineering", TAU, "Tampere", MSCT, MSC2,
-    ("12,000 يورو سنوياً لغير الأوروبيين حسب صفحة تخصص آخر في نفس البرنامج الأم (للتحقق لهذا التخصص)", "€12,000 per year for non-EU/EEA students, per another specialisation of the same master's programme (to verify for this one)"),
-    APPFEE, TAU_DL, TAU_EN, NP, TAU_HOW, "https://www.tuni.fi/en/study-with-us/wireless-communications-and-rf-systems-electrical-engineering", TAU_APPLY)
+    ("12,000 يورو سنوياً لغير الأوروبيين (دفعة خريف 2027)", "€12,000 per year for non-EU/EEA students (autumn 2027 intake)"),
+    APPFEE, TAU_DL, TAU_EN, ("الحضور في الحرم الجامعي مطلوب؛ المنهج قيد المراجعة وقد تتغير المقررات من خريف 2027", "On-campus attendance required; the curriculum is being revised and courses may change from autumn 2027"), TAU_HOW, "https://www.tuni.fi/en/tau/masters-programmes/wireless-communications-and-rf-systems-computing-sciences-and-electrical", TAU_APPLY)
 
 # ---------- LUT University ----------
 LUT = "LUT University"
