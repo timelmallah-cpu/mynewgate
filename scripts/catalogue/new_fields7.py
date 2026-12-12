@@ -97,7 +97,7 @@ ma("de", "sci", "Master of Science in Chemistry", "Ulm University", "Ulm", MSC, 
    "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/chemistry-master/")
 
 # ======================= NATURAL SCIENCES (Hungary) =======================
-SZ_FEES = "https://u-szeged.hu/english/tuition-fees/tuitionfees"
+SZ_FEES = "https://u-szeged.hu/prospective-students/tuition-other-fees/tuition-other-fees"
 SZ_HOW = ("التقديم أونلاين على منصة DreamApply بجامعة سيجد", "Apply online on the University of Szeged's DreamApply platform")
 ma("hu", "sci", "Biology MSc", "University of Szeged", "Szeged", MSC, S4, HU("3,000"),
    ("بكالوريوس في مجال قريب؛ رسوم طلب 79 يورو", "Bachelor's in a related field; €79 application fee"),

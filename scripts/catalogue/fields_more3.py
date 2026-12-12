@@ -27,11 +27,11 @@ def ba(cc, name, uni, city, deg, dur, fee, adm, dl, en, other, how, src, apply=N
 
 
 # ---------- Netherlands: Wageningen ----------
-WUR_FEE = ("21,900 يورو سنوياً لغير الأوروبيين في 2026/2027، وتقدير الجامعة لعام 2027/2028 هو 22,500 يورو", "€21,900 a year for non-EU students in 2026/2027; the university estimates €22,500 for 2027/2028")
+WUR_FEE = ("21,900 يورو سنوياً لغير الأوروبيين في 2026/2027، و22,560 يورو في 2027/2028 حسب صفحة الرسوم (صفحة المصاريف العامة تذكر تقديراً 22,500 يورو، والمبلغ النهائي يُحدد في نهاية 2026)", "€21,900 a year for non-EU students in 2026/2027 and €22,560 in 2027/2028 according to the fee page (the general expenses page gives an estimate of €22,500; the final amount is set at the end of 2026)")
 WUR_ADM = ("فاتورة مقدمة لغير الأوروبيين بالسنة الأولى ونفقات المعيشة 12.5 شهراً والتأمين ورسوم تصريح الإقامة (254 يورو)", "Non-EU admits receive an advance invoice for the first year's tuition, 12.5 months of living costs, insurance and the residence permit fee (€254)")
 WUR_DL = ("دفعة سبتمبر: Studielink حتى 15 أبريل ورفع المستندات حتى 1 مايو؛ ولمنح الجامعة قبل 1 ديسمبر 2026", "September intake: Studielink by 15 April and documents by 1 May; for university scholarships before 1 December 2026")
 WUR_HOW = ("التسجيل في Studielink ثم رفع المستندات في بوابة جامعة فاخينينجن؛ الجامعة تطلب تصريح الإقامة بعد القبول ودفع الفاتورة", "Register in Studielink, then upload documents in the WU portal; the university applies for the residence permit after admission and payment")
-WUR_FEES = "https://www.wur.nl/en/education-programmes/master/practical-information-masters/study-expenses.htm"
+WUR_FEES = "https://www.wur.nl/en/education/master/study-expenses-masters"
 WUR_APPLY = "https://www.wur.nl/en/education/master/application-admission-masters/apply-masters-programme"
 ma("nl", "agri", "Plant Sciences (MSc)", "Wageningen University & Research", "Wageningen", MSC, Y2, WUR_FEE, WUR_ADM, WUR_DL, NP,
    ("علوم النبات وإنتاج المحاصيل؛ تخصصات منها علوم المحاصيل وزراعة الصوب وتربية النبات وأمراض النبات والحشرات", "Plant sciences and crop production; specialisations include crop science, greenhouse horticulture, plant breeding and plant pathology and entomology"),

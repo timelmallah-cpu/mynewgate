@@ -45,12 +45,12 @@ HU_HOW = ("التقديم أونلاين على بوابة الجامعة ودف
 # ======================= MASTER'S =======================
 # ---- Tourism ----
 ma("nl", "tour", "Tourism, Society and Environment (MSc)", "Wageningen University & Research", "Wageningen", MAD, Y2,
-   ("21,900 يورو سنوياً لغير الأوروبيين في 2026/2027، وتقدير الجامعة لعام 2027/2028 هو 22,500 يورو", "€21,900 a year for non-EU students in 2026/2027; the university estimates €22,500 for 2027/2028"),
+   ("21,900 يورو سنوياً لغير الأوروبيين في 2026/2027، و22,560 يورو في 2027/2028 حسب صفحة الرسوم (صفحة المصاريف العامة تذكر تقديراً 22,500 يورو، والمبلغ النهائي يُحدد في نهاية 2026)", "€21,900 a year for non-EU students in 2026/2027 and €22,560 in 2027/2028 according to the fee page (the general expenses page gives an estimate of €22,500; the final amount is set at the end of 2026)"),
    ("الجامعة ترسل لغير الأوروبيين فاتورة مقدمة بالسنة الأولى ونفقات المعيشة 12.5 شهراً والتأمين ورسوم تصريح الإقامة (254 يورو)", "Non-EU admits receive an advance invoice for the first year's tuition, 12.5 months of living costs, insurance and the residence permit fee (€254)"),
    ("15 أبريل لغير الأوروبيين (دورة 2026)؛ ولمنح التفوق يجب إكمال الطلب قبل 1 ديسمبر 2026 (للتحقق لدفعة 2027)", "15 April for non-EU applicants (2026 cycle); for the excellence scholarships the application must be complete before 1 December 2026 (to verify for 2027)"),
    ("IELTS 6.0 (والتحدث 6.0) أو TOEFL iBT 80", "IELTS 6.0 (speaking 6.0) or TOEFL iBT 80"),
    ("ماجستير سنتين عن السياحة والاستدامة والمجتمع والبيئة؛ تدريب أو مشروع استشاري ضمن البرنامج", "A two-year MSc on tourism, sustainability, society and the environment, with an internship or consultancy project"),
-   NL_HOW, "https://www.wur.nl/en/education-programmes/master/practical-information-masters/study-expenses.htm",
+   NL_HOW, "https://www.wur.nl/en/education/master/study-expenses-masters",
    "https://www.wur.nl/en/Education-Programmes/master/Scholarships.htm")
 ma("dk", "tour", "Tourism (MA)", "Aalborg University", "Aalborg", MAD, Y2,
    ("حوالي 3,582 يورو للفصل لغير الأوروبيين حسب بوابة Study in Denmark الرسمية (للتحقق من رقم 2027)", "About €3,582 per semester for non-EU students per the official Study in Denmark portal (2027 figure to verify)"),
@@ -60,7 +60,7 @@ ma("dk", "tour", "Tourism (MA)", "Aalborg University", "Aalborg", MAD, Y2,
    ("4 فصول: فصلان نظريان، ثم تدريب في جهة سياحية أو فصل في جامعة أخرى، ثم الرسالة؛ يُدرّس في آلبورج وكوبنهاجن. من سبتمبر 2027 شرط نشاط دراسي خاص للطلاب الذين يدفعون الرسوم",
     "4 semesters: two theory semesters, then an internship in a tourism organisation or a semester at another university, then the thesis; taught in Aalborg and Copenhagen. From September 2027 a study-activity requirement applies to self-paying students"),
    ("التقديم أونلاين على بوابة جامعة آلبورج، ثم تصريح الإقامة من SIRI", "Apply online on Aalborg University's portal, then the residence permit from SIRI"),
-   "https://www.en.aau.dk/education/apply/master", "https://www.en.aau.dk/education/apply/master/finance-and-fees")
+   "https://www.en.aau.dk/education/apply/master", "https://en.aau.dk/education/apply/master/finance-and-fees")
 ma("se", "tour", "Service Management, Tourism (MSc)", "Lund University", "Helsingborg", MAD, Y2,
    ("270,000 كرونة سويدية للبرنامج كاملاً (الدفعة الأولى 67,500)", "SEK 270,000 for the whole programme (first payment SEK 67,500)"),
    SE_ADM, SE_DL, SE_EN,

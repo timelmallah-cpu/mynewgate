@@ -115,10 +115,10 @@ append_master("مولدوفا", "moldova")
 
 # ============ Armenia (Yerevan State Medical University after Mkhitar Heratsi, public) ============
 AMB, AMM = [], []
-YS = "https://ysmu.am/en/?p=208319"
+YS = "https://ysmu.am/en/admission-foreign-citizens/"
 YS_APPLY = "https://ysmu.am/en/admission-foreign-citizens/"
-YS_FEE = lambda amd: (f"حوالي {e(amd, AMD)} يورو سنوياً: {amd:,} درام أرمني، والرسوم ثابتة طوال الدراسة (سنة الرسوم غير مذكورة في الصفحة؛ للتحقق)",
-                      f"About €{e(amd, AMD)} a year: AMD {amd:,}; the fee stays the same for the whole programme (the page does not name the year; to verify)")
+YS_FEE = lambda amd: (f"حوالي {e(amd, AMD)} يورو سنوياً: {amd:,} درام أرمني (2026/2027)، والرسوم ثابتة طوال الدراسة",
+                      f"About €{e(amd, AMD)} a year: AMD {amd:,} (2026/2027); the fee stays the same for the whole programme")
 YS_DL = ("في دورة 2026/2027 كان التقديم من 22 يونيو إلى 30 سبتمبر عبر fs.emis.am؛ مواعيد 2027 لم تُنشر بعد", "In the 2026/2027 cycle applications ran from 22 June 2026 - 30 September 2026 on fs.emis.am; 2027 dates are not out yet")
 YS_HOW = ("التقديم أونلاين عبر نظام fs.emis.am، والجامعة تطلب لك إذن الدخول من وزارة التعليم", "Apply online on fs.emis.am; the university requests your entry permit from the Ministry of Education")
 YS_OTHER = ("تأمين صحي إلزامي", "Compulsory medical insurance")
