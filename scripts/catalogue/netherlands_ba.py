@@ -48,13 +48,14 @@ for f, n, url in [("cs", "Artificial Intelligence", "https://www.studyinnl.org/d
 
 # ---------- University of Twente ----------
 UT = "University of Twente"
-UT_FEES = "https://www.utwente.nl/en/education/bachelor/practical-information/tuition-fees"
+UT_FEES = "https://www.utwente.nl/en/education/bachelor/tuition-fees/"
 UT_DL = ("1 مايو 2027 لغير الأوروبيين (التقديم عبر Studielink ثم Osiris)", "1 May 2027 for non-EEA applicants (Studielink, then Osiris)")
+UT_ADM = ("رسوم طلب 100 يورو غير مستردة لكل من يحمل شهادة غير هولندية، وصالحة لسنة دراسية واحدة", "€100 non-refundable application fee for everyone with a non-Dutch diploma, valid for one academic year")
 UT_OTHER = ("رسوم طلب مطلوبة؛ برامج الجامعة مقسمة إلى رسوم منخفضة ومرتفعة", "An application fee applies; programmes are split into lower and higher fee rates")
 for f, n in [("cs", "Technical Computer Science"), ("cs", "Business Information Technology"), ("cs", "Creative Technology"),
              ("eng", "Electrical Engineering"), ("eng", "Mechanical Engineering"), ("eng", "Civil Engineering"), ("eng", "Industrial Engineering and Management")]:
-    add(f, n, UT, "Enschede", Y("16,869", chk=" (فئة الرسوم المرتفعة)"), UT_DL, NP, UT_OTHER, UT_FEES)
-add("bus", "International Business Administration", UT, "Enschede", Y("12,652"), UT_DL, NP, UT_OTHER, UT_FEES)
+    add(f, n, UT, "Enschede", Y("16,869", chk=" (فئة الرسوم المرتفعة)"), UT_DL, NP, UT_OTHER, UT_FEES, adm=UT_ADM)
+add("bus", "International Business Administration", UT, "Enschede", Y("12,652"), UT_DL, NP, UT_OTHER, UT_FEES, adm=UT_ADM)
 
 # ---------- Maastricht University ----------
 UM = "Maastricht University"

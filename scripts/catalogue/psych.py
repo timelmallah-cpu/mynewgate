@@ -59,7 +59,7 @@ ma("hu", "Psychology MA", ELTE, "Budapest", ("سنتان (4 فصول دراسي�
    ("بكالوريوس في علم النفس أو مجال قريب بحد أدنى 100 ساعة معتمدة في علم النفس؛ امتحان قبول (مناقشة مقال، وتقييم الخطاب والسيرة الذاتية، وبحث مكتوب سابق)؛ تخصصان: علم النفس الإكلينيكي والصحي، والإرشاد وعلم النفس التربوي، ولا يبدأ التخصص إلا بـ12 طالباً على الأقل",
     "A bachelor's in Psychology or a related field with at least 100 ECTS in psychology; entrance exam (article discussion, letter and CV, and a previous written paper); two specialisations, Clinical and Health Psychology and Counselling and Educational Psychology, each starting only with at least 12 students"),
    ("التقديم الإلكتروني على بوابة ELTE", "Online on ELTE's application portal"),
-   "https://ppk.elte.hu/en/node/238348", "https://www.elte.hu/en/psychology-ma")
+   "https://ppk.elte.hu/en/psychology-ma", "https://www.elte.hu/en/psychology-ma")
 
 # ---------- Netherlands: Groningen and Twente ----------
 ba("nl", "Psychology (English-taught)", "University of Groningen", "Groningen", ("3 سنوات (180 ساعة معتمدة)", "3 years (180 EC)"),

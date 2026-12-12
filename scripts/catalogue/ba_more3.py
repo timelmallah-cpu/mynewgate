@@ -59,12 +59,18 @@ ucc("physio", "Nutritional Sciences - BSc (Hons) (CK504)", "28,314", Y4, "علو
 
 # ---------------- Germany: Deggendorf Institute of Technology, European Campus Rottal-Inn (Pfarrkirchen)
 DIT_FEE = ("500 يورو للفصل لغير الأوروبيين (رسوم خدمة؛ لا توجد رسوم دراسية)", "€500 per semester for non-EU students (service fee; no tuition)")
-DIT_ADM = ("رسوم طلب 60 يورو مرة واحدة لغير الأوروبيين، ورسوم اتحاد الطلاب 82 يورو للفصل؛ شروط القبول في صفحة البرنامج على DAAD",
-           "One-time €60 application fee for non-EU applicants and €82 student union fee per semester; admission rules on the DAAD programme page")
+DIT_ADM = ("رسوم طلب 60 يورو مرة واحدة لغير الأوروبيين، ورسوم اتحاد الطلاب 87 يورو في الفصل الصيفي 2027 و92 يورو من الفصل الشتوي 2027/2028؛ شروط القبول في صفحة البرنامج على DAAD",
+           "One-time €60 application fee for non-EU applicants; student union fee €87 in summer semester 2027 and €92 from winter semester 2027/2028; admission rules on the DAAD programme page")
 DIT_DL = ("للدراسة في أكتوبر 2027: التقديم من 15 أبريل حتى 15 يوليو 2027", "For October 2027: apply 15 April - 15 July 2027")
 DIT_HOW = ("التقديم أونلاين على بوابة جامعة ديغندورف التقنية (DIT)", "Apply online on the Deggendorf Institute of Technology portal")
 DUR7 = ("3.5 سنوات (7 فصول، 210 ساعة معتمدة)", "3.5 years (7 semesters, 210 credits)")
 DIT_FEES = "https://ec.th-deg.de/en/students/documents/application-and-service-fees"
+DIT_ADM_CHK = ("رسوم طلب 60 يورو مرة واحدة لغير الأوروبيين، ورسوم اتحاد الطلاب 87 يورو في الفصل الصيفي 2027 و92 يورو من الفصل الشتوي 2027/2028 كما في برامج الحرم نفسه (للتحقق)؛ شروط القبول في صفحة البرنامج على DAAD",
+               "One-time €60 application fee for non-EU applicants; student union fee €87 in summer semester 2027 and €92 from winter semester 2027/2028 as for the campus's other programmes (to verify); admission rules on the DAAD programme page")
+_B2 = ("الإنجليزية بمستوى B2 بشهادة رسمية (مثل IELTS Academic 5.5 أو PTE Academic 59)؛ لا تُشترط الألمانية", "English at B2 level with an official certificate (e.g. IELTS Academic 5.5 or PTE Academic 59); no German required")
+DIT_EN = {"International Tourism Management / Health & Medical Tourism": _B2, "Health Informatics": _B2,
+          "Industrial Engineering": ("الإنجليزية (المستوى غير منشور في صفحة البرنامج؛ برامج الحرم نفسه تطلب B2 مثل IELTS 5.5) (للتحقق)", "English (level not stated on the programme page; the campus's other programmes ask for B2, e.g. IELTS 5.5) (to verify)"),
+          "Building Products and Processes": ("الإنجليزية بمستوى B2 بشهادة رسمية", "English at B2 level with an official certificate")}
 ECRI = "Deggendorf Institute of Technology (European Campus Rottal-Inn)"
 for field, name, deg, url, other in [
     ("bus", "International Tourism Management / Health & Medical Tourism", BA_,
@@ -80,7 +86,7 @@ for field, name, deg, url, other in [
      "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8439",
      ("منتجات وعمليات البناء: مواد البناء وتقنيات التصنيع", "Building products and processes: building materials and manufacturing")),
 ]:
-    add("de", field, name, ECRI, "Pfarrkirchen", deg, DUR7, DIT_FEE, DIT_ADM, DIT_DL, NP, other, DIT_HOW, url, DIT_FEES)
+    add("de", field, name, ECRI, "Pfarrkirchen", deg, DUR7, DIT_FEE, DIT_ADM if field != "eng" else DIT_ADM_CHK, DIT_DL, DIT_EN[name], other, DIT_HOW, url, DIT_FEES)
 
 add("de", "pol", "Liberal Arts and Sciences", "University of Freiburg (University College Freiburg)", "Freiburg", ("بكالوريوس (BA/BSc)", "Bachelor's degree (BA/BSc)"),
     ("4 سنوات (8 فصول، 240 ساعة معتمدة)", "4 years (8 semesters, 240 credits)"),

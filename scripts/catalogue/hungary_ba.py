@@ -110,7 +110,7 @@ add("med", "General Medicine (MD)", SEM_U, "Budapest", MD, MED, USDS("9,415", "1
 
 # ---------- University of Szeged ----------
 SZ = "University of Szeged"
-SZ_FEES = "https://u-szeged.hu/english/tuition-fees/tuitionfees"
+SZ_FEES = "https://u-szeged.hu/prospective-students/tuition-other-fees/tuition-other-fees"
 add("med", "General Medicine in English (MD)", SZ, "Szeged", MD, MED, SEM("7,900"), NP, NP, NP,
     ("يوجد أيضاً برنامج الطب بالألمانية (7,600 يورو للفصل)", "A German-taught Medicine programme also exists (€7,600 per semester)"),
     NP, NP, NP, SZ_FEES, SZ_FEES)
