@@ -64,7 +64,7 @@ ubb("ph", "Health Economics", "2,500", ("تنبيه: اقتصاديات صحية
 
 # ---------- Bucharest University of Economic Studies (ASE) ----------
 ASE = "Bucharest University of Economic Studies (ASE)"
-ASE_INFO = "https://international.ase.ro/21/?p=2447"
+ASE_INFO = "https://international.ase.ro/21/admission-for-noneu-citizen-2/"
 ASE_FEE = ("4,500 يورو سنوياً لغير الأوروبيين (2026/2027)", "€4,500 per year for non-EU students (2026/2027)")
 ASE_ADM = ("رسوم تسجيل 450 يورو غير مستردة", "€450 non-refundable registration fee")
 ASE_DL = ("مواعيد غير الأوروبيين تُنشر في صفحة القبول الدولي للجامعة (للتحقق)؛ يلزم التقديم خلال سنتين من التخرج من البكالوريوس",

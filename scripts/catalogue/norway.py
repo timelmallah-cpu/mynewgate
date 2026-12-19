@@ -32,7 +32,7 @@ SOK = ("التقديم أونلاين على بوابة Søknadsweb", "Apply onl
 DL_1DEC = ("لدفعة أغسطس 2027: التقديم من 1 نوفمبر حتى 1 ديسمبر 2026", "August 2027 intake: apply 1 November - 1 December 2026")
 
 # University of Agder (UiA): programmes listed for applicants from Egypt; 2027/2028 rates.
-UIA_FEES = "https://www.uia.no/english/studies/how-to-apply/current-rates.html"
+UIA_FEES = "https://www.uia.no/english/studies/how-to-apply/tuition-fees/current-rates.html"
 UIA_EG = "https://www.uia.no/english/studies/how-to-apply/countries/egypt.html"
 UIA_EN = ("IELTS Academic 6.0 أو TOEFL iBT 80 أو PTE Academic 62، ولا يُقبل اختبار عمره أكثر من سنتين", "IELTS Academic 6.0, TOEFL iBT 80 or PTE Academic 62; tests older than two years are not accepted")
 UIA_OTHER = ("للمصريين: 4 سنوات دراسة جامعية مع شهادة الثانوية العامة، ومعدل يعادل C النرويجي على الأقل، ومواد البكالوريوس التي يطلبها البرنامج. بعد القبول تحوّل 170,368 كرونة (مصاريف سنة معيشة) لحساب إيداع في الجامعة وإلا يُسحب القبول، والجامعة لا تقدم منحاً لعام 2027/2028",
@@ -49,7 +49,7 @@ add(MA, "eng", "Master in Renewable Energy", "University of Agder (UiA)", "Grims
     SOK, LIVING, NP, UIA_FEES, UIA_EG)
 
 # NTNU: international master's open to non-EU applicants in 2027-2028; 2027/2028 fee categories.
-NTNU_FEES = "https://www.ntnu.edu/studies/tuition-fees"
+NTNU_FEES = "https://www.ntnu.edu/studies/tuition-fee"
 NTNU_LIST = "https://ntnu.edu/studies/international/master"
 NTNU_EN = ("IELTS Academic 6.5 أو TOEFL iBT 90، ولا يُقبل اختبار عمره أكثر من سنتين", "IELTS Academic 6.5 or TOEFL iBT 90; tests older than two years are not accepted")
 NTNU_OTHER = ("NTNU لا تقدم منحاً تغطي الرسوم ولا خصومات ولا تقسيطاً، والرسوم تُدفع كاملة حسب موعد الفاتورة", "NTNU offers no scholarships covering tuition, no discounts and no instalments; the full fee is due by the date on your invoice")
@@ -79,7 +79,7 @@ for name, field, nok in [("Computer Science (master)", "cs", 85000), ("Data Scie
         SOK, LIVING, NP, UIS_FEES, UIS_EN_URL)
 
 # NMBU (Ås): 2027/2028 rates; deadline 1 December, start in August the following year.
-NMBU_FEES = "https://nmbu.no/en/node/51481"
+NMBU_FEES = "https://www.nmbu.no/en/studies/tuition-fees"
 NMBU_APPLY = "https://nmbu.no/en/node/51497"
 NMBU_EN = ("IELTS Academic 7.0 أو TOEFL iBT 92 أو PTE Academic 65 (أعلى من الحد العام في النرويج)", "IELTS Academic 7.0, TOEFL iBT 92 or PTE Academic 65 (higher than the general Norwegian minimum)")
 NMBU_DL = ("لدفعة أغسطس 2027: التقديم من 15 أكتوبر حتى 1 ديسمبر 2026", "August 2027 intake: apply 15 October - 1 December 2026")
@@ -100,7 +100,7 @@ add(MA, "bus", "Business (Master of Science)", "Nord University Business School"
     "https://www.nord.no/en/study-programmes/admission/tuition-fees", "https://nord.no/en/node/17995")
 
 # University of Bergen (UiB): 2027/2028 rates.
-UIB_FEES = "https://www4.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students"
+UIB_FEES = "https://www.uib.no/en/studies/admission-and-application/tuition-fee-for-international-students"
 UIB_APPLY = "https://www4.uib.no/en/studies/admission-and-application/application-process-for-applicants-with-a-citizenship-from-outside-eueea-and-switzerland"
 UIB_EN = ("IELTS 6.5 وفي كل مهارة 6.5 على الأقل، أو TOEFL iBT 90، أو PTE Academic 62", "IELTS 6.5 with at least 6.5 in each skill, TOEFL iBT 90 or PTE Academic 62")
 UIB_DL = ("لدفعة أغسطس 2027: التقديم من 1 نوفمبر حتى 1 ديسمبر 2026، ورفع كل المستندات حتى 15 ديسمبر 2026، والنتائج في أبريل 2027",

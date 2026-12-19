@@ -37,7 +37,7 @@ add(MA, "cs", "MSc in Computer Science", "University of Copenhagen (UCPH)", "Cop
     ("التقديم أونلاين على بوابة الجامعة (تفتح 15 نوفمبر)", "Apply online on the university portal (opens 15 November)"), NP, NP,
     KU_CS, "https://www.ku.dk/studies/masters/computer-science")
 
-AAU_FEES = "https://www.en.aau.dk/education/apply/master/finance-and-fees"
+AAU_FEES = "https://en.aau.dk/education/apply/master/finance-and-fees"
 AAU_APPLY = "https://www.en.aau.dk/education/apply/master/how-and-when-to-apply"
 AAU_ADM = ("رسوم تقديم 150 يورو غير مستردة؛ والمقبول الجديد يدفع رسوم أول فصلين مرة واحدة", "Non-refundable €150 application fee; newly admitted students pay the first two semesters at once")
 AAU_HOW = ("التقديم أونلاين على بوابة الجامعة (تفتح منتصف ديسمبر)، و3 رغبات كحد أقصى", "Apply online on the university portal (opens mid-December), with at most 3 priorities")
@@ -47,7 +47,7 @@ add(MA, "cs", "MSc in Computer Science (IT)", "Aalborg University (AAU)", "Aalbo
     ("الدراسة في AAU قائمة على مشاريع جماعية لحل مشكلات حقيقية", "Teaching at AAU is built around group projects on real-world problems"),
     AAU_HOW, NP, NP, AAU_FEES, AAU_APPLY)
 add(MA, "bus", "MSc in Economics and Business Administration", "Aalborg University Business School (AAU)", "Aalborg", MSC, Y2,
-    ("27,800 كرونة دنماركية للفصل الدراسي (حوالي 3,725 يورو) حسب أسعار 2026، لكل التخصصات", "DKK 27,800 per semester (about €3,725) at 2026 rates, for all specialisations"),
+    ("27,800 كرونة دنماركية للفصل الدراسي (حوالي 3,725 يورو) حسب أسعار 2026 لتخصصات International Business وMarketing and Sales وBusiness Data Science؛ وتخصص Finance بـ 57,850 كرونة للفصل (حوالي 7,745 يورو)", "DKK 27,800 per semester (about €3,725) at 2026 rates for the International Business, Marketing and Sales and Business Data Science specialisations; the Finance specialisation is DKK 57,850 per semester (about €7,745)"),
     AAU_ADM, DL_AR, NP,
     ("من أرخص برامج إدارة الأعمال بالإنجليزية لغير الأوروبيين في الدنمارك؛ التخصصات المتاحة بالإنجليزية للتحقق من صفحة البرنامج", "One of the cheapest English-taught business master's in Denmark for non-EU students; check which specialisations are taught in English on the programme page"),
     AAU_HOW, NP, NP, AAU_FEES, AAU_APPLY)
