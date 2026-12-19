@@ -53,8 +53,25 @@ function feeNumbers(t) {
 }
 const norm = (s) => s.replace(/(\d)[,.   '’](?=\d{3}(?!\d))/g, "$1");
 
+// Drops <script>, <style> and <noscript> blocks in one pass (a regex with lazy [\s\S]*? is quadratic on
+// pages with an unclosed <script>, which can freeze the whole check).
+function dropBlocks(h) {
+  const low = h.toLowerCase();
+  let out = "", i = 0;
+  for (;;) {
+    const m = /<(script|style|noscript)\b/g; m.lastIndex = i;
+    const f = m.exec(low);
+    if (!f) return out + h.slice(i);
+    out += h.slice(i, f.index) + " ";
+    const end = low.indexOf(`</${f[1]}`, f.index);
+    if (end < 0) return out;
+    const gt = low.indexOf(">", end);
+    if (gt < 0) return out;
+    i = gt + 1;
+  }
+}
 function htmlToText(h) {
-  return h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, " ")
+  return dropBlocks(h)
     .replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/&euro;|&#8364;/g, "€").replace(/&amp;/g, "&")
     .replace(/\s+/g, " ");
 }
@@ -74,7 +91,10 @@ async function fetchPage1(u) {
       if (/pdf/i.test(type) || /\.pdf($|\?)/i.test(r.url)) {
         const buf = new Uint8Array(await r.arrayBuffer());
         text = pdfText ? await pdfText(buf) : "";
-      } else text = htmlToText(await r.text());
+      } else {
+        const html = await r.text();
+        text = htmlToText(html.length > 3e6 ? html.slice(0, 3e6) : html);
+      }
     }
     return { status: r.status, final: r.url, text };
   } catch (e) {
@@ -90,7 +110,9 @@ const byHost = {};
 for (const u of urls) (byHost[new URL(u).host] ||= []).push(u);
 const pages = new Map();
 const hosts = Object.values(byHost);
-let h = 0;
+let h = 0, done = 0;
+// The job has 45 minutes; stop opening pages after 33 so the report is always written.
+const START = Date.now(), BUDGET = 33 * 60000;
 // One request at a time per university site, eight sites in parallel.
 await Promise.all(Array.from({ length: 8 }, async () => {
   while (h < hosts.length) {
@@ -98,7 +120,11 @@ await Promise.all(Array.from({ length: 8 }, async () => {
     // DAAD blocks fast repeated requests.
     const gap = /daad\.de/.test(list[0]) ? 4000 : 700;
     for (const u of list) {
+      if (Date.now() - START > BUDGET) { pages.set(u, { status: 0, error: "not checked (time limit)", text: "" }); continue; }
+      const t0 = Date.now();
       let pg = await fetchPage(u);
+      if (Date.now() - t0 > 30000) console.log(`slow page (${Math.round((Date.now() - t0) / 1000)} s): ${u}`);
+      if (++done % 50 === 0) console.log(`${done}/${urls.length} pages, ${Math.round((Date.now() - START) / 60000)} min`);
       if (pg.status === 0 || pg.status >= 500) { await new Promise((r) => setTimeout(r, 8000)); pg = await fetchPage(u); }
       pages.set(u, pg);
       await new Promise((r) => setTimeout(r, gap));
