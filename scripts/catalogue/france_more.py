@@ -88,7 +88,7 @@ UCA = "Université Côte d'Azur"
 UCA_DL = ("تجتمع اللجنة كل شهر، والرد خلال شهرين من اكتمال الملف على eCandidat", "The committee meets every month; expect a reply within two months of your eCandidat file being complete")
 UCA_EN = ("مستوى B2 على الأقل في الإنجليزية لغير الناطقين بها", "English at least at B2 for applicants from non-English-speaking countries")
 UCA_HOW = ("التقديم على eCandidat، ثم Études en France ومقابلة Campus France قبل التأشيرة", "Apply on eCandidat, then Études en France and the Campus France interview before the visa")
-UCA_SRC = "https://univ-cotedazur.eu/msc-programs/tuition-fees/are-you-a-european-student/international-students"
+UCA_SRC = "https://univ-cotedazur.eu/msc-programs/fees-and-funding/tuition-fees/international-students"
 for field, name, n, city in [
     ("ds", "MSc Biobanks and Complex Data Management", 5500, "Nice"),
     ("bus", "MSc Management of the Flavor & Fragrance Industry", 5000, "Grasse"),

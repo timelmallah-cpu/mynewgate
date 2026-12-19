@@ -148,8 +148,8 @@ IS_EN = ("مستوى B2 على الأقل (لا يُطلب من الدول ال�
 IS_HOW = ("التقديم أونلاين على بوابة ISEG مع خطاب دافع (صفحة واحدة) وسيرة ذاتية وإقرار الأهلية ورسوم 60 يورو", "Apply online on ISEG's portal with a one-page motivation letter, CV, eligibility declaration and the €60 fee")
 IS_SRC = "https://www.iseg.ulisboa.pt/secretaria/en/?p=56"
 for field, name, seats, url, other in [
-    ("econ", "Economics (English)", "10", "https://www.iseg.ulisboa.pt/?p=437", ("الاقتصاد بالكامل بالإنجليزية", "Economics fully in English")),
-    ("bus", "Management (English)", "10", "https://www.iseg.ulisboa.pt/?p=439", ("الإدارة بالكامل بالإنجليزية", "Management fully in English")),
+    ("econ", "Economics (English)", "10", "https://www.iseg.ulisboa.pt/study/undergraduate/economics/", ("الاقتصاد بالكامل بالإنجليزية", "Economics fully in English")),
+    ("bus", "Management (English)", "10", "https://www.iseg.ulisboa.pt/study/undergraduate/management/", ("الإدارة بالكامل بالإنجليزية", "Management fully in English")),
     ("econ", "Finance", "5", IS_SRC, ("التمويل بالكامل بالإنجليزية", "Finance fully in English")),
 ]:
     add("pt", field, name, "ISEG Lisbon School of Economics and Management (University of Lisbon)", "Lisbon", BA_,

@@ -41,12 +41,12 @@ AA_EN = ("IELTS Academic 6.5 (الكتابة 6.0) أو TOEFL iBT 92 (الكتا�
 AA_OTHER = ("عدد محدود من المنح على شكل إعفاء من الرسوم لأعلى المتقدمين تقييماً", "A small number of scholarships as tuition waivers for the highest-ranked applicants")
 AA_LANG = "https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions"
 add(MA, "cs", "Computer Science - Computer, Communication and Information Sciences", AA, "Espoo", MSCT, MSC2, Y("17,000"), APPFEE, AA_DL, AA_EN, AA_OTHER, HOW_SI,
-    "https://www.aalto.fi/en/study-options/computer-science-computer-communication-and-information-sciences-master-of-science-technology", AA_LANG)
+    "https://www.aalto.fi/en/study-options/computer-science-master-of-science-technology", AA_LANG)
 add(MA, "ds", "Machine Learning, Data Science and Artificial Intelligence - Computer, Communication and Information Sciences", AA, "Espoo", MSCT, MSC2, Y("17,000"), APPFEE, AA_DL, AA_EN, AA_OTHER, HOW_SI,
     "https://www.aalto.fi/en/study-options/machine-learning-data-science-and-artificial-intelligence-master-of-science-technology", AA_LANG)
 add(MA, "bus", "Master's Programme in Information and Service Management", AA, "Espoo", MBA_ECON, MSC2,
-    ("15,000 يورو سنوياً لغير الأوروبيين (رسوم ماجستير كلية الأعمال المنشورة في صفحات Aalto؛ للتحقق من صفحة البرنامج)", "€15,000 per year for non-EU/EEA students (School of Business master's fee published on Aalto pages; check the programme page)"),
-    APPFEE, AA_DL, AA_EN, AA_OTHER, HOW_SI, "https://www.aalto.fi/en/study-options/masters-programme-in-information-and-service-management", AA_LANG)
+    ("15,000 يورو سنوياً لغير الأوروبيين (دفعة خريف 2027)", "€15,000 per year for non-EU students (autumn 2027 intake)"),
+    APPFEE, AA_DL, AA_EN, AA_OTHER, HOW_SI, "https://www.aalto.fi/en/study-options/information-and-service-management-master-of-science-economics-and-business-administration", AA_LANG)
 
 # ---------- Tampere University ----------
 TAU = "Tampere University"

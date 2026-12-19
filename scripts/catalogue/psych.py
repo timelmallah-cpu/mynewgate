@@ -70,7 +70,7 @@ ba("nl", "Psychology (English-taught)", "University of Groningen", "Groningen", 
    ("عدد محدود (numerus fixus) بحد أقصى 225 طالباً سنوياً مع إجراءات اختيار؛ الرياضيات ليست شرطاً لكن يُنصح بها بقوة",
     "Fixed quota (numerus fixus) of at most 225 students a year with a selection procedure; mathematics is not required but strongly recommended"),
    ("التقديم على Studielink ثم إجراءات الاختيار في الجامعة", "Apply via Studielink, then the university's selection procedure"),
-   "https://www.rug.nl/bachelors/psychology-en/admission-and-application", "https://www.rug.nl/gmw/bachelors/psychology/selectieprocedure-bachelor-psychology-en")
+   "https://www.rug.nl/bachelors/psychology-en/", "https://www.rug.nl/gmw/bachelors/psychology/selectieprocedure-bachelor-psychology-en")
 ma("nl", "Psychology (MSc)", "University of Groningen", "Groningen", Y1,
    ("22,800 يورو سنوياً لغير الأوروبيين في 2027/2028 (22,200 يورو في 2026/2027)", "€22,800 a year for non-EU students in 2027/2028 (€22,200 in 2026/2027)"),
    NP,

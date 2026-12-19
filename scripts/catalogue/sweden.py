@@ -61,7 +61,7 @@ JOB = ("كل وظيفة دكتوراه لها إعلان وموعد خاص عل�
 add(PHD, "eng", "Doctoral studies at KTH (employed doctoral students)", "KTH Royal Institute of Technology", "Stockholm", PHD_DEG, DUR4, FREE, NP, JOB, NP,
     ("أغلب طلاب الدكتوراه موظفون بعقد وراتب شهري، ويمكنهم العمل في القسم حتى 20% من الوقت", "Most doctoral students are employed with a contract and monthly salary, and may work for the department up to 20% of full-time"),
     ("قدّم على إعلان الوظيفة مباشرة بسيرتك الذاتية وخطاب وكشف درجاتك", "Apply to the job advert directly with your CV, cover letter and transcripts"),
-    "https://kth.se/en/studies/phd/general/employment-1.527042", "https://studyinsweden.se/plan-your-studies/degree-programmes/phd-programmes",
+    "https://www.kth.se/en/studies/phd/introduction-to-doctoral-studies-at-kth-1.527044", "https://studyinsweden.se/plan-your-studies/degree-programmes/phd-programmes",
     ("إعلانات الدكتوراه في السويد", "PhD positions in Sweden"))
 add(PHD, "cs", "Doctoral positions at Lund University", "Lund University", "Lund", PHD_DEG, DUR4, FREE, NP, JOB, NP,
     ("طالب الدكتوراه المقبول على وظيفة منتظمة يُعيَّن موظفاً في الجامعة براتب ومزايا؛ الوظائف في كل التخصصات", "Students accepted for a regular doctoral position are employed by the university with salary and benefits; positions cover all fields"),

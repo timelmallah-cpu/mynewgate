@@ -106,7 +106,7 @@ R.append(P(field="bus", name="Business and Finance Management", uni="Jagiellonia
            other=("مقابلة واحدة عبر الإنترنت بالإنجليزية هي أساس القبول (100%)؛ كلية الإدارة والاتصال الاجتماعي", "A single online interview in English is the basis of admission (100%); Faculty of Management and Social Communication"),
            how=("نظام التسجيل الإلكتروني IRK في الجامعة", "University IRK online registration system"),
            living=LIV_PL, house=HOUSE_PL,
-           src="https://irk.uj.edu.pl/en-gb/offer/II_C_26/programme/busine.fina.mana_s2s_C_en/",
+           src="https://studia.uj.edu.pl/en_GB/kierunki/wziks/busine.fina.mana",
            req="https://irk.uj.edu.pl/en-gb/offer/II_C_26/programme/busine.fina.mana_s2s_C_en/",
            req_note=("صفحة البرنامج في نظام IRK", "Programme page in IRK"),
            apply="https://irk.uj.edu.pl/en-gb/offer/II_C_26/programme/busine.fina.mana_s2s_C_en/",

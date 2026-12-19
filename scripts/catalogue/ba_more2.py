@@ -51,11 +51,11 @@ AA_ADM = ("الأهلية العامة للتعليم العالي؛ معايي�
 AA_HOW = ("التقديم في Studyinfo.fi (Opintopolku) على برنامج البكالوريوس في العلوم والتكنولوجيا واختيار التخصص", "Apply on Studyinfo.fi (Opintopolku) to the Bachelor's Programme in Science and Technology and choose the major")
 AA_FEES = "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english"
 for field, name, url, other in [
-    ("ds", "Science and Technology: Data Science", "https://www.aalto.fi/study-options/aalto-bachelors-programme-in-science-and-technology-data-science",
+    ("ds", "Science and Technology: Data Science", "https://www.aalto.fi/en/study-options/data-science-bachelor-of-science-and-master-of-science-technology",
      ("تخصص علم البيانات ضمن برنامج البكالوريوس الوحيد بالإنجليزية في العلوم والتكنولوجيا بجامعة آلتو", "Data science major in Aalto's only English-taught science and technology bachelor's")),
-    ("eng", "Science and Technology: Digital Systems and Design", "https://aalto.fi/study-options/digital-systems-and-design-bachelor-of-science-technology-master-of-science",
+    ("eng", "Science and Technology: Digital Systems and Design", "https://www.aalto.fi/en/study-options/digital-systems-and-design-bachelor-of-science-and-master-of-science-technology",
      ("الأنظمة الرقمية والتصميم: الأنظمة المدمجة ونظرية التحكم ومعالجة الإشارات، والبرنامج كله بالإنجليزية", "Digital systems and design: embedded systems, control theory and signal processing, fully in English")),
-    ("eng", "Science and Technology: Computational Engineering", "https://aalto.fi/study-options/computational-engineering-bachelor-of-science-technology-master-of-science-technology",
+    ("eng", "Science and Technology: Computational Engineering", "https://www.aalto.fi/en/study-options/computational-engineering-bachelor-of-science-technology-master-of-science-technology",
      ("الهندسة الحاسوبية، 3 سنوات بكالوريوس ثم سنتان ماجستير", "Computational engineering, 3-year bachelor's then 2-year master's")),
 ]:
     add("fi", field, name, "Aalto University", "Espoo", BSCT, Y32, AA_FEE, AA_ADM, AA_DL, NP, other, AA_HOW, url, AA_FEES)

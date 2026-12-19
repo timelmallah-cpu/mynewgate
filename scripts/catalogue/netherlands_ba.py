@@ -36,7 +36,7 @@ for f, n, url in [("eng", "Aerospace Engineering", "https://www.studyinnl.org/du
 RUG = "University of Groningen"
 add("cs", "Computing Science", RUG, "Groningen", Y("19,800"), ("1 مايو 2027 للبدء في 1 سبتمبر 2027", "1 May 2027 to start on 1 September 2027"), NP,
     ("برنامج بالإنجليزية لمدة 3 سنوات؛ في Studielink اختر الخيار بدون علامة numerus fixus", "3-year English programme; in Studielink choose the option without the 'Numerus fixus' label"),
-    "https://www.rug.nl/bachelors/computing-science/admission-and-application?lang=en")
+    "https://www.rug.nl/bachelors/computing-science/?lang=en")
 add("bus", "International Business", RUG, "Groningen", ("14,000 يورو سنوياً لغير الأوروبيين (2026-2027)؛ رسوم كلية الاقتصاد 14,400 يورو في 2027-2028 (للتحقق للبرنامج)", "€14,000 per year for non-EEA students (2026-2027); the economics faculty rate is €14,400 in 2027-2028 (to verify for this programme)"),
     ("15 يناير 2027", "15 January 2027"), NP, ("فصل دراسي في الخارج ضمن البرنامج", "Includes a semester abroad"),
     "https://www.studyinnl.org/dutch-education/studies/international-business-422-university-of-groningen")

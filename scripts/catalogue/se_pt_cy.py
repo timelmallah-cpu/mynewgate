@@ -82,7 +82,7 @@ add(MA["cy"], "cs", "MSc Artificial Intelligence", "University of Cyprus (UCY)",
     ("بكالوريوس في العلوم أو العلوم التطبيقية أو الهندسة أو العلوم المعرفية، ومعرفة بالبرمجة، وتقرير سابق عن الذكاء الاصطناعي أو خبرة عملية ذات صلة؛ دوام كامل أو جزئي والمحاضرات ليست صباحية",
      "A bachelor's in science, applied sciences, engineering or cognitive science, programming knowledge, and a previous report on AI or relevant work experience; full- or part-time, no morning lectures"),
     ("التقديم أونلاين على نظام طلبات الدراسات العليا في جامعة قبرص", "Apply online through the University of Cyprus postgraduate application system"),
-    NP, NP, "https://www.cs.ucy.ac.cy/education/postgrad/master-in-artificial-intelligence", "https://www.ucy.ac.cy/graduateschool/?lang=en")
+    NP, NP, "https://cs.ucy.ac.cy/index.php/education/postgrad/master-in-artificial-intelligence", "https://www.ucy.ac.cy/graduateschool/?lang=en")
 
 C = {"se": ("السويد", "sweden"), "pt": ("البرتغال", "portugal"), "cy": ("قبرص", "cyprus")}
 

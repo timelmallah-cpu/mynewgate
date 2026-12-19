@@ -256,11 +256,11 @@ ba("nl", "pol", "Political Science: International Relations and Organisations (B
    "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-deadline")
 ba("nl", "pol", "International Relations and International Organization (BA)", "University of Groningen", "Groningen",
    ("بكالوريوس الآداب (BA)", "Bachelor of Arts (BA)"), BA3,
-   ("14,000 يورو لغير الأوروبيين في 2026/2027 حسب بوابة Study in NL (رسوم 2027/2028 للتحقق)", "€14,000 for non-EU students in 2026/2027 per Study in NL (2027/2028 fee to verify)"),
-   NP, ("15 يناير 2027 حسب قائمة مواعيد الجامعة وبوابة Study in NL (صفحة البرنامج تذكر 1 مايو؛ للتحقق)", "15 January 2027 per the university's deadline list and Study in NL (the programme page says 1 May; to verify)"),
+   ("14,000 يورو سنوياً لغير الأوروبيين في 2026/2027، و14,400 يورو في 2027/2028", "€14,000 per year for non-EU students in 2026/2027, €14,400 in 2027/2028"),
+   NP, ("1 مايو 2027 للبدء في 1 سبتمبر 2027", "1 May 2027 for a start on 1 September 2027"),
    ("IELTS 6.5 (6.0 لكل جزء) أو TOEFL iBT 90 (21 لكل جزء)", "IELTS 6.5 (6.0 per band) or TOEFL iBT 90 (21 per section)"),
    ("برنامج متعدد التخصصات بالإنجليزية تكون فيه العلاقات الدولية هي المحور وليست تخصصاً فرعياً", "A multidisciplinary English-taught programme where international relations are the core, not a specialisation"),
-   NL_HOW, "https://www.rug.nl/bachelors/international-relations-and-international-organization/admission-and-application?lang=en",
+   NL_HOW, "https://www.rug.nl/bachelors/international-relations-and-international-organization/?lang=en",
    "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/application-deadlines/bachelor-application-deadlines")
 
 C = {"nl": ("هولندا", "netherlands"), "dk": ("الدنمارك", "denmark"), "se": ("السويد", "sweden"), "hu": ("المجر", "hungary"),
