@@ -21,7 +21,25 @@ const urlOf = (s) => (s && s.match(/https?:\/\/[^\s)]+/)?.[0]) || null;
 const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 BawabatAlsafar-programme-check";
 
 let pdfText = null;
-try { pdfText = (await import("unpdf")).extractText; } catch { /* PDFs are then reported as unreadable */ }
+try { await import("unpdf"); pdfText = pdfInWorker; } catch { /* PDFs are then reported as unreadable */ }
+
+// PDF text is read in a worker thread with a time limit: on 19 Dec 2026 one PDF made pdf.js loop
+// forever and the whole check hit the 45-minute job timeout twice without writing a report.
+import { Worker } from "node:worker_threads";
+const PDF_WORKER = `
+const { parentPort, workerData } = require("node:worker_threads");
+import("unpdf").then(({ extractText }) => extractText(workerData, { mergePages: true }))
+  .then((r) => parentPort.postMessage([].concat(r.text).join(" ")), () => parentPort.postMessage(""));
+`;
+function pdfInWorker(buf) {
+  return new Promise((resolve) => {
+    const w = new Worker(PDF_WORKER, { eval: true, workerData: buf });
+    const done = (t) => { clearTimeout(timer); w.terminate(); resolve(t); };
+    const timer = setTimeout(() => { console.warn("PDF took too long, skipped"); done(""); }, 60000);
+    w.once("message", (t) => done(String(t || "")));
+    w.once("error", () => done(""));
+  });
+}
 
 // Numbers we publish for the fee, e.g. "21,750 يورو" -> "21750". Small numbers (years, credits) are ignored.
 function feeNumbers(t) {
@@ -41,7 +59,11 @@ function htmlToText(h) {
     .replace(/\s+/g, " ");
 }
 
-async function fetchPage(u) {
+// Hard limit per page (network + PDF), so one stuck site can never stop the whole check.
+function fetchPage(u) {
+  return Promise.race([fetchPage1(u), new Promise((r) => setTimeout(() => r({ status: 0, error: "hard timeout", text: "" }), 150000))]);
+}
+async function fetchPage1(u) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 40000);
   try {
@@ -51,7 +73,7 @@ async function fetchPage(u) {
     if (r.ok) {
       if (/pdf/i.test(type) || /\.pdf($|\?)/i.test(r.url)) {
         const buf = new Uint8Array(await r.arrayBuffer());
-        text = pdfText ? [].concat((await pdfText(buf, { mergePages: true })).text).join(" ") : "";
+        text = pdfText ? await pdfText(buf) : "";
       } else text = htmlToText(await r.text());
     }
     return { status: r.status, final: r.url, text };
