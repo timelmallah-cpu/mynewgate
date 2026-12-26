@@ -1467,3 +1467,13 @@ h1.quiz-q { font-size: 1.35rem; line-height: 1.45; font-weight: 600; margin: 0 0
 .vz-ref { margin: 12px 0; }
 .vz-ref h3 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 6px; }
 .vz-ref p { margin: 6px 0; line-height: 1.75; }
+
+/* Application status badges (components/AppStatus.js) */
+.app-st { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: baseline; font-size: .82rem; line-height: 1.4; padding: 3px 10px; border-radius: 99px; border: 1px solid transparent; }
+.app-st b { font-weight: 700; }
+.app-st.big { font-size: .95rem; padding: 6px 14px; margin: 4px 0 10px; }
+.app-st-open { background: #e6f4ea; color: #145c2e; border-color: #b6dfc3; }
+.app-st-soon { background: #fff6dc; color: #6b4a00; border-color: #f0d98a; }
+.app-st-later, .app-st-next { background: #eef2f8; color: var(--navy); border-color: var(--line); }
+.app-st-closed { background: #f3f3f3; color: #555; border-color: #ddd; }
+.open-filter { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; margin: 6px 0; cursor: pointer; }

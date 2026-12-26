@@ -1,4 +1,6 @@
 import { pageMeta } from "../lib/site";
+import AppStatus from "./AppStatus";
+import { datesFor } from "../lib/datesFor";
 import HeroImg from "./HeroImg";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
@@ -168,6 +170,7 @@ export default function Country({ code, lang }) {
                     <li key={p.id}>
                       <Link href={`${t.base}/programme/${p.id}`}><b><bdi>{p.name}</bdi></b></Link>
                       <small><bdi>{p.university}</bdi> · {cityName(p)} · {p.feePerYear === 0 ? s.noFee : p.feePerYear ? (p.feePeriod ? s.feesRange(n(p.feePerYear), n(p.feePerYearMax ?? p.feePerYear)) : s.periodNA) : s.feeNA}</small>
+                      <AppStatus dates={datesFor(p.id)} lang={lang} />
                     </li>
                   ))}
                 </ul>

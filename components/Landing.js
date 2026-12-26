@@ -36,7 +36,7 @@ function soonItems() {
     if (x.est || x.d < today) continue;
     const k = `${x.d}|${r.university}`;
     const g = groups.get(k);
-    if (g) g.more += 1; else groups.set(k, { d: x.d, id: String(r.id), name: r.name, uni: r.university, cc: r.country, more: 0 });
+    if (g) g.more += 1; else groups.set(k, { d: x.d, o: x.o, id: String(r.id), name: r.name, uni: r.university, cc: r.country, more: 0 });
   }
   return [...groups.values()].sort((a, b) => a.d.localeCompare(b.d) || a.uni.localeCompare(b.uni)).slice(0, 60);
 }

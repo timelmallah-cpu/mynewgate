@@ -18,6 +18,7 @@ import SaveButton from "./SaveButton";
 import TrackButton from "./TrackButton";
 import CostCalc from "./CostCalc";
 import TotalCost from "./TotalCost";
+import AppStatus from "./AppStatus";
 
 // Where the data came from, in words for visitors (the stored status is an internal note).
 function sourceNote(status, lang) {
@@ -65,6 +66,7 @@ export default function Programme({ id, lang }) {
       <header className={p.photo ? "prog-head has-photo" : "prog-head"}>
         {p.photo && <HeroImg className="prog-photo" src={p.photo.src} alt={p.university} />}
         <h1 className="ltr">{p.name}</h1>
+        <AppStatus dates={(deadlines.find((x) => String(x.id) === String(raw.id))?.dates) || []} lang={lang} big />
         <div className="where">
           <span className="ltr">{p.university}</span>
           <span>{t.city} {cityOf(raw.en.city).length ? cityOf(raw.en.city).map((c, i) => <span key={c.slug}>{i ? " / " : ""}<Link href={`${t.base}/city/${c.slug}`}>{lang === "ar" ? c.ar : c.en}</Link></span>) : p.city}</span>

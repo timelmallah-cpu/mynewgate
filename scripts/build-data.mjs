@@ -174,17 +174,21 @@ const pad = (n) => String(n).padStart(2, "0");
 function deadlineDates(t) {
   if (!t) return [];
   const out = [];
-  const add = (d, m, y) => {
+  // `o` = the opening date of a range ("1 April - 31 May"), when the text gives one. A range start without a year
+  // takes the end's year, or the year before when it starts in a later month (e.g. "1 December - 31 January 2027").
+  const add = (d, m, y, o) => {
     const mi = MONTHS.indexOf(m) + 1;
     if (!mi || d < 1 || d > 31) return;
-    if (y) out.push({ d: `${y}-${pad(mi)}-${pad(d)}`, est: false });
-    else { const now = new Date().getFullYear(); for (const yy of [now, now + 1]) out.push({ d: `${yy}-${pad(mi)}-${pad(d)}`, est: true }); }
+    const om = o ? MONTHS.indexOf(o.m) + 1 : 0;
+    const open = (yy) => (om && o.d >= 1 && o.d <= 31 ? `${o.y || (om > mi ? yy - 1 : yy)}-${pad(om)}-${pad(o.d)}` : undefined);
+    if (y) out.push({ d: `${y}-${pad(mi)}-${pad(d)}`, est: false, o: open(+y) });
+    else { const now = new Date().getFullYear(); for (const yy of [now, now + 1]) out.push({ d: `${yy}-${pad(mi)}-${pad(d)}`, est: true, o: open(yy) }); }
   };
   // ranges: keep the end
-  const range = new RegExp(`(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?\\s*[-–]\\s*(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?`, "g");
-  let rest = t.replace(range, (_, d1, m1, y1, d2, m2, y2) => { add(+d2, m2, y2 || null); return " "; });
+  const range = new RegExp(`(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?\\s*(?:[-–]|\\bto\\b|\\buntil\\b)\\s*(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?`, "g");
+  let rest = t.replace(range, (_, d1, m1, y1, d2, m2, y2) => { add(+d2, m2, y2 || null, { d: +d1, m: m1, y: y1 ? +y1 : null }); return " "; });
   // "1 - 15 May" style ranges
-  rest = rest.replace(new RegExp(`(\\d{1,2})\\s*[-–]\\s*(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?`, "g"), (_, d1, d2, m, y) => { add(+d2, m, y || null); return " "; });
+  rest = rest.replace(new RegExp(`(\\d{1,2})\\s*[-–]\\s*(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?`, "g"), (_, d1, d2, m, y) => { add(+d2, m, y || null, { d: +d1, m, y: y ? +y : null }); return " "; });
   for (const m of rest.matchAll(new RegExp(`(\\d{1,2})\\s+(${MRE})(?:\\s+(\\d{4}))?`, "g"))) add(+m[1], m[2], m[3] || null);
   const seen = new Set();
   return out.filter((x) => !seen.has(x.d) && seen.add(x.d)).sort((a, b) => a.d.localeCompare(b.d));
@@ -307,10 +311,12 @@ writeFileSync("public/data/deadlines.json", JSON.stringify(DL)); // fetched by t
 // Slim catalogue for the 5-question quiz (fetched by the browser, so the page doesn't bundle all of programmes.json).
 {
   const warn = (t, w) => { const i = (t || "").indexOf(w); return i >= 0 ? t.slice(i) : ""; };
+  const DATES = new Map(DL.map((x) => [String(x.id), x.dates]));
   writeFileSync("public/data/quiz.json", JSON.stringify(out.map((p) => ({
     id: p.id, level: p.level, field: p.field, country: p.country, countryAr: p.countryAr, fieldAr: p.fieldAr, years: p.years,
     feePerYear: p.feePerYear, feePerYearMax: p.feePerYearMax, feePeriod: p.feePeriod, feeNeedsCheck: p.feeNeedsCheck, feeText: p.feeText,
     name: p.name, university: p.university, city: p.city, duration: p.duration, deadline: p.deadline, other: warn(p.other, "تنبيه"),
+    ds: (DATES.get(String(p.id)) || []).map((x) => (x.o ? [x.d, x.est ? 1 : 0, x.o] : [x.d, x.est ? 1 : 0])), // [closing, estimated, opening?] for the status badge
     en: { countryLabel: p.en.countryLabel, fieldLabel: p.en.fieldLabel, city: p.en.city, duration: p.en.duration, deadline: p.en.deadline, feeText: p.en.feeText, other: warn(p.en.other, "Warning") },
   }))));
 }

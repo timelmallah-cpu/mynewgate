@@ -1,4 +1,6 @@
 import Link from "@/components/Link";
+import AppStatus from "./AppStatus";
+import { datesFor } from "../lib/datesFor";
 import { feeStats } from "../lib/feeStats";
 import { feeLabel } from "../lib/options";
 import { notFound } from "next/navigation";
@@ -52,6 +54,7 @@ export default function StudyLanding({ slug, lang }) {
                 <Flag code={raw.country} size={14} /> <bdi>{raw.university}</bdi> · {String(p.city).split(" (")[0]} · {s.fee}: {raw.feePerYear === 0 ? s.free : raw.feePerYear && raw.feePeriod ? (lang === "ar" ? `${fmt(raw.feePerYear)}${raw.feePerYearMax ? ` - ${fmt(raw.feePerYearMax)}` : ""} يورو` : `€${fmt(raw.feePerYear)}${raw.feePerYearMax ? ` - €${fmt(raw.feePerYearMax)}` : ""}`) : raw.feePerYear ? feeLabel(raw, lang) : s.na}{raw.feeNeedsCheck ? t.toCheck : ""}
               </small>
               <small>{s.deadline}: {p.deadline}</small>
+              <AppStatus dates={datesFor(raw.id)} lang={lang} />
             </li>
           );
         })}

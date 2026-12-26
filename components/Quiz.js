@@ -6,6 +6,11 @@ import { T, view } from "../lib/i18n";
 import { LEVEL_IDS, FIELD_IDS, BA_FIELD_IDS, COUNTRY_IDS, BUDGETS, DURATIONS, BA_DURATIONS, match, feeLabel } from "../lib/options";
 import { progsAr } from "../lib/arCount";
 import { BASE } from "../lib/site";
+import AppStatus, { useToday } from "./AppStatus";
+import { appStatus, statusRank, STATUS_TEXT } from "../lib/appStatus";
+
+// quiz.json keeps dates as [closing, estimated (1/0), opening?].
+const toDates = (ds) => (ds || []).map(([d, e, o]) => ({ d, est: Boolean(e), o }));
 
 export default function Quiz({ lang }) {
   const t = T[lang];
@@ -43,9 +48,20 @@ export default function Quiz({ lang }) {
   // The slim catalogue is fetched once (public/data/quiz.json, built by build-data) instead of bundling programmes.json.
   const [programmes, setProgrammes] = useState(null);
   useEffect(() => { fetch(`${BASE}/data/quiz.json`).then((r) => r.json()).then(setProgrammes).catch(() => setProgrammes([])); }, []);
-  const results = useMemo(() => (done && programmes ? match(programmes, a).map((p) => view(p, lang)) : []), [done, a, lang, programmes]);
+  const today = useToday();
+  const [openOnly, setOpenOnly] = useState(false);
+  const [openFirst, setOpenFirst] = useState(false);
+  const all = useMemo(() => (done && programmes ? match(programmes, a).map((p) => view(p, lang)) : []), [done, a, lang, programmes]);
+  const withSt = useMemo(() => all.map((p) => ({ p, st: today ? appStatus(toDates(p.ds), today) : null })), [all, today]);
+  const openCount = withSt.filter((x) => x.st && (x.st.s === "open" || x.st.s === "soon")).length;
+  const results = useMemo(() => {
+    let r = openOnly ? withSt.filter((x) => x.st && (x.st.s === "open" || x.st.s === "soon")) : withSt;
+    if (openFirst || openOnly) r = [...r].sort((x, y) => statusRank(x.st) - statusRank(y.st));
+    return r.map((x) => x.p);
+  }, [withSt, openOnly, openFirst]);
   const known = results.filter((p) => p.feePerYear !== null);
   const unknown = results.filter((p) => p.feePerYear === null);
+  const stx = STATUS_TEXT[lang];
 
   const answerLabel = (st) => {
     const v = a[st.key];
@@ -53,7 +69,7 @@ export default function Quiz({ lang }) {
     return st.opts.find((o) => o.id === v)?.label ?? "";
   };
   // When nothing matches: how many programmes each single relaxation would give.
-  const tries = done && programmes && results.length === 0
+  const tries = done && programmes && all.length === 0
     ? [
         { key: "budget", val: "any", label: e.tryBudget },
         { key: "duration", val: "any", label: e.tryDuration },
@@ -69,9 +85,16 @@ export default function Quiz({ lang }) {
   if (done) {
     return (
       <>
-        <h1>{results.length === 0 ? e.noneTitle : t.found(results.length)}</h1>
-        {results.length > 0 && <p className="meta">{t.sortNote}</p>}
-        {results.length > 0 && (
+        <h1>{all.length === 0 ? e.noneTitle : t.found(results.length || all.length)}</h1>
+        {all.length > 0 && <p className="meta">{t.sortNote}</p>}
+        {all.length > 0 && (
+          <div className="open-tools">
+            <label className="open-filter"><input type="checkbox" checked={openOnly} onChange={(e2) => setOpenOnly(e2.target.checked)} /> {stx.filter} ({openCount})</label>
+            {!openOnly && <label className="open-filter"><input type="checkbox" checked={openFirst} onChange={(e2) => setOpenFirst(e2.target.checked)} /> {stx.sortOpen}</label>}
+          </div>
+        )}
+        {openOnly && results.length === 0 && <div className="notice">{lang === "ar" ? "لا يوجد بين نتائجك برنامج مفتوح الآن أو يفتح خلال شهر. ألغِ هذا الاختيار لترى كل النتائج ومواعيدها." : "None of your results is open now or opening within a month. Untick this to see all results and their dates."}</div>}
+        {all.length > 0 && (
           <p className="tool-strip">
             <span>{lang === "ar" ? "قبل ما تقدم:" : "Before you apply:"}</span>
             <Link href={`${t.base}/english-check${a.countries?.length === 1 ? `?country=${a.countries[0]}&level=${a.level}` : `?level=${a.level}`}`}>{lang === "ar" ? "هل درجتك في الإنجليزية تكفي؟" : "Is your English score enough?"}</Link>
@@ -81,7 +104,7 @@ export default function Quiz({ lang }) {
             {a.level === "bachelor" && <Link href={`${t.base}/school-certificate`}>{lang === "ar" ? "ثانويتك تكفي؟" : "Is your school certificate enough?"}</Link>}
           </p>
         )}
-        {results.length === 0 && <div className="notice">{e.none}</div>}
+        {all.length === 0 && <div className="notice">{e.none}</div>}
         {tries.length > 0 && (
           <div className="tries">
             {tries.map((x) => (
@@ -212,6 +235,7 @@ function Card({ p, lang }) {
   return (
     <Link className="result" href={`${t.base}/programme/${p.id}`}>
       <div className="name ltr">{p.name}</div>
+      <AppStatus dates={toDates(p.ds)} lang={lang} />
       <div className="fee">
         {known ? (
           <>
