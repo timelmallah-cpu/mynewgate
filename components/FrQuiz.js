@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Flag from "../lib/Flag";
 import { FIELD_IDS, BA_FIELD_IDS, COUNTRY_IDS, BUDGETS, DURATIONS, BA_DURATIONS, match } from "../lib/options";
-import { FR_FIELDS, frName } from "../lib/fr";
+import { FR_FIELDS, frName } from "../lib/frNames";
 import { BASE } from "../lib/site";
 
 const LEVEL_FR = { master: "Master", bachelor: "Licence (bachelor)" };

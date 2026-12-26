@@ -4,7 +4,7 @@
 // visa/residence fees, insurance) and can be changed; the result updates instantly. Nothing is saved.
 import { useState } from "react";
 import Flag from "../lib/Flag";
-import { frName } from "../lib/fr";
+import { frName } from "../lib/frNames";
 import { BASE } from "../lib/site";
 
 const num = (v) => { const n = Number(String(v).replace(/\s/g, "").replace(",", ".")); return Number.isFinite(n) && n > 0 ? n : 0; };

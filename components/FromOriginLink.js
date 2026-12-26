@@ -3,7 +3,7 @@
 // the visitor has not chosen one). Other countries' versions are never linked.
 import Link from "@/components/Link";
 import { useOrigin } from "./Origin";
-import { slugOfOrigin, FROM } from "../lib/fromOrigin";
+import { slugOfOrigin, FROM } from "../lib/fromOriginSlugs";
 
 export default function FromOriginLink({ c, cn, lang, base }) {
   const [o, loaded] = useOrigin();

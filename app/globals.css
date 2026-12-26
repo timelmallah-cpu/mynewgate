@@ -1253,6 +1253,8 @@ h1.quiz-q { font-size: 1.35rem; line-height: 1.45; font-weight: 600; margin: 0 0
 /* My plan in a minute */
 .plan-form { display: grid; gap: 14px; }
 .plan-form label, .plan-form fieldset { display: grid; gap: 6px; border: 0; padding: 0; margin: 0; }
+.plan-form fieldset, .plan-form label { min-width: 0; }
+.plan-form select, .plan-form input:not([type=radio]) { max-width: 100%; min-width: 0; width: 100%; }
 .plan-form legend, .plan-form label > span { font-weight: 700; margin-bottom: 4px; }
 .plan-form select, .plan-form input[type=number] { font: inherit; padding: 8px 10px; border: 1px solid var(--line, #dfe4ef); border-radius: 10px; max-width: 100%; }
 .plan-form .chip-radio { display: inline-flex; gap: 6px; align-items: center; margin-inline-end: 14px; font-weight: 400; }

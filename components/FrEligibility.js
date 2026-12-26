@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import Flag from "../lib/Flag";
 import { FIELD_IDS, BA_FIELD_IDS, COUNTRY_IDS, BUDGETS } from "../lib/options";
 import { SCALES, evaluate, toGerman, scoreValid } from "../lib/eligibility";
-import { FR_FIELDS, frName } from "../lib/fr";
+import { FR_FIELDS, frName } from "../lib/frNames";
 import { BASE } from "../lib/site";
 
 const START = { level: "master", field: "", countries: [], budget: "any", scale: "pct", grade: "", max: 100, min: 50, test: "ielts", score: "" };
