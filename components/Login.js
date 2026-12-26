@@ -5,7 +5,7 @@ import { T } from "../lib/i18n";
 import { ACC } from "../lib/accountText";
 import { BASE } from "../lib/site";
 
-export default function Login({ lang }) {
+export default function Login({ lang, mail = true }) {
   const a = ACC[lang];
   const base = T[lang].base;
   const [email, setEmail] = useState("");
@@ -54,11 +54,13 @@ export default function Login({ lang }) {
             <span>{a.google}</span>
           </a>
           <p className="acc-note">{a.googleNote}</p>
-          <hr className="acc-or" />
-          <p>{a.loginHow}</p>
-          <label htmlFor="acc-email">{a.email}</label>
-          <input id="acc-email" type="email" dir="ltr" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
-          <button className="btn" type="submit" disabled={state.s === "busy"}>{state.s === "busy" ? a.sending : a.send}</button>
+          {mail && <>
+            <hr className="acc-or" />
+            <p>{a.loginHow}</p>
+            <label htmlFor="acc-email">{a.email}</label>
+            <input id="acc-email" type="email" dir="ltr" autoComplete="email" inputMode="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
+            <button className="btn" type="submit" disabled={state.s === "busy"}>{state.s === "busy" ? a.sending : a.send}</button>
+          </>}
           {state.s === "err" && <p className="acc-err" role="alert">{state.m}</p>}
         </form>
       )}
