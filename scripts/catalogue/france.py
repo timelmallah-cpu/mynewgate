@@ -48,7 +48,7 @@ add(MA, "ph", "Master of Public Health (MPH)", "EHESP School of Public Health", 
     ("إنجليزي متقدم مطلوب؛ التفاصيل في أسئلة البرنامج", "Advanced English required; details in the programme FAQ"),
     ("البرنامج بالإنجليزية بالكامل في رين", "Taught entirely in English in Rennes"),
     ("التقديم على منصة EHESP بالإنجليزية مع كل الأوراق", "Apply on the EHESP platform in English with all documents"), NP, NP,
-    "https://mph.ehesp.fr/fees/", "https://mph.ehesp.fr/faq/", ("أسئلة التقديم", "Application FAQ"))
+    "https://mph.ehesp.fr/financial-information/fees/", "https://mph.ehesp.fr/faq/", ("أسئلة التقديم", "Application FAQ"))
 add(MA, "econ", "Master's programmes, international track (in English)", "Toulouse School of Economics (TSE), Université Toulouse Capitole", "Toulouse", MSC,
     ("سنتان (M1 + M2)", "2 years (M1 + M2)"),
     ("حوالي 9,450 يورو سنوياً لغير الأوروبيين: 5,500 يورو رسوم المسار الدولي + 3,950 يورو رسوم تسجيل مختلفة (للتحقق)", "About €9,450 a year for non-EU students: €5,500 international-track fee + €3,950 differentiated registration fee (to verify)"),

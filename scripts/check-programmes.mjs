@@ -21,7 +21,25 @@ const urlOf = (s) => (s && s.match(/https?:\/\/[^\s)]+/)?.[0]) || null;
 const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 BawabatAlsafar-programme-check";
 
 let pdfText = null;
-try { pdfText = (await import("unpdf")).extractText; } catch { /* PDFs are then reported as unreadable */ }
+try { await import("unpdf"); pdfText = pdfInWorker; } catch { /* PDFs are then reported as unreadable */ }
+
+// PDF text is read in a worker thread with a time limit: on 19 Dec 2026 one PDF made pdf.js loop
+// forever and the whole check hit the 45-minute job timeout twice without writing a report.
+import { Worker } from "node:worker_threads";
+const PDF_WORKER = `
+const { parentPort, workerData } = require("node:worker_threads");
+import("unpdf").then(({ extractText }) => extractText(workerData, { mergePages: true }))
+  .then((r) => parentPort.postMessage([].concat(r.text).join(" ")), () => parentPort.postMessage(""));
+`;
+function pdfInWorker(buf) {
+  return new Promise((resolve) => {
+    const w = new Worker(PDF_WORKER, { eval: true, workerData: buf });
+    const done = (t) => { clearTimeout(timer); w.terminate(); resolve(t); };
+    const timer = setTimeout(() => { console.warn("PDF took too long, skipped"); done(""); }, 60000);
+    w.once("message", (t) => done(String(t || "")));
+    w.once("error", () => done(""));
+  });
+}
 
 // Numbers we publish for the fee, e.g. "21,750 يورو" -> "21750". Small numbers (years, credits) are ignored.
 function feeNumbers(t) {
@@ -35,13 +53,34 @@ function feeNumbers(t) {
 }
 const norm = (s) => s.replace(/(\d)[,.   '’](?=\d{3}(?!\d))/g, "$1");
 
+// Drops <script>, <style> and <noscript> blocks in one pass (a regex with lazy [\s\S]*? is quadratic on
+// pages with an unclosed <script>, which can freeze the whole check).
+function dropBlocks(h) {
+  const low = h.toLowerCase();
+  let out = "", i = 0;
+  for (;;) {
+    const m = /<(script|style|noscript)\b/g; m.lastIndex = i;
+    const f = m.exec(low);
+    if (!f) return out + h.slice(i);
+    out += h.slice(i, f.index) + " ";
+    const end = low.indexOf(`</${f[1]}`, f.index);
+    if (end < 0) return out;
+    const gt = low.indexOf(">", end);
+    if (gt < 0) return out;
+    i = gt + 1;
+  }
+}
 function htmlToText(h) {
-  return h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, " ")
+  return dropBlocks(h)
     .replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/&euro;|&#8364;/g, "€").replace(/&amp;/g, "&")
     .replace(/\s+/g, " ");
 }
 
-async function fetchPage(u) {
+// Hard limit per page (network + PDF), so one stuck site can never stop the whole check.
+function fetchPage(u) {
+  return Promise.race([fetchPage1(u), new Promise((r) => setTimeout(() => r({ status: 0, error: "hard timeout", text: "" }), 150000))]);
+}
+async function fetchPage1(u) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 40000);
   try {
@@ -51,8 +90,11 @@ async function fetchPage(u) {
     if (r.ok) {
       if (/pdf/i.test(type) || /\.pdf($|\?)/i.test(r.url)) {
         const buf = new Uint8Array(await r.arrayBuffer());
-        text = pdfText ? [].concat((await pdfText(buf, { mergePages: true })).text).join(" ") : "";
-      } else text = htmlToText(await r.text());
+        text = pdfText ? await pdfText(buf) : "";
+      } else {
+        const html = await r.text();
+        text = htmlToText(html.length > 3e6 ? html.slice(0, 3e6) : html);
+      }
     }
     return { status: r.status, final: r.url, text };
   } catch (e) {
@@ -68,7 +110,9 @@ const byHost = {};
 for (const u of urls) (byHost[new URL(u).host] ||= []).push(u);
 const pages = new Map();
 const hosts = Object.values(byHost);
-let h = 0;
+let h = 0, done = 0;
+// The job has 45 minutes; stop opening pages after 33 so the report is always written.
+const START = Date.now(), BUDGET = 33 * 60000;
 // One request at a time per university site, eight sites in parallel.
 await Promise.all(Array.from({ length: 8 }, async () => {
   while (h < hosts.length) {
@@ -76,7 +120,11 @@ await Promise.all(Array.from({ length: 8 }, async () => {
     // DAAD blocks fast repeated requests.
     const gap = /daad\.de/.test(list[0]) ? 4000 : 700;
     for (const u of list) {
+      if (Date.now() - START > BUDGET) { pages.set(u, { status: 0, error: "not checked (time limit)", text: "" }); continue; }
+      const t0 = Date.now();
       let pg = await fetchPage(u);
+      if (Date.now() - t0 > 30000) console.log(`slow page (${Math.round((Date.now() - t0) / 1000)} s): ${u}`);
+      if (++done % 50 === 0) console.log(`${done}/${urls.length} pages, ${Math.round((Date.now() - START) / 60000)} min`);
       if (pg.status === 0 || pg.status >= 500) { await new Promise((r) => setTimeout(r, 8000)); pg = await fetchPage(u); }
       pages.set(u, pg);
       await new Promise((r) => setTimeout(r, gap));

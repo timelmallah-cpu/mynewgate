@@ -52,10 +52,10 @@ R.append(P(field="cs", name="Computer Science", uni=ELTE, city="Budapest", deg=(
            req="https://csmsc.elte.hu/", req_note=("صفحة برامج ماجستير علوم الحاسب والبيانات في ELTE", "ELTE computer science and data science MSc page"),
            apply="https://csmsc.elte.hu/", apply_note=("معلومات التقديم والرسوم", "Application and fee information")))
 R.append(P(field="ds", name="Data Science", uni=ELTE, city="Budapest", deg=("MSc (Data Scientist)", "MSc (Data Scientist)"), dur=SEM4,
-           fee=SEM_EUR("3,200"), adm=("رسوم طلب 80 يورو", "€80 application fee"), dl=ELTE_DL, en=ELTE_EN,
+           fee=SEM_EUR("3,200"), adm=("رسوم طلب 150 يورو تُدفع مرة واحدة", "One-time application fee of €150"), dl=("لدفعة سبتمبر 2027: 15 مارس 2027", "September 2027 intake: 15 March 2027"), en=ELTE_EN,
            other=("أول قسم صناعي في ELTE بدعم من Deutsche Telekom؛ " + ELTE_PAY[0], "ELTE's first industrial department, supported by Deutsche Telekom; " + ELTE_PAY[1]),
-           how=ELTE_HOW, living=LIV_BUD, house=ELTE_HOUSE, src="https://www.inf.elte.hu/data-science-msc-elte",
-           req="https://www.inf.elte.hu/data-science-msc-elte", req_note=("صفحة البرنامج: الشروط والرسوم والموعد", "Programme page: requirements, fees and deadline"),
+           how=ELTE_HOW, living=LIV_BUD, house=ELTE_HOUSE, src="https://apply.elte.hu/courses/course/352-msc-data-science",
+           req="https://apply.elte.hu/courses/course/352-msc-data-science", req_note=("صفحة البرنامج: الشروط والرسوم والموعد", "Programme page: requirements, fees and deadline"),
            apply="https://apply.elte.hu/enter/280", apply_note=("صفحة البرنامج على منصة التقديم", "Programme page on the application platform")))
 R.append(P(field="ph", name="Health Policy, Planning and Financing", uni=ELTE, city="Budapest", deg=("MSc", "MSc"), dur=NP,
            fee=SEM_EUR("3,500"), adm=("رسوم طلب 100 يورو حتى 15 يناير 2027، ثم 150 يورو، ثم 200 يورو في الفترة الأخيرة", "€100 application fee until 15 January 2027, then €150, then €200 in the last period"),
@@ -65,9 +65,9 @@ R.append(P(field="ph", name="Health Policy, Planning and Financing", uni=ELTE, c
            other=("تنبيه: سياسات واقتصاديات صحية أكثر منه صحة عامة تقليدية؛ يجمع الاقتصاد والسياسات والتمويل والإحصاء",
                   "Warning: health policy and economics rather than classic public health; combines economics, policy, finance and statistics"),
            how=("التقديم الإلكتروني عبر ELTE", "Online application through ELTE"), living=LIV_BUD, house=ELTE_HOUSE,
-           src="https://www.elte.hu/en/node/320604", req="https://www.elte.hu/en/node/320604",
+           src="https://www.elte.hu/en/health-policy-planning-and-financing-msc", req="https://www.elte.hu/en/health-policy-planning-and-financing-msc",
            req_note=("صفحة البرنامج: الرسوم وفترات التقديم", "Programme page: fees and application periods"),
-           apply="https://www.elte.hu/en/node/320604", apply_note=("التقديم من صفحة البرنامج", "Apply from the programme page")))
+           apply="https://www.elte.hu/en/health-policy-planning-and-financing-msc", apply_note=("التقديم من صفحة البرنامج", "Apply from the programme page")))
 
 # ---------- Corvinus University of Budapest ----------
 COR = "Corvinus University of Budapest"

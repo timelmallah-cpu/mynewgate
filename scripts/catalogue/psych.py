@@ -59,7 +59,7 @@ ma("hu", "Psychology MA", ELTE, "Budapest", ("سنتان (4 فصول دراسي�
    ("بكالوريوس في علم النفس أو مجال قريب بحد أدنى 100 ساعة معتمدة في علم النفس؛ امتحان قبول (مناقشة مقال، وتقييم الخطاب والسيرة الذاتية، وبحث مكتوب سابق)؛ تخصصان: علم النفس الإكلينيكي والصحي، والإرشاد وعلم النفس التربوي، ولا يبدأ التخصص إلا بـ12 طالباً على الأقل",
     "A bachelor's in Psychology or a related field with at least 100 ECTS in psychology; entrance exam (article discussion, letter and CV, and a previous written paper); two specialisations, Clinical and Health Psychology and Counselling and Educational Psychology, each starting only with at least 12 students"),
    ("التقديم الإلكتروني على بوابة ELTE", "Online on ELTE's application portal"),
-   "https://ppk.elte.hu/en/node/238348", "https://www.elte.hu/en/psychology-ma")
+   "https://ppk.elte.hu/en/psychology-ma", "https://www.elte.hu/en/psychology-ma")
 
 # ---------- Netherlands: Groningen and Twente ----------
 ba("nl", "Psychology (English-taught)", "University of Groningen", "Groningen", ("3 سنوات (180 ساعة معتمدة)", "3 years (180 EC)"),
@@ -70,7 +70,7 @@ ba("nl", "Psychology (English-taught)", "University of Groningen", "Groningen", 
    ("عدد محدود (numerus fixus) بحد أقصى 225 طالباً سنوياً مع إجراءات اختيار؛ الرياضيات ليست شرطاً لكن يُنصح بها بقوة",
     "Fixed quota (numerus fixus) of at most 225 students a year with a selection procedure; mathematics is not required but strongly recommended"),
    ("التقديم على Studielink ثم إجراءات الاختيار في الجامعة", "Apply via Studielink, then the university's selection procedure"),
-   "https://www.rug.nl/bachelors/psychology-en/admission-and-application", "https://www.rug.nl/gmw/bachelors/psychology/selectieprocedure-bachelor-psychology-en")
+   "https://www.rug.nl/bachelors/psychology-en/", "https://www.rug.nl/gmw/bachelors/psychology/selectieprocedure-bachelor-psychology-en")
 ma("nl", "Psychology (MSc)", "University of Groningen", "Groningen", Y1,
    ("22,800 يورو سنوياً لغير الأوروبيين في 2027/2028 (22,200 يورو في 2026/2027)", "€22,800 a year for non-EU students in 2027/2028 (€22,200 in 2026/2027)"),
    NP,

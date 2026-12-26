@@ -92,7 +92,7 @@ append_master("كرواتيا", "croatia")
 SK = []
 SK_HOW = ("طلب إلكتروني في نظام الجامعة (AIS) ودفع رسوم التقديم، ثم تصريح الإقامة المؤقتة للدراسة من السفارة السلوفاكية", "E-application in the university system (AIS) and the application fee, then the temporary residence permit for study via the Slovak embassy")
 
-FEI = "https://www.fei.stuba.sk/2281"
+FEI = "https://www.fei.stuba.sk/en/applicants/applicants/how-to-start-to-study/admission-process/admission-process-for-masterss-degree-studies"
 for name, ar, en in [
     ("Electronics and Photonics", "الإلكترونيات والفوتونيات (15 مقعداً)", "Electronics and photonics (15 places)"),
     ("Management in Nuclear", "الإدارة في قطاع الطاقة النووية (21 مقعداً)", "Management in the nuclear sector (21 places)"),

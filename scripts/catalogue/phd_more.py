@@ -53,7 +53,7 @@ add(CH, "eng", "Doctoral Program in Electrical Engineering (EDEE)", "EPFL", "Lau
 add(CH, "sci", "Doctoral Program in Mathematics (EDMA)", "EPFL", "Lausanne", PHD, CH_DUR, CH_FREE, NP,
     ("ثلاثة مواعيد في السنة: 1 ديسمبر و15 أبريل و15 سبتمبر", "Three deadlines a year: 1 December, 15 April and 15 September"), CH_EN,
     (CH_PAY[0] + "؛ قد تُطلب مقررات تمهيدية", CH_PAY[1] + "; prerequisites and additional courses may be required"), CH_HOW, NP, NP,
-    "https://www.epfl.ch/education/phd/edma-mathematics/fr/edma-comment-candidater/", "https://epfl.ch/education/admission/phd-admission-criteria-and-application/")
+    "https://www.epfl.ch/education/phd/edma-mathematics/edma-how-to-apply/", "https://epfl.ch/education/admission/phd-admission-criteria-and-application/")
 write("سويسرا", "Switzerland", "switzerland", CH, level="doctorate")
 
 # ---------- Denmark (DTU) ----------

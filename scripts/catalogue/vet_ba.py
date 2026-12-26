@@ -48,7 +48,7 @@ add("sk", "General Veterinary Medicine (6-year programme in English)", "Universi
     NP,
     ("امتحان قبول كتابي (أونلاين) في الأحياء والكيمياء؛ إثبات عمل مع طبيب بيطري خاص يضيف 5 نقاط", "Written entrance exam (online) in Biology and Chemistry; proof of work with a private vet adds 5 points"),
     ("إرسال ملف التقديم بالبريد الإلكتروني إلى مكتب الدراسة (zas@uvlf.sk) ثم دعوة لامتحان القبول", "Send the application file by email to the Study Office (zas@uvlf.sk), then an invitation to the entrance exam"),
-    "https://www.uvlf.sk/en/information-for-students/payments-fees", "https://www.uvlf.sk/en/general-veterinary-medicine-6-year-study-programme/requirements-for-admission")
+    "https://www.uvlf.sk/en/general-information/payments-fees", "https://www.uvlf.sk/en/general-veterinary-medicine-6-year-study-programme/requirements-for-admission")
 
 # ---------- Czechia ----------
 add("cz", "Veterinary Medicine (Master's programme in English)", "University of Veterinary Sciences Brno (VETUNI)", "Brno",

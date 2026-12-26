@@ -23,7 +23,7 @@ def eur(usd):
 
 # ---------------- Boğaziçi University (state university, Istanbul; all teaching in English)
 BU = "Boğaziçi University"
-BU_FEES = "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T121621-tuition_fees_for_international_undergraduate_and_graduate_students_2026-2027_intake(1).pdf"
+BU_FEES = "https://globalstudents.bogazici.edu.tr/en/pages/tuition-fees/3022"
 BU_REQ = "https://adaylar.bogazici.edu.tr/en-EN/Archive/Subat2026/StudentsFromAbroad/Law"
 BU_APPLY = "https://adaylar.bogazici.edu.tr/en-EN/Page/Admissions/StudentsFromAbroad/All"
 BU_DUR = ("4 سنوات (8 فصول)، وسنة تحضيرية للإنجليزية لمن يحتاجها", "4 years (8 semesters), plus an English preparatory year if needed")
@@ -47,6 +47,9 @@ def bu_fee(usd, faculty):
 F_ENG = ("كلية الهندسة", "Faculty of Engineering")
 F_EAS = ("كلية الاقتصاد والعلوم الإدارية", "Faculty of Economics and Administrative Sciences")
 F_HUM = ("كلية العلوم الإنسانية والاجتماعية", "Faculty of Humanities and Social Sciences")
+# Weekly review 19 Dec 2026: the 2026/2027 fee PDF is gone; the current fee page gives US$10,000/year for this faculty (year not named).
+HUM_FEE = ("حوالي 3,640 يورو للفصل (4,000 دولار أمريكي للفصل لطلاب الحصة الدولية في كلية العلوم الإنسانية والاجتماعية حسب ملف رسوم دفعة 2026/2027؛ صفحة الرسوم الحالية في الجامعة تذكر 10,000 دولار في السنة لهذه الكلية دون ذكر العام الدراسي، للتحقق؛ بسعر البنك المركزي الأوروبي في 17 نوفمبر 2026)",
+           "About €3,640 per semester (US$4,000 per semester for international-quota students in the Faculty of Humanities and Social Sciences according to the 2026/2027 intake fee file; the university's current fee page gives US$10,000 a year for this faculty without naming the academic year, to verify; ECB rate of 17 November 2026)")
 ROWS_TR = []
 for field, name, usd, fac, adm, other in [
     ("cs", "Computer Engineering", 5000, F_ENG, ADM_ENG, ("هندسة الحاسب", "Computer engineering")),
@@ -62,7 +65,7 @@ for field, name, usd, fac, adm, other in [
     ("hum", "History", 4000, F_HUM, ADM_SOC, ("التاريخ", "History")),
     ("hum", "Linguistics", 4000, F_HUM, ADM_SOC, ("اللسانيات", "Linguistics")),
 ]:
-    ROWS_TR.append(P(field=field, name=name, uni=BU, city="Istanbul", deg=("بكالوريوس", "Bachelor's degree"), dur=BU_DUR, fee=bu_fee(usd, fac),
+    ROWS_TR.append(P(field=field, name=name, uni=BU, city="Istanbul", deg=("بكالوريوس", "Bachelor's degree"), dur=BU_DUR, fee=HUM_FEE if fac is F_HUM else bu_fee(usd, fac),
                      adm=adm, dl=BU_DL, en=BU_EN, other=other, how=BU_HOW, living=NP, house=NP, src=BU_FEES, req=BU_REQ,
                      req_note=NOTE_R, apply=BU_APPLY, apply_note=NOTE_A))
 

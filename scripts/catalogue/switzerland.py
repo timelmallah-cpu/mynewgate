@@ -38,7 +38,7 @@ EPFL_EN = ("الجامعة توصي بمستوى C1 في الإنجليزية ل
 EPFL_OTHER = ("رسوم التقديم 150 فرنك لمن معه بكالوريوس من خارج سويسرا، ورسوم إضافية 50 فرنك كل فصل. منحة التميز (Excellence Fellowship) تعطي 10,000 فرنك للفصل لعدد محدود ولا تغطي الرسوم الدراسية؛ ضع علامة عليها في طلب التقديم",
               "The application fee is CHF 150 for bachelor's degrees from outside Switzerland, plus CHF 50 in other charges each semester. The Excellence Fellowship pays CHF 10,000 per semester to a limited number and does not cover tuition; tick it on the application form")
 EPFL_HOW = ("التقديم أونلاين على نموذج الماجستير في موقع EPFL", "Apply online with EPFL's master's application form")
-EPFL_SRC = "https://www.epfl.ch/education/master/how-to-apply/"
+EPFL_SRC = "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/"
 for name, field in [("Master in Computer Science", "cs"), ("Master in Data Science", "ds"), ("Master in Financial Engineering", "econ"),
                     ("Master in Management, Technology and Entrepreneurship", "bus"), ("Master in Energy Science and Technology", "eng"),
                     ("Master in Robotics", "eng"), ("Master in Communication Systems", "cs")]:

@@ -34,12 +34,12 @@ PS_APPLY = "https://universite-paris-saclay.fr/en/admission/etudiants-internatio
 PS_OTHER = ("القبول انتقائي والأماكن محدودة", "Selective admission with limited places")
 add("cs", "M1 Human Computer Interaction", PS, "Gif-sur-Yvette", M1, PS_FEE, PS_DL,
     ("IELTS 6.0 أو TOEFL 90 أو TOEIC 785، ومن درس بالإنجليزية قد يُعفى", "IELTS 6.0, TOEFL 90 or TOEIC 785; a degree taught in English may give a waiver"),
-    PS_OTHER, PS_HOW, NP, "https://www.universite-paris-saclay.fr/en/education/master/computer-science/m1-human-computer-interaction", PS_APPLY)
+    PS_OTHER, PS_HOW, NP, "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-human-computer-interaction", PS_APPLY)
 add("cs", "M1 Artificial Intelligence", PS, "Gif-sur-Yvette", M1, PS_FEE, PS_DL, PS_EN,
     ("مسار انتقائي جداً: 500 إلى 1,500 متقدم لحوالي 25 مقعداً في السنة الأولى حسب موقع البرنامج", "Very selective: 500-1,500 applicants for about 25 first-year places, per the programme site"),
     PS_HOW, NP, "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-artificial-intelligence", PS_APPLY)
 add("ds", "M1 Data, Knowledge and Hybrid Artificial Intelligence (DKAI)", PS, "Gif-sur-Yvette", M1, PS_FEE, PS_DL, PS_EN, PS_OTHER, PS_HOW, NP,
-    "https://www.universite-paris-saclay.fr/en/formation/master/computer-science/m1-data-science", PS_APPLY)
+    "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-data-knowledge-and-hybrid-artificial-intelligence-dkai", PS_APPLY)
 add("cs", "M1 Distributed, Parallel, and Quantum Computing (DiPaQ)", PS, "Gif-sur-Yvette", M1, PS_FEE, PS_DL, PS_EN, PS_OTHER, PS_HOW, NP,
     "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/distributed-parallel-and-quantum-computing-m1-dipaq", PS_APPLY)
 add("econ", "M1 Economics", PS, "Gif-sur-Yvette", M1, PS_FEE, PS_DL, PS_EN,
@@ -72,8 +72,8 @@ for field, name, url in [
     ("eng", "Master in Biomedical Engineering (BME-Paris): BioMechanics", "https://u-paris.fr/language/en/master-in-biomedical-engineering-biomechanics-biomech/"),
     ("eng", "Master in Biomedical Engineering (BME-Paris): NeuroTechnologies", "https://u-paris.fr/master-in-biomedical-engineering-bme-paris-neurotechnologies-neurotech-track/"),
     ("eng", "Master in Biomedical Engineering (BME-Paris): BioImaging", "https://u-paris.fr/language/en/master-in-biomedical-engineering-biomaging-bim/"),
-    ("eng", "Master in Biomedical Engineering (BME-Paris): Molecular and Cellular Biotherapies", "https://u-paris.fr/en/master-in-biomedical-engineering-molecular-and-cellular-biotherapies-mcb/"),
-    ("law", "Master in Comparative Law: Common Law", "https://u-paris.fr/en/master-in-comparative-law-common-law/"),
+    ("eng", "Master in Biomedical Engineering (BME-Paris): Molecular and Cellular Biotherapies", "https://u-paris.fr/language/en/master-in-biomedical-engineering-molecular-and-cellular-biotherapies-mcb/"),
+    ("law", "Master in Comparative Law: Common Law", "https://u-paris.fr/language/en/master-in-comparative-law-common-law/"),
     ("cs", "Master in Cognitive Science: Computational Neuroscience and Artificial Intelligence (NCIA)", "https://u-paris.fr/master-in-cognitive-science-computational-neuroscience-and-artificial-intelligence-ncia/"),
     ("cs", "Master in Cognitive Science: Computational Linguistics and Artificial Intelligence (LING)", "https://u-paris.fr/110391-2/"),
 ]:
@@ -88,7 +88,7 @@ UCA = "Université Côte d'Azur"
 UCA_DL = ("تجتمع اللجنة كل شهر، والرد خلال شهرين من اكتمال الملف على eCandidat", "The committee meets every month; expect a reply within two months of your eCandidat file being complete")
 UCA_EN = ("مستوى B2 على الأقل في الإنجليزية لغير الناطقين بها", "English at least at B2 for applicants from non-English-speaking countries")
 UCA_HOW = ("التقديم على eCandidat، ثم Études en France ومقابلة Campus France قبل التأشيرة", "Apply on eCandidat, then Études en France and the Campus France interview before the visa")
-UCA_SRC = "https://univ-cotedazur.eu/msc-programs/tuition-fees/are-you-a-european-student/international-students"
+UCA_SRC = "https://univ-cotedazur.eu/msc-programs/fees-and-funding/tuition-fees/international-students"
 for field, name, n, city in [
     ("ds", "MSc Biobanks and Complex Data Management", 5500, "Nice"),
     ("bus", "MSc Management of the Flavor & Fragrance Industry", 5000, "Grasse"),
