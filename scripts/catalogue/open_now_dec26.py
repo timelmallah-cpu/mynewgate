@@ -1,0 +1,94 @@
+# Programmes open now or opening soon (added 27 Dec 2026, Hatem: "ضيف"). Append-only (helpers.append_extra);
+# re-run after the countries' own scripts (finland.py, denmark.py, sweden.py).
+# Aalto University: master's application period for autumn 2027 is 7 December 2026 - 5 January 2027 (23:59 UTC+2),
+# official "Apply to master's programmes" page; non-EU fees per academic year from the official tuition fee page
+# (rights to study from 1 August 2025): technology €17,000, arts and architecture €20,000, multidisciplinary €17,000.
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import NP
+from helpers import add, append_extra
+
+REVIEWED = "2026-12-27"
+MA = {}
+C = {"fi": ("فنلندا", "finland"), "dk": ("الدنمارك", "denmark"), "se": ("السويد", "sweden")}
+
+
+def ma(cc, field, name, uni, city, deg, dur, fee, adm, dl, en, other, how, src, apply=None):
+    add(MA.setdefault(cc, []), field, name, uni, city, deg, dur, fee, adm, dl, en, other, how, NP, NP, src, apply or src)
+
+
+# ---------- Finland: Aalto University (Espoo) ----------
+AALTO_DEG = ("ماجستير العلوم في التكنولوجيا (MSc Tech)", "Master of Science (Technology)")
+AALTO_ARCH_DEG = ("ماجستير العلوم في العمارة", "Master of Science (Architecture)")
+Y2 = ("سنتان بدوام كامل (120 ساعة معتمدة)", "2 years full-time (120 ECTS)")
+AALTO_DL = ("لدفعة خريف 2027: التقديم من 7 ديسمبر 2026 حتى 5 يناير 2027 الساعة 23:59 بتوقيت UTC+2، عبر Studyinfo، ثم رفع المستندات خلال أيام بعد إغلاق التقديم حسب تعليمات الجامعة",
+            "For autumn 2027: apply from 7 December 2026 to 5 January 2027, 23:59 UTC+2, in Studyinfo; documents are uploaded shortly after, as the university instructs")
+AALTO_EN = ("حسب شروط اللغة العامة في Aalto لكل برامج الماجستير (IELTS أو TOEFL أو غيرهما؛ الحد الأدنى في صفحة التقديم الرسمية، للتحقق)",
+            "Aalto's general language requirements for all master's programmes (IELTS, TOEFL or others; minimum scores on the official application page, to verify)")
+AALTO_HOW = ("التقديم عبر Studyinfo.fi في فترة التقديم، مع رسوم طلب 100 يورو لغير الأوروبيين في فنلندا، ثم رفع المستندات المطلوبة. توجد منح محدودة في صورة إعفاء من الرسوم لأفضل المتقدمين",
+             "Apply in Studyinfo.fi during the application period (a €100 application fee for non-EU applicants in Finland), then upload the required documents. A few tuition waivers go to the top applicants")
+FEE17 = ("17,000 يورو سنوياً لغير الأوروبيين (رسوم Aalto للتكنولوجيا لمن يبدأ من أغسطس 2025 وما بعده)", "€17,000 a year for non-EU students (Aalto technology fee for studies starting from August 2025)")
+FEE20 = ("20,000 يورو سنوياً لغير الأوروبيين (رسوم Aalto للفنون والعمارة لمن يبدأ من أغسطس 2025 وما بعده)", "€20,000 a year for non-EU students (Aalto arts and architecture fee for studies starting from August 2025)")
+FEE17M = ("17,000 يورو سنوياً لغير الأوروبيين (رسوم برامج Aalto متعددة التخصصات لمن يبدأ من أغسطس 2025 وما بعده)", "€17,000 a year for non-EU students (Aalto multidisciplinary programme fee for studies starting from August 2025)")
+REL = ("بكالوريوس في مجال قريب من البرنامج، ثم تقييم حسب معايير البرنامج", "A relevant bachelor's degree, then evaluation against the programme's criteria")
+
+aalto = [
+    ("cs", "Software and Service Engineering - Computer, Communication and Information Sciences", AALTO_DEG, FEE17,
+     ("هندسة البرمجيات والخدمات الرقمية: تصميم وتطوير وتشغيل أنظمة البرمجيات", "Software and service engineering: designing, building and running software systems"),
+     "https://www.aalto.fi/en/study-options/software-and-service-engineering-computer-communication-and-information-sciences-master-of-science"),
+    ("ds", "Signal Processing and Data Science - Computer, Communication and Information Sciences", AALTO_DEG, FEE17,
+     ("معالجة الإشارات وعلوم البيانات، مع تعلم الآلة وخوارزميات التحسين", "Signal processing and data science, with machine learning and optimisation"),
+     "https://www.aalto.fi/en/study-options/signal-processing-and-data-science-computer-communication-and-information-sciences-master-of-science"),
+    ("arch", "Architecture, Master of Science (Architecture)", AALTO_ARCH_DEG, FEE20,
+     ("العمارة: تصميم بيئة مبنية مستدامة في سياقات حقيقية؛ يُطلب ملف أعمال حسب شروط البرنامج", "Architecture: designing sustainable built environments in real contexts; a portfolio is required as the programme states"),
+     "https://www.aalto.fi/en/study-options/architecture-master-of-science-in-architecture"),
+    ("urb", "Urban Studies and Planning in Real Estate Economics", AALTO_DEG, FEE17M,
+     ("الدراسات والتخطيط العمراني بتركيز على اقتصاديات العقارات (برنامج متعدد التخصصات)", "Urban studies and planning with a real estate economics focus (multidisciplinary programme)"),
+     "https://www.aalto.fi/en/study-options/urban-studies-and-planning-in-real-estate-economics-master-of-science-technology"),
+    ("sci", "Life Science Technologies, Master of Science (Technology)", AALTO_DEG, FEE17,
+     ("تقنيات علوم الحياة: الهندسة الحيوية والتصوير الطبي وعلوم الأعصاب وغيرها من المسارات", "Life science technologies: bioengineering, biomedical imaging, neuroscience and other majors"),
+     "https://www.aalto.fi/study-options/masters-programme-in-life-science-technologies"),
+    ("eng", "Automation and Electrical Engineering, Master of Science (Technology)", AALTO_DEG, FEE17,
+     ("الأتمتة والهندسة الكهربائية: الأنظمة الذكية والطاقة والتحكم والروبوتات", "Automation and electrical engineering: smart systems, power, control and robotics"),
+     "https://www.aalto.fi/study-options/masters-programme-in-automation-and-electrical-engineering"),
+]
+for field, name, deg, fee, other, src in aalto:
+    ma("fi", field, name, "Aalto University", "Espoo", deg, Y2, fee, REL, AALTO_DL, AALTO_EN, other, AALTO_HOW, src)
+
+
+# ---------- Denmark: Technical University of Denmark (DTU), Kongens Lyngby ----------
+# Autumn intake: portal opens 1 December, non-EU deadline 15 January (application fee €100 for up to two programmes,
+# language test by the same date); official DTU "Important dates and deadlines - Autumn" and "Application fee" pages.
+# Fee: same official text as the DTU rows already in denmark.csv (€7,500 per semester).
+DTU_DEG = ("ماجستير العلوم في الهندسة (MSc Eng)", "Master of Science in Engineering (MSc Eng)")
+DTU_FEE = ("7,500 يورو للفصل الدراسي (30,000 يورو للبرنامج كاملاً)؛ ودفعة الفصل الأول قبل 1 مايو بدون تقسيط", "€7,500 per semester (€30,000 for the whole programme); the first semester is paid by 1 May, no instalments")
+DTU_DL = ("لدفعة سبتمبر 2027: التقديم لغير الأوروبيين من 1 ديسمبر 2026 حتى 15 يناير 2027 (ومعه رسوم الطلب 100 يورو لبرنامجين كحد أقصى)",
+          "For September 2027: non-EU applications from 1 December 2026 to 15 January 2027 (with the €100 application fee, which covers up to two programmes)")
+DTU_EN = ("إثبات الإنجليزية (IELTS أو TOEFL أو CAE) قبل 15 يناير 2027؛ الدرجات المطلوبة في صفحة شروط DTU", "Proof of English (IELTS, TOEFL or CAE) by 15 January 2027; required scores on DTU's requirements page")
+DTU_HOW = ("التقديم أونلاين على بوابة DTU ودفع رسوم الطلب. توجد منح إعفاء من الرسوم لعدد محدود من المتفوقين غير الأوروبيين لدفعة الخريف فقط، وتحتاج خطاباً شخصياً منفصلاً مع الطلب",
+           "Apply online in the DTU portal and pay the application fee. A few tuition fee waivers go to excellent non-EU applicants for the autumn intake only; they need a separate personal statement with the application")
+DTU_Y2 = ("سنتان (120 ساعة معتمدة)", "2 years (120 ECTS)")
+DTU_BASE = "https://dtu.dk/english/education/graduate/msc-programmes/"
+dtu = [
+    ("ds", "MSc Human-Centered Artificial Intelligence", "human-centered-artificial-intelligence",
+     ("بكالوريوس في تقنية المعلومات أو علوم الحاسب أو مجال قريب", "A bachelor's in ICT, computer science or a related field"),
+     ("الذكاء الاصطناعي المتمحور حول الإنسان: تجربة المستخدم والأنظمة الذكية والوسائط الرقمية", "Human-centred AI: user experience, intelligent systems and digital media")),
+    ("ds", "MSc Mathematical Modelling and Computation", "mathematical-modelling-and-computation", REL,
+     ("النمذجة الرياضية والحوسبة لتطبيقات الصناعة والمال والطاقة والأحياء", "Mathematical modelling and computation for industry, finance, energy and biology")),
+    ("bus", "MSc Business Analytics", "business-analytics", REL,
+     ("تحليلات الأعمال: البيانات والتحسين ودعم القرار في الشركات", "Business analytics: data, optimisation and decision support in companies")),
+    ("eng", "MSc Biomedical Engineering", "biomedical-engineering", REL,
+     ("الهندسة الطبية الحيوية: الأجهزة والتصوير والإشارات الطبية", "Biomedical engineering: devices, imaging and medical signals")),
+    ("eng", "MSc Wind Energy", "wind-energy", REL,
+     ("طاقة الرياح: تصميم التوربينات ومزارع الرياح وأنظمتها", "Wind energy: turbines, wind farms and their systems")),
+    ("env", "MSc Sustainable Energy Systems", "sustainable-energy-systems", REL,
+     ("أنظمة الطاقة المستدامة، مع تخصصات منها أنظمة الطاقة الرقمية", "Sustainable energy systems, with specialisations such as digital energy systems")),
+]
+for field, name, slug, adm, other in dtu:
+    ma("dk", field, name, "Technical University of Denmark (DTU)", "Kongens Lyngby", DTU_DEG, DTU_Y2, DTU_FEE, adm, DTU_DL, DTU_EN, other, DTU_HOW, DTU_BASE + slug)
+
+
+if __name__ == "__main__":
+    for cc, lst in MA.items():
+        append_extra(C[cc][0], C[cc][1], lst, REVIEWED)
+    print("open_now_dec26:", sum(map(len, MA.values())), "master's")
