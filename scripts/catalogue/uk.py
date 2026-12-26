@@ -33,7 +33,7 @@ H21 = "بكالوريوس بتقدير يعادل 2:1 البريطاني"
 H22 = "بكالوريوس بتقدير يعادل 2:2 البريطاني"
 GL = "https://www.gla.ac.uk/postgraduate/taught/"
 for field, name, slug, gbp, city, adm, other, dl, en in [
-    ("ds", "MSc Data Science & Artificial Intelligence", "datascience/englangers/", 34815, "Glasgow",
+    ("ds", "MSc Data Science & Artificial Intelligence", "data-science-artificial-intelligence/", 34815, "Glasgow",
      (f"{H21} في أي تخصص يكون فيه الحاسب مادة رئيسية (50% على الأقل من المقررات في الحاسب، مع البرمجة المتقدمة)", "A 2:1 honours degree (or equivalent) with computing as a major subject (at least 50% of credits in computing, including advanced programming)"),
      ("علوم البيانات والذكاء الاصطناعي في مدرسة علوم الحاسب", "Data science and AI at the School of Computing Science"), G_DL,
      ("IELTS Academic بمجموع 6.5 مع كتابة 6.5 ولا مهارة أقل من 6.0، أو كتابة 6.0 والباقي 6.5 على الأقل", "IELTS Academic 6.5 overall with writing 6.5 and no subtest below 6.0, or writing 6.0 and the rest at least 6.5")),
@@ -45,7 +45,7 @@ for field, name, slug, gbp, city, adm, other, dl, en in [
      ("التاريخ العالمي", "Global history"), G_DL, G_EN),
     ("hum", "MSc Museum Studies", "museumstudies/", 28275, "Glasgow", (f"{H21} في أي تخصص (وقد يُقبل 2:2 مع خطاب شخصي)", "A 2:1 honours degree (or equivalent) in any subject (a 2:2 may be considered with a personal statement)"),
      ("دراسات المتاحف بالاستفادة من متاحف الجامعة والمدينة", "Museum studies using the university's and city's collections"), G_DL, G_EN),
-    ("hum", "MSc Translation & Intercultural Communication", "translationstudies", 28275, "Glasgow",
+    ("hum", "MSc Translation & Intercultural Communication", "translation-intercultural-communication/", 28275, "Glasgow",
      (f"{H22} في أي تخصص، مع لغة أخرى غير الإنجليزية بمستوى C1 (العربية مثلاً)", "A 2:2 honours degree (or equivalent) in any subject, plus another language besides English at C1 (Arabic, for example)"),
      ("الترجمة والتواصل بين الثقافات", "Translation and intercultural communication"), G_DL, G_EN),
     ("ph", "MSc Clinical Trials", "clinical-trials/", 31515, "Glasgow",
@@ -124,13 +124,13 @@ def nfee(gbp):
 
 
 for field, name, slug, gbp, adm, other, en in [
-    ("food", "MSc Food Production Management", "food-innovation-and-management-msc", 34800,
+    ("food", "MSc Food Production Management", "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/food-innovation-and-management-msc.html", 34800,
      ("بكالوريوس بتقدير 2:2 أو أعلى في العلوم الطبيعية أو التطبيقية أو الهندسة (كيميائية أو زراعية أو هندسة أغذية مثلاً)", "A 2:2 or above in a natural or applied science or an engineering discipline (e.g. chemical, agricultural or food engineering)"),
      ("علوم الأغذية مع الإدارة في الصناعات الغذائية، بالاشتراك مع كلية الأعمال", "Food science with management for the food industry, taught with the business school"), N_EN),
-    ("food", "MSc Nutritional Sciences", "nutritional-sciences-msc", 34800,
+    ("food", "MSc Nutritional Sciences", "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/nutritional-sciences-msc.html", 34800,
      ("بكالوريوس بتقدير 2:2 في العلوم البيولوجية (غير التغذية أو تخصص قريب منها)، مثل الأحياء أو علم وظائف الأعضاء أو علوم الرياضة أو علوم الأغذية (للتحقق من صفحة البرنامج)", "A 2:2 in a biological science (not nutrition or a closely related degree), such as biology, physiology, sports science or food science (to verify on the course page)"),
      ("علوم التغذية في حرم ساتون بونينغتون", "Nutritional sciences at the Sutton Bonington campus"), N_EN),
-    ("sport", "MSc Applied Sport and Exercise Medicine", "applied-sport-and-exercise-medicine-msc", 31700,
+    ("sport", "MSc Applied Sport and Exercise Medicine", "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/applied-sport-and-exercise-medicine-msc.html", 31700,
      ("بكالوريوس بتقدير 2:1 في تخصص قريب مثل علوم الرياضة أو الأحياء البشرية أو علم الأوبئة أو التغذية البشرية (وقد يُقبل 2:2 لبعض الحالات)", "A 2:1 in a relevant subject such as sports science, human biology, epidemiology or human nutrition (a 2:2 may be considered case by case)"),
      ("طب الرياضة والتمارين لغير الأطباء، مع تدريب في الإسعاف الميداني في الفعاليات الرياضية", "Sport and exercise medicine for non-clinical graduates, with pitch-side emergency care at sports events"), N_EN),
     ("tour", "MSc International Tourism Management and Marketing", "International-Tourism-Management-and-Marketing-MSc", 31700,
@@ -141,7 +141,7 @@ for field, name, slug, gbp, adm, other, en in [
      ("بكالوريوس بتقدير 2:1 مع اهتمام أو قدرة على البرمجة؛ ويُنظر في خريجي العلوم والهندسة بمتوسط 55% (للتحقق من صفحة البرنامج)", "A 2:1 with evidence of interest or aptitude for programming; science or engineering graduates considered with a 55% average (to verify on the course page)"),
      ("علوم الحاسب، مع مسار للذكاء الاصطناعي", "Computer science, with an artificial intelligence pathway"), N_EN),
 ]:
-    add(MA, field, name, N, "Nottingham", MSC, Y1, nfee(gbp), adm, N_DL, en, other, N_HOW, NP, NP, NC + slug, NC + slug)
+    add(MA, field, name, N, "Nottingham", MSC, Y1, nfee(gbp), adm, N_DL, en, other, N_HOW, NP, NP, (slug if slug.startswith("http") else NC + slug), (slug if slug.startswith("http") else NC + slug))
 
 # ---------------- Loughborough University (added 2026-11-20)
 # Fees: official 2027-28 international postgraduate taught fee table; deadline for September 2027 programmes from the
@@ -162,16 +162,16 @@ def lfee(gbp):
 
 MA_ = ("ماجستير الآداب (MA)", "Master of Arts (MA)")
 for field, name, slug, gbp, city, deg, adm, other in [
-    ("sport", "MSc Sport Management", "a-z/sport-management/", 33000, "Loughborough", MSC,
+    ("sport", "MSc Sport Management", "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/sport-management/", 33000, "Loughborough", MSC,
      ("بكالوريوس بتقدير 2:1 في الرياضة (ومنها علوم الرياضة) أو الأعمال أو الإدارة أو تخصص قريب (تسويق، محاسبة، اقتصاد) أو القانون أو الهندسة مع الإدارة", "A 2:1 in sport (including sports science), business, management or a related subject (marketing, accounting, economics), law or engineering with management"),
      ("إدارة الرياضة في كلية الرياضة والتمارين وعلوم الصحة", "Sport management at the School of Sport, Exercise and Health Sciences")),
-    ("sport", "MSc Sport Management, Politics and International Development", "a-z/sport-management-politics-international-developmen/", 33000, "Loughborough", MSC,
+    ("sport", "MSc Sport Management, Politics and International Development", "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/sport-management-politics-international-dev/", 33000, "Loughborough", MSC,
      ("بكالوريوس بتقدير 2:1 في مجالات واسعة منها علوم الرياضة والعلوم الاجتماعية والآداب والهندسة والعلوم", "A 2:1 in a wide range of disciplines including sports science, social science, arts, engineering and sciences"),
      ("إدارة الرياضة وسياساتها والتنمية الدولية", "Sport management, sport politics and policy, and international development")),
     ("sport", "MSc Diplomacy and Sport", "diplomacy-sport/", 27000, "London", MSC,
      ("بكالوريوس بتقدير 2:2 (50% في السنة الأخيرة) في أي تخصص", "A 2:2 (50% in the final year) in any subject"),
      ("الدبلوماسية والرياضة في حرم لافبرة في لندن (الحديقة الأولمبية)", "Diplomacy and sport at Loughborough University London (Olympic Park)")),
-    ("art", "MA Graphic Design and Visual Communication", "a-z/graphic-design-visual-communication/", 31750, "Loughborough", MA_,
+    ("art", "MA Graphic Design and Visual Communication", "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/graphic-design-visual-communication/", 31750, "Loughborough", MA_,
      ("بكالوريوس بتقدير 2:1 مع ملف أعمال (Portfolio)", "A 2:1 honours degree plus a portfolio"),
      ("التصميم الجرافيكي والتواصل البصري", "Graphic design and visual communication")),
     ("art", "MA Fine Art", "fine-art/", 31750, "Loughborough", MA_,
@@ -181,7 +181,7 @@ for field, name, slug, gbp, city, deg, adm, other in [
      ("بكالوريوس بتقدير 2:2 أو أعلى", "A 2:2 or above"),
      ("الإعلام والاتصال في حرم لافبرة في لندن", "Media and communication at Loughborough University London")),
 ]:
-    add(MA, field, name, L, city, deg, Y1, lfee(gbp), adm, L_DL, L_EN, other, L_HOW, NP, NP, LC + slug, LC + slug)
+    add(MA, field, name, L, city, deg, Y1, lfee(gbp), adm, L_DL, L_EN, other, L_HOW, NP, NP, (slug if slug.startswith("http") else LC + slug), (slug if slug.startswith("http") else LC + slug))
 
 write("بريطانيا", "United Kingdom", "united-kingdom", MA, level="master")
 append_master("بريطانيا", "united-kingdom")

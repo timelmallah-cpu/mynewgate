@@ -60,7 +60,7 @@ add(DE, "agri", "Agricultural and Food Economics (AFECO)", "University of Bonn",
     ("لحملة البكالوريوس في الزراعة أو الاقتصاد الزراعي أو اقتصاد الغذاء أو الاقتصاد المنزلي أو الاقتصاد أو إدارة الأعمال الزراعية أو ما يقاربها. أربعة تخصصات منها الأعمال الزراعية واقتصاد الموارد والبيئة، مع إمكانية شهادة مزدوجة مع جامعات شريكة",
      "For graduates in agriculture, agricultural, food or household economics, economics, agribusiness or related subjects. Four majors including Agribusiness and Resource and Environmental Economics, with double-degree options with partner universities"),
     ("بوابة التقديم الإلكترونية لجامعة بون", "The University of Bonn's online application portal"),
-    BONN_LIVING, NP, "https://www.uni-bonn.de/en/studying/degree-programs/agricultural-and-food-economics-msc",
+    BONN_LIVING, NP, "https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/agricultural-and-food-economics-msc",
     "https://www.aei.uni-bonn.de/en/studies/examination-office/master-application")
 add(DE, "env", "Environmental and Resource Management (MSc)", "Brandenburg University of Technology Cottbus-Senftenberg (BTU)", "Cottbus", MSC, S4, FREE, NP,
     ("15 مايو للفصل الشتوي لأصحاب الشهادات الأجنبية (حسب دليل DAAD؛ للتحقق مع الجامعة)", "15 May for the winter semester for applicants with foreign qualifications (per DAAD's guide; check with the university)"),
@@ -160,7 +160,7 @@ add(FI, "edu", "Master's in Education for Global Futures and Leadership (EdGloLe
     ("شهادة دولية بالشراكة مع جامعة تالين، والدراسة في الحرم مع بعض المقررات الهجينة وأونلاين. منحة إعفاء 10% من رسوم السنة الثانية",
      "An international degree in partnership with Tallinn University, studied on campus with some hybrid and online courses. A 10% tuition waiver for the second year"),
     ("التقديم المشترك على Studyinfo.fi", "Joint application on Studyinfo.fi"), NP, NP,
-    "https://www.oulu.fi/en/masters-education-for-global-futures", "https://oulu.fi/en/apply/how-apply/applying-masters-programmes")
+    "https://www.oulu.fi/en/apply/masters-education-for-global-futures-and-leadership", "https://oulu.fi/en/apply/how-apply/applying-masters-programmes")
 
 if __name__ == "__main__":
     append_extra("ألمانيا", "germany", DE, REVIEWED)

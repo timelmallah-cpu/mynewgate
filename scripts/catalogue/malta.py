@@ -26,7 +26,7 @@ add(MA, "econ", "Master of Science in Economics", "University of Malta (UM)", "M
     ("دوام كامل وأغلبه دراسة مقررات؛ يشترط بكالوريوس تجارة أو اقتصاد بتقدير Second Class Honours أو ما يعادله، وقد تُطلب مقررات تكميلية حتى 12 ساعة معتمدة", "Full-time and mainly taught; requires a commerce or economics bachelor's with at least Second Class Honours or equivalent, and supplementary units of up to 12 ECTS may be required"),
     HOW, NP, NP, ECN, ECN)
 
-ICT = "https://www.um.edu.mt/courses/overview/pmscictftr0-2026-7-o/"
+ICT = "https://www.um.edu.mt/courses/overview/pmscictftr0-2027-8-o/"
 add(MA, "cs", "Master of Science in ICT (by Research)", "University of Malta (UM), Faculty of ICT", "Msida", MSC, SEM3,
     ("13,400 يورو للبرنامج كاملاً لغير الأوروبيين (2026/2027)، وقد تُضاف رسوم معامل", "€13,400 for the full programme for non-EU students (2026/2027); bench fees may apply"),
     NP, DL, EN,

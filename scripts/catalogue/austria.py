@@ -34,10 +34,10 @@ add(MA, "cs", "Artificial Intelligence", "Johannes Kepler University Linz (JKU)"
     ("التقديم أونلاين بحساب المتقدمين في JKU", "Apply online with a JKU applicant account"), NP, NP,
     "https://www.jku.at/fileadmin/marketing/01_STUDIEN/MA-Artificial-Intelligence.pdf", "https://studienhandbuch.jku.at/text/933", ("لائحة البرنامج", "Programme curriculum"))
 add(MA, "ds", "Data Science", "University of Vienna", "Vienna", MSC2, ("سنتان حسب بوابة Studyportals (للتحقق)", "2 years per Studyportals (to verify)"), FEE, NP,
-    ("التقديم مرة واحدة في السنة؛ مواعيد 2027/2028 غير منشورة في المصدر بعد", "One application round a year; 2027/2028 dates not published in the source yet"),
+    ("فترة التقديم من 1 مارس إلى 6 أبريل 2027 (دفعة 2027/2028، مرة واحدة في السنة، 40 مقعداً واختيار تنافسي)", "Application period 1 March - 6 April 2027 (2027/2028 intake, once a year, 40 places, competitive selection)"),
     NP, ("يوجد اختيار تنافسي، و40 مقعداً في السنة، ونتيجة GRE مطلوبة", "Competitive selection, 40 places a year, and GRE results are required"),
     ("التقديم أونلاين لجامعة فيينا", "Apply online to the University of Vienna"), NP, NP,
-    "https://datascience.univie.ac.at/master25", "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes/data-science-masters-programme")
+    "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes/data-science-masters-programme", "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes/data-science-masters-programme")
 
 add(BA, "cs", "Artificial Intelligence", "Johannes Kepler University Linz (JKU)", "Linz", BSC, ("6 فصول دراسية (3 سنوات)", "6 semesters (3 years)"), FEE, NP, NP,
     ("إنجليزي B2", "English B2"), ("لغير الأوروبيين يجب أن تكون شهادتك الثانوية مؤهلة للتخصص نفسه في بلدك (للتحقق)", "Non-EU applicants also need their certificate to give access to the same field at home (to verify)"),

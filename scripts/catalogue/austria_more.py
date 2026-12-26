@@ -87,10 +87,10 @@ add(ROWS, "cs", "Computer Science", "University of Vienna", "Vienna", MSC, Y2, F
     "https://studieren.univie.ac.at/en/degree-programmes/master-programmes/",
     "https://studieren.univie.ac.at/en/applying-for-a-programme/deadlines")
 add(ROWS, "ds", "Business Analytics", "University of Vienna", "Vienna", MSC, Y2, FEE, NP,
-    ("التقديم مرة واحدة في السنة؛ مواعيد 2027/2028 غير منشورة في المصدر بعد", "Applications once a year; 2027/2028 dates not yet published in the source"),
+    ("فترة التقديم من 1 مارس إلى 6 أبريل 2027 (دفعة 2027/2028، مرة واحدة في السنة، 40 مقعداً واختيار تنافسي)", "Application period 1 March - 6 April 2027 (2027/2028 intake, once a year, 40 places, competitive selection)"),
     NP,
     ("اختيار تنافسي و40 مقعداً في السنة، والبرنامج بالإنجليزية لمجموعات صغيرة", "Competitive selection with 40 places a year; taught in English in small groups"),
-    UV_HOW, NP, NP, "https://datascience.univie.ac.at/master23/",
+    UV_HOW, NP, NP, "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes/business-analytics-masters-programme",
     "https://studieren.univie.ac.at/en/find-your-degree-programme/masters-programmes/business-analytics-masters-programme")
 
 # ---------- University of Innsbruck ----------

@@ -80,9 +80,9 @@ OU_EN = ("TOEFL iBT بالمقياس الجديد 4.5 (ولا يقل أي قسم
          "TOEFL iBT on the new scale 4.5 (no section below 4.0) for tests from 21 January 2026, or IELTS 6.5 (5.5 per section) per an unofficial guide (to verify)")
 OU_LANG = "https://www.oulu.fi/en/apply/language-requirements-masters-degrees"
 add(MA, "cs", "Master's Programme in Computer Science and Engineering", OU, "Oulu", MSCT, MSC2, Y("10,000"), APPFEE, OU_DL, OU_EN,
-    ("70 مقعداً", "70 study places"), HOW_SI, "https://www.oulu.fi/en/computer-science-and-engineering", OU_LANG)
+    ("70 مقعداً", "70 study places"), HOW_SI, "https://www.oulu.fi/en/apply/masters-computer-science-and-engineering", OU_LANG)
 add(MA, "eng", "Master's Programme in Wireless Communications Engineering", OU, "Oulu", MSCT, MSC2, Y("10,000"), APPFEE, OU_DL, OU_EN,
-    ("60 مقعداً؛ إعفاء 30% من رسوم السنة الثانية", "60 study places; 30% tuition waiver for the second year"), HOW_SI, "https://www.oulu.fi/en/node/21814", OU_LANG)
+    ("60 مقعداً؛ إعفاء 30% من رسوم السنة الثانية", "60 study places; 30% tuition waiver for the second year"), HOW_SI, "https://www.oulu.fi/en/apply/masters-wireless-communications-engineering", OU_LANG)
 
 # ---------- University of Eastern Finland ----------
 add(MA, "ph", "Master's Degree Programme in Public Health", "University of Eastern Finland", "Kuopio", ("ماجستير العلوم الصحية M.Sc. (Health Sciences)", "M.Sc. (Health Sciences)"), MSC2,

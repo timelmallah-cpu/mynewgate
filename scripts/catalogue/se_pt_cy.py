@@ -57,19 +57,19 @@ FEP_HOW = ("التقديم أونلاين على بوابة sigarra بعد قر�
 FEP_EN = ("البرنامج يُدرَّس بالإنجليزية بالكامل؛ لا تذكر صفحة البرنامج اختباراً أو درجة محددة", "Taught entirely in English; the programme page names no test or minimum score")
 
 add(MA["pt"], "ds", "Master in Data Analytics", FEP, "Porto", ("ماجستير", "Master's degree"), MSC2,
-    ("5,750 يورو سنوياً للطالب الدولي (2026/2027، والصفحة تقول إن الرقم قيد التأكيد؛ إعلان القبول ذكر 5,000 يورو، للتحقق)",
-     "€5,750 a year for international students (2026/2027, marked subject to confirmation on the programme page; the call notice gave €5,000, to verify)"),
+    ("5,000 يورو سنوياً للطالب الدولي (2026/2027)",
+     "€5,000 a year for international students (2026/2027)"),
     NP, FEP_DL, FEP_EN,
     ("يدرس تنقيب البيانات وقواعد البيانات والإحصاء التطبيقي والتحسين؛ يمكن قضاء فصل أو فصلين في الخارج عبر شبكة QTEM",
      "Covers data mining, databases and programming, applied statistics and optimisation; one or two semesters abroad possible through the QTEM network"),
-    FEP_HOW, NP, NP, "https://programmes.fep.up.pt/?p=6941", FEP_CALL)
+    FEP_HOW, NP, NP, "https://programmes.fep.up.pt/masters/data-analytics/", FEP_CALL)
 
 add(MA["pt"], "econ", "Master in Economics of Business and Strategy", FEP, "Porto", ("ماجستير", "Master's degree"), MSC2,
     ("5,000 يورو سنوياً للطالب الدولي (2026/2027)", "€5,000 a year for international students (2026/2027)"),
     NP, FEP_DL, FEP_EN,
     ("موجّه لخريجي الإدارة أو الاقتصاد أو الهندسة بخلفية كمية قوية؛ يبدأ في سبتمبر والدراسة غالباً نهارية",
      "Aimed at graduates in management, economics or engineering with a strong quantitative background; starts in September, mainly daytime classes"),
-    FEP_HOW, NP, NP, "https://programmes.fep.up.pt/?p=6893", FEP_CALL)
+    FEP_HOW, NP, NP, "https://programmes.fep.up.pt/masters/economics-of-business-and-strategy/", FEP_CALL)
 
 # ---------- Cyprus: University of Cyprus (UCY, Nicosia) ----------
 add(MA["cy"], "cs", "MSc Artificial Intelligence", "University of Cyprus (UCY)", "Nicosia", ("ماجستير (MSc)", "Master's degree (MSc)"), SEM3,

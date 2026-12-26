@@ -309,7 +309,7 @@ ma("se", "sw", "Master's Programme in Social Work and Human Rights", "University
    ("الجولة الدولية لخريف 2027: 16 أكتوبر 2026 - 15 يناير 2027", "International round for autumn 2027: 16 October 2026 - 15 January 2027"),
    ("English 6 السويدي أو ما يعادله (TOEFL أو IELTS)", "Swedish English 6 or equivalent (TOEFL or IELTS)"),
    ("الخدمة الاجتماعية وحقوق الإنسان، من 30 أغسطس 2027", "Social work and human rights, from 30 August 2027"),
-   ("التقديم على universityadmissions.se", "Apply on universityadmissions.se"), "https://www.gu.se/en/study-gothenburg/7e99bf66-adbf-11f1-acb2-54c7e2354f29")
+   ("التقديم على universityadmissions.se", "Apply on universityadmissions.se"), "https://www.gu.se/en/study-gothenburg/masters-programme-in-social-work-and-human-rights-s2swh")
 ma("hu", "sw", "MA in Social Work", "University of Pécs", "Pécs", MAA, S4, HU("2,500"),
    ("بكالوريوس في الخدمة الاجتماعية أو السياسة الاجتماعية أو التربية الاجتماعية؛ رسوم طلب 200 يورو", "Bachelor's in social work, social policy or social pedagogy; €200 application fee"),
    ("موعد 2027 غير منشور في صفحة البرنامج؛ القبول في الخريف والربيع", "2027 deadline not on the programme page; autumn and spring intakes"), NP,

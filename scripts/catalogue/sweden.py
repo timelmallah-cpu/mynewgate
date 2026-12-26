@@ -48,10 +48,10 @@ add(MA, "eng", "Machine Learning, Systems and Control - Master's Programme", "Lu
 add(MA, "ph", "Master's Programme in Global Health", "Karolinska Institutet", "Solna", ("ماجستير العلوم الطبية (120 ساعة معتمدة) في الصحة العالمية", "Degree of Master of Medical Science (120 credits) in Global Health"),
     MSC2, T("360,000", "90,000"), APPFEE, DL, EN,
     ("المتقدمون يملؤون استمارة سيرة ذاتية خاصة بالجامعة تُستخدم في الاختيار", "Applicants fill in the university's CV form, used in selection"), HOW,
-    "https://education.ki.se/programme/3gb12-masters-programme-in-global-health", "https://education.ki.se/bachelors-masters-studies/apply/apply-for-a-masters-programme")
+    "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-global-health", "https://education.ki.se/bachelors-masters-studies/apply/apply-for-a-masters-programme")
 add(MA, "ph", "Master's Programme in Public Health Sciences - Epidemiology", "Karolinska Institutet", "Solna", MSC, MSC2, T("360,000", "90,000"), APPFEE, DL, EN,
     ("المتقدمون يملؤون استمارة سيرة ذاتية خاصة بالجامعة تُستخدم في الاختيار", "Applicants fill in the university's CV form, used in selection"), HOW,
-    "https://education.ki.se/tuition-fees-at-karolinska-institutet", "https://education.ki.se/bachelors-masters-studies/apply/apply-for-a-masters-programme")
+    "https://education.ki.se/bachelors-masters-studies/tuition-fees", "https://education.ki.se/bachelors-masters-studies/apply/apply-for-a-masters-programme")
 
 # ---------- Doctoral positions (salaried jobs, no tuition) ----------
 FREE = ("لا توجد رسوم؛ الدكتوراه في السويد وظيفة براتب شهري من الجامعة", "No tuition fees; a PhD in Sweden is a job with a monthly salary from the university")
