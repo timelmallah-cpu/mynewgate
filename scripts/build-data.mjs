@@ -111,10 +111,10 @@ function monthlyLiving(t) {
   return range || converted ? Math.round(v / 10) * 10 : Math.round(v);
 }
 
-// Approximate rate used only to compare Swedish fees (ECB reference rate, 30 October 2026: 10.98).
-const SEK_PER_EUR = 10.98;
-// Czech koruna (ECB reference rate, 21 September 2026: 24.352).
-const CZK_PER_EUR = 24.35;
+// Approximate rate used only to compare Swedish fees (ECB reference rate, 30 November 2026: 11.232).
+const SEK_PER_EUR = 11.23;
+// Czech koruna (ECB reference rate, 30 November 2026: 24.409).
+const CZK_PER_EUR = 24.41;
 // Danish krone, pegged to the euro in ERM II (central rate 7.46038).
 const DKK_PER_EUR = 7.46;
 // Norwegian krone (market rate in November 2026: about 11.0); also used in scripts/catalogue/norway.py.

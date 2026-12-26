@@ -115,6 +115,7 @@ N_DL = ("مواعيد التقديم لدفعة سبتمبر 2027 لم تُنش�
 N_EN = ("IELTS بمجموع 6.5 ولا مهارة أقل من 6.0 (أو ما يعادله)", "IELTS 6.5 overall with no less than 6.0 in any element (or equivalent)")
 N_HOW = ("التقديم أونلاين مباشرة على بوابة الجامعة؛ لا توجد رسوم طلب لدفعة 2027، ويدفع الطالب الدولي عربون CAS قبل التأشيرة", "Apply online directly through the university; no application fee for 2027 entry, and international students pay a CAS deposit before the visa")
 NC = "https://www.nottingham.ac.uk/pgstudy/course/taught/"
+U = lambda slug: slug if slug.startswith("http") else NC + slug
 
 
 def nfee(gbp):
@@ -133,7 +134,7 @@ for field, name, slug, gbp, adm, other, en in [
     ("sport", "MSc Applied Sport and Exercise Medicine", "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/applied-sport-and-exercise-medicine-msc.html", 31700,
      ("بكالوريوس بتقدير 2:1 في تخصص قريب مثل علوم الرياضة أو الأحياء البشرية أو علم الأوبئة أو التغذية البشرية (وقد يُقبل 2:2 لبعض الحالات)", "A 2:1 in a relevant subject such as sports science, human biology, epidemiology or human nutrition (a 2:2 may be considered case by case)"),
      ("طب الرياضة والتمارين لغير الأطباء، مع تدريب في الإسعاف الميداني في الفعاليات الرياضية", "Sport and exercise medicine for non-clinical graduates, with pitch-side emergency care at sports events"), N_EN),
-    ("tour", "MSc International Tourism Management and Marketing", "International-Tourism-Management-and-Marketing-MSc", 31700,
+    ("tour", "MSc International Tourism Management and Marketing", "https://www.nottingham.ac.uk/fees/tuitionfees/202728/postgraduate-taught.aspx", 31700,
      ("بكالوريوس بتقدير 2:1 في أي تخصص، ومنها الأعمال والإدارة", "A 2:1 in any discipline, including business and management"),
      ("إدارة وتسويق السياحة الدولية في كلية نوتنغهام للأعمال (الأماكن محدودة وقد يُغلق التقديم مبكراً)", "International tourism management and marketing at Nottingham University Business School (limited places; applications may close early)"),
      ("غير منشور في المصدر (صفحة البرنامج لا تذكر مستوى الإنجليزية)", "Not published in the source (the course page does not state the English level)")),

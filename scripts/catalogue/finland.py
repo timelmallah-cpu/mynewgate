@@ -119,7 +119,7 @@ add(PHD, "eng", "Aalto Doctoral Programme in Engineering (ENG)", AA, "Espoo", PH
     "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-engineering", "https://www.aalto.fi/en/doctoral-education/how-to-apply-for-doctoral-studies")
 TAU_PHD = "https://www.tuni.fi/en/tau/doctoral-programmes/applying"
 add(PHD, "eng", "Doctoral Programme in Computing and Electrical Engineering (DPCEE)", TAU, "Tampere", PHD_DEG, DUR4, FREE, NP,
-    ("فترة الخريف: من 3 أغسطس حتى 30 نوفمبر 2026 (15:00)؛ وفيه فترة ربيع أيضاً", "Autumn period: 3 August - 30 November 2026 (15:00); there is also a spring period"), NP, SUPER,
+    ("أُغلقت فترة الخريف في 30 نوفمبر 2026؛ تقبل الجامعة الطلبات في الخريف والربيع، ومواعيد ربيع 2027 لم تُنشر بعد", "The autumn period closed on 30 November 2026; applications are taken in autumn and spring, and the spring 2027 dates are not out yet"), NP, SUPER,
     ("طلب أونلاين على Studyinfo.fi", "Online application on Studyinfo.fi"), "https://www.tuni.fi/en/tau/doctoral-programmes/applying", TAU_PHD)
 add(PHD, "ph", "International Doctoral Programme in Epidemiology and Public Health (IPPE)", TAU, "Tampere", PHD_DEG,
     ("سنة دراسية مقررات في تامبيري ثم البحث؛ الهدف الدكتوراه في 4 سنوات", "One academic year of coursework in Tampere, then research; the aim is a doctorate in four years"), FREE, NP,
