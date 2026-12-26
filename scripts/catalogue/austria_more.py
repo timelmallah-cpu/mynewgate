@@ -16,8 +16,8 @@ FEE = ("1,453.44 يورو سنوياً لغير الأوروبيين (726.72 ي�
 B2 = ("مستوى B2 في الإنجليزية على الأقل؛ الشهادات المقبولة في صفحة الجامعة", "English at least at B2; accepted certificates are on the university page")
 
 # ---------- TU Wien ----------
-TUW_DL = ("لغير الأوروبيين موعد خاص: يجب أن يصل الطلب كاملاً بكل الأوراق قبل 15 يوليو للفصل الشتوي (بداية أكتوبر)، أو قبل 15 يناير للفصل الصيفي (بداية مارس)",
-          "Special deadline for non-EU applicants: the complete application must arrive by 15 July for the winter semester (October start) or by 15 January for the summer semester (March start)")
+TUW_DL = ("لغير الأوروبيين (رسمي): يجب أن يصل الطلب كاملاً بكل الأوراق من 16 يوليو 2026 حتى 15 يناير 2027 للفصل الصيفي 2027 (بداية مارس)، أو من 16 يناير حتى 15 يوليو 2027 للفصل الشتوي 2027/28 (بداية أكتوبر)",
+          "For non-EU applicants (official): the complete application with all documents must arrive from 16 July 2026 to 15 January 2027 for the summer semester 2027 (starts in March), or from 16 January to 15 July 2027 for the winter semester 2027/28 (starts in October)")
 TUW_OTHER = ("البرنامج كله بالإنجليزية. القبول بدون عدد محدود إذا كان البكالوريوس مطابقاً لشروط البرنامج، وقد تُطلب مواد تكميلية. الأوراق الأجنبية تحتاج تصديقاً وترجمة رسمية",
              "Taught entirely in English. No cap on places if your bachelor's meets the programme's requirements; supplementary courses may be required. Foreign documents need legalisation and an official translation")
 TUW_HOW = ("التقديم أونلاين لمكتب القبول في TU Wien", "Apply online to the TU Wien admission office")

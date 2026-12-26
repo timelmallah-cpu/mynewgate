@@ -22,20 +22,20 @@ HOW = ("التقديم أونلاين على بوابة كلية الدراسا�
 MSC = ("ماجستير العلوم (MSc)", "Master of Science (MSc)")
 for field, name, deg, dl, other, fee, dur, adm in [
     ("cs", "Master of Artificial Intelligence", ("ماجستير الذكاء الاصطناعي (بالمقررات)", "Master of Artificial Intelligence (course-based)"),
-     ("1 ديسمبر لجميع المتقدمين (دفعة الخريف فقط، والدولي بعد ذلك حسب الأماكن المتبقية)", "1 December for all applicants (fall intake only; later international applications only if seats remain)"),
+     ("1 ديسمبر 2026 لجميع المتقدمين لدفعة خريف 2027 (انتهى)، وبعده تُدرس طلبات الدوليين حسب الأماكن المتبقية؛ دفعة الخريف فقط", "1 December 2026 for all applicants for Fall 2027 (closed); after that international applications are considered as places remain; Fall intake only"),
      ("برنامج مقررات مشترك بين قسمي علوم الحاسب وهندسة الحاسب", "Course-based programme run jointly by Computer Science and Computer Engineering"),
      ("حوالي 6,160 يورو للبرنامج كاملاً (9,666 دولاراً كندياً رسوم دراسة إجمالية للطلاب الدوليين، بدون الرسوم الإضافية والتأمين؛ بسعر البنك المركزي الأوروبي في 17 نوفمبر 2026)",
       "About €6,160 for the whole programme (CAD 9,666 total tuition for international students, excluding ancillary fees and insurance; ECB rate of 17 November 2026)"),
      ("4 فصول دراسية (حوالي 16 شهراً)", "4 semesters (about 16 months)"),
      ("بكالوريوس في علوم الحاسب أو الهندسة أو مجال قريب؛ القبول تنافسي حسب الأداء الأكاديمي", "A bachelor's in computer science, engineering or a related field; admission is competitive on academic performance")),
-    ("cs", "MSc Computer Science (thesis route)", MSC, ("1 ديسمبر (دفعة الخريف)", "1 December (fall intake)"), ("علوم الحاسب بمسار الرسالة؛ المسار بالمقررات له رسوم أعلى (15,600 دولار كندي)", "Computer science, thesis route; the course route costs more (CAD 15,600)"), FEE, Y2, ADM_T),
-    ("eng", "Master of Engineering (thesis)", ("ماجستير الهندسة (MEng)", "Master of Engineering (MEng)"), ("1 ديسمبر (دفعة الخريف)", "1 December (fall intake)"), ("الهندسة بمسار الرسالة في كلية الهندسة والعلوم التطبيقية", "Engineering, thesis route, Faculty of Engineering and Applied Science"), FEE, Y2, ADM_T),
-    ("sci", "MSc Physics", MSC, ("1 فبراير (دفعة الخريف)", "1 February (fall intake)"), ("الفيزياء", "Physics"), FEE, Y2, ADM_T),
-    ("sci", "MSc Biology", MSC, ("31 يناير (دفعة الخريف)", "31 January (fall intake)"), ("علم الأحياء", "Biology"), FEE, Y2, ADM_T),
-    ("sci", "MSc Mathematics and Statistics", MSC, ("15 يناير (دفعة الخريف)", "15 January (fall intake)"), ("الرياضيات والإحصاء", "Mathematics and statistics"), FEE, Y2, ADM_T),
-    ("env", "MSc Environmental Science", MSC, ("1 فبراير (دفعة الخريف)", "1 February (fall intake)"), ("علوم البيئة", "Environmental science"), FEE, Y2, ADM_T),
-    ("psych", "MSc Psychology", MSC, ("1 فبراير (دفعة الخريف)", "1 February (fall intake)"), ("علم النفس (بحثي)", "Psychology (research)"), FEE, Y2, ADM_T),
-    ("pol", "MA Political Science", ("ماجستير الآداب (MA)", "Master of Arts (MA)"), ("15 يناير (دفعة الخريف)", "15 January (fall intake)"), ("العلوم السياسية", "Political science"), FEE, Y2, ADM_T),
+    ("cs", "MSc Computer Science (thesis route)", MSC, ("1 ديسمبر 2026 لدفعة خريف 2027 (انتهى؛ الدفعة الوحيدة هي الخريف، والموعد القادم 1 ديسمبر 2027 لدفعة خريف 2028 حسب صفحة المواعيد الرسمية)", "1 December (fall intake)"), ("علوم الحاسب بمسار الرسالة؛ المسار بالمقررات له رسوم أعلى (15,600 دولار كندي)", "Computer science, thesis route; the course route costs more (CAD 15,600)"), FEE, Y2, ADM_T),
+    ("eng", "Master of Engineering (thesis)", ("ماجستير الهندسة (MEng)", "Master of Engineering (MEng)"), ("1 ديسمبر 2026 لدفعة خريف 2027 (انتهى؛ الدفعة الوحيدة هي الخريف، والموعد القادم 1 ديسمبر 2027 لدفعة خريف 2028 حسب صفحة المواعيد الرسمية)", "1 December (fall intake)"), ("الهندسة بمسار الرسالة في كلية الهندسة والعلوم التطبيقية", "Engineering, thesis route, Faculty of Engineering and Applied Science"), FEE, Y2, ADM_T),
+    ("sci", "MSc Physics", MSC, ("1 فبراير 2027 لدفعة خريف 2027 (صفحة مواعيد الدراسات العليا الرسمية)", "1 February (fall intake)"), ("الفيزياء", "Physics"), FEE, Y2, ADM_T),
+    ("sci", "MSc Biology", MSC, ("31 يناير 2027 لدفعة خريف 2027 (صفحة مواعيد الدراسات العليا الرسمية)", "31 January 2027 for the Fall 2027 intake (official graduate deadlines page)"), ("علم الأحياء", "Biology"), FEE, Y2, ADM_T),
+    ("sci", "MSc Mathematics and Statistics", MSC, ("15 يناير 2027 لدفعة خريف 2027 (صفحة مواعيد الدراسات العليا الرسمية)", "15 January (fall intake)"), ("الرياضيات والإحصاء", "Mathematics and statistics"), FEE, Y2, ADM_T),
+    ("env", "MSc Environmental Science", MSC, ("1 فبراير 2027 لدفعة خريف 2027 (صفحة مواعيد الدراسات العليا الرسمية)", "1 February (fall intake)"), ("علوم البيئة", "Environmental science"), FEE, Y2, ADM_T),
+    ("psych", "MSc Psychology", MSC, ("1 فبراير 2027 لدفعة خريف 2027 (صفحة مواعيد الدراسات العليا الرسمية)", "1 February (fall intake)"), ("علم النفس (بحثي)", "Psychology (research)"), FEE, Y2, ADM_T),
+    ("pol", "MA Political Science", ("ماجستير الآداب (MA)", "Master of Arts (MA)"), ("15 يناير 2027 لدفعة خريف 2027 (صفحة مواعيد الدراسات العليا الرسمية)", "15 January (fall intake)"), ("العلوم السياسية", "Political science"), FEE, Y2, ADM_T),
 ]:
     add(MA, field, name, UNI, "St. John's", deg, dur, fee, adm, dl, EN, other, HOW, NP, NP, FEES, DL)
 

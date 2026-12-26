@@ -56,7 +56,7 @@ add(MA, "bus", "MSc in Management (Strategy)", "DCU Business School, Dublin City
 # ---------- More master's (added 2026-11-16) ----------
 TUD_FEES = "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf"
 TUD_APPLY = "https://www.tudublin.ie/study/international/how-to-apply/postgraduate-courses/"
-TUD_DL = ("لدفعة خريف 2026 كان آخر موعد لغير الأوروبيين 26 يونيو 2026 (موعد 2027 للتحقق)", "For autumn 2026 the non-EU closing date was 26 June 2026 (2027 date to verify)")
+TUD_DL = ("التقديم لدفعة سبتمبر 2027 مفتوح منذ نهاية أكتوبر 2026؛ آخر موعد لغير الأوروبيين لم يُنشر بعد في المصدر (كان 26 يونيو 2026 لدفعة 2026)", "Applications for September 2027 have been open since late October 2026; the non-EU closing date is not published yet (it was 26 June 2026 for the 2026 intake)")
 TUD_EN = ("IELTS 6.5 لمعظم البرامج، والشرط الدقيق في صفحة البرنامج", "IELTS 6.5 for most programmes; the exact requirement is on the programme page")
 TUD_HOW = ("التقديم أونلاين من رابط غير الأوروبيين في صفحة البرنامج، ورسوم الطلب غير مستردة", "Apply online through the non-EU link on the programme page; the application fee is not refundable")
 def tud(field, name, fee, other, src, dur=Y1, deg=MSC):
