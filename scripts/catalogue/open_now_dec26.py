@@ -184,6 +184,52 @@ for field, name, path, fee, other in twente:
     ma("nl", field, name, "University of Twente", "Enschede", UT_DEG, UT_Y2, fee, SE_ADM, UT_DL, UT_EN, other, UT_HOW, UB + path)
 
 
+# ---------- Netherlands: Radboud University (Nijmegen) ----------
+# Applications open 1 October 2026; programme admission pages list 1 April 2027 for non-EEA students (Health
+# Technology Assessment page; Anthropology page shows 1 April 2027 + 31 January 2027 for the scholarship).
+# Fees: each programme's "Tuition" page, academic year 2027-2028, non-EEA institutional fee, "still subject to change".
+RU_DL = ("لدفعة سبتمبر 2027: التقديم من 1 أكتوبر 2026 حتى 1 أبريل 2027 لغير الأوروبيين حسب صفحات القبول في الجامعة (تأكد من صفحة البرنامج)",
+         "For September 2027: 1 October 2026 - 1 April 2027 for non-EEA students per the university's admission pages (check the programme page)")
+RU_EN = ("حسب البرنامج: مثلاً IELTS أكاديمي 7.0 ولا يقل أي جزء عن 6.5 أو TOEFL iBT 100 في الأنثروبولوجيا؛ الاختبارات المنزلية غير مقبولة (صفحة القبول)",
+         "Depends on the programme: for example IELTS Academic 7.0 with no section below 6.5, or TOEFL iBT 100, for Anthropology; at-home tests are not accepted (admission page)")
+RU_HOW = ("التقديم عبر Studielink ثم رفع المستندات في OSIRIS، مع رسوم معالجة لغير الأوروبيين. منحة Radboud الجزئية (التقديم عليها حتى آخر يناير 2027) والمنحة الهولندية NL Scholarship لغير الأوروبيين المتفوقين",
+          "Apply in Studielink, then upload documents in OSIRIS, with a handling fee for non-EEA applicants. The partial Radboud Scholarship (apply by the end of January 2027) and the NL Scholarship go to excellent non-EEA applicants")
+RU_DUR = ("غير منشور في صفحة الرسوم؛ راجع صفحة البرنامج", "Not on the fees page; see the programme page")
+def ru_fee(n):
+    return (f"{n} يورو سنوياً لغير الأوروبيين في 2027/2028 (الجامعة تقول إن الرسوم ما زالت قابلة للتغيير)", f"€{n} a year for non-EEA students in 2027/2028 (the university says the fees are still subject to change)")
+RB = "https://www.ru.nl/en/education/masters/"
+radboud = [
+    ("pol", "Anthropology and Development Studies", "anthropology-and-development-studies/tuition", "18,757", ("الأنثروبولوجيا ودراسات التنمية", "Anthropology and development studies")),
+    ("media", "Global Communication and Diversity", "global-communication-and-diversity/tuition", "18,757", ("الاتصال العالمي والتنوع", "Global communication and diversity")),
+    ("cs", "Information Sciences", "information-sciences/tuition", "25,118", ("علوم المعلومات: البيانات والأنظمة والتفاعل مع التكنولوجيا", "Information sciences: data, systems and interaction with technology")),
+    ("law", "International and EU Legal Orders", "international-and-eu-legal-orders/tuition", "18,757", ("القانون الدولي والأوروبي", "International and EU law")),
+    ("law", "European Law and Global Affairs", "european-law-and-global-affairs/tuition", "18,757", ("القانون الأوروبي والشؤون العالمية", "European law and global affairs")),
+    ("psych", "Cognitive Neuroscience (Research)", "cognitive-neuroscience-research/tuition", "19,555", ("ماجستير بحثي في علم الأعصاب الإدراكي", "Research master's in cognitive neuroscience")),
+    ("sci", "Particle and Astrophysics", "particle-and-astrophysics/tuition", "19,555", ("فيزياء الجسيمات والفيزياء الفلكية", "Particle physics and astrophysics")),
+    ("sci", "Human Biology", "human-biology/tuition", "19,555", ("علم الأحياء البشري", "Human biology")),
+]
+for field, name, path, fee, other in radboud:
+    ma("nl", field, name, "Radboud University", "Nijmegen", UT_DEG, RU_DUR, ru_fee(fee), SE_ADM, RU_DL, RU_EN, other, RU_HOW, RB + path)
+
+
+# ---------- Netherlands: Maastricht University ----------
+# Programme admission pages for 2027-2028: Studielink open from 1 October 2026; non-EU/EEA deadline 1 May 2027,
+# 23:59 CET (apply and complete all admission tasks). Fees: official "Institutional Tuition Fees Master's programmes,
+# academic year 2027-2028" list (EUR 21,800 for both).
+UM_DL = ("لدفعة سبتمبر 2027: التقديم من 1 أكتوبر 2026 حتى 1 مايو 2027 الساعة 23:59 بتوقيت وسط أوروبا لغير الأوروبيين (Studielink ثم إكمال كل مهام القبول في MyApplication)",
+         "For September 2027: 1 October 2026 - 1 May 2027, 23:59 CET for non-EU/EEA applicants (Studielink, then all admission tasks in MyApplication)")
+UM_EN = ("حسب صفحة القبول في البرنامج (IELTS أو TOEFL أو غيرهما)، ويُعفى من درس البكالوريوس بالإنجليزية فقط في بعض الدول", "As on the programme's admission page (IELTS, TOEFL or others); a bachelor's taught only in English in some countries is accepted instead")
+UM_HOW = ("التقديم عبر Studielink ثم MyApplication، ودفع رسوم معالجة لمن درس بمنهج من خارج الاتحاد الأوروبي، مع خطاب دافع. الجامعة تطلب التأشيرة بعد اكتمال شروط القبول",
+          "Apply in Studielink, then MyApplication; a handling fee applies if your previous education followed a non-EU/EEA curriculum; a motivation letter is required. The university applies for your residence permit once all admission requirements are met")
+UM_FEE = ("21,800 يورو سنوياً لغير الأوروبيين في 2027/2028 (قائمة رسوم الجامعة الرسمية)", "€21,800 a year for non-EU students in 2027/2028 (the university's official fee list)")
+MB = "https://www.maastrichtuniversity.nl/education/master/programmes/"
+for field, name, slug, other in [
+    ("pol", "European Studies", "european-studies", ("الدراسات الأوروبية: السياسة والتاريخ والمجتمع في أوروبا", "European studies: politics, history and society in Europe")),
+    ("pol", "Globalisation and Development Studies", "globalisation-and-development-studies", ("العولمة ودراسات التنمية", "Globalisation and development studies")),
+]:
+    ma("nl", field, name, "Maastricht University", "Maastricht", ("ماجستير الآداب (MA)", "Master of Arts (MA)"), RU_DUR, UM_FEE, SE_ADM, UM_DL, UM_EN, other, UM_HOW, MB + slug + "/admission-requirements")
+
+
 if __name__ == "__main__":
     for cc, lst in MA.items():
         append_extra(C[cc][0], C[cc][1], lst, REVIEWED)
