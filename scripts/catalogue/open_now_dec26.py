@@ -88,6 +88,72 @@ for field, name, slug, adm, other in dtu:
     ma("dk", field, name, "Technical University of Denmark (DTU)", "Kongens Lyngby", DTU_DEG, DTU_Y2, DTU_FEE, adm, DTU_DL, DTU_EN, other, DTU_HOW, DTU_BASE + slug)
 
 
+# ---------- Sweden: KTH (Stockholm) and Chalmers (Gothenburg) ----------
+# Autumn 2027 round on universityadmissions.se: 16 October 2026 - 15 January 2027; application fee SEK 900 and
+# documents by 1 February 2027; results 1 April 2027 (Chalmers key dates page; same national round for KTH).
+# KTH fees: each programme's official "Fees and scholarships" page (SEK 385,000 for the full programme; the general
+# fees page, last changed 2 Sep 2026, says most two-year programmes cost SEK 385,000). KTH Scholarship: 1 Dec 2026 -
+# 15 Jan 2027, KTH programme as first priority. Chalmers fees "from academic year 2027/28": SEK 95,000 per semester
+# (380,000 for two years); Architectural Design, Urban Design, Human-Centred Design and Engineering SEK 135,000
+# (540,000). First semester paid by 1 May 2027.
+SE_DEG = ("ماجستير العلوم (MSc)", "Master of Science (MSc)")
+SE_Y2 = ("سنتان (120 ساعة معتمدة)", "2 years (120 credits)")
+SE_DL = ("من 16 أكتوبر 2026 حتى 15 يناير 2027 لدفعة خريف 2027 عبر universityadmissions.se؛ رسوم الطلب والمستندات حتى 1 فبراير 2027، والنتائج 1 أبريل 2027",
+         "16 October 2026 - 15 January 2027 for autumn 2027, on universityadmissions.se; application fee and documents by 1 February 2027, results on 1 April 2027")
+SE_EN = ("مستوى English 6 السويدي؛ الاختبارات والدرجات المقبولة منشورة في صفحة متطلبات الإنجليزية على universityadmissions.se",
+         "Swedish English 6 level; accepted tests and scores are listed on universityadmissions.se's English requirements page")
+SE_ADM = ("بكالوريوس في مجال قريب، مع المقررات المطلوبة المذكورة في صفحة البرنامج", "A bachelor's in a related field, with the prerequisite courses listed on the programme page")
+KTH_HOW = ("طلب أونلاين على universityadmissions.se ورفع الشهادات وإثبات الإنجليزية، مع رسوم طلب 900 كرونة سويدية. منحة KTH تغطي المصاريف كاملة: التقديم عليها من 1 ديسمبر 2026 حتى 15 يناير 2027، بشرط أن يكون برنامج KTH اختيارك الأول",
+           "Apply online at universityadmissions.se and upload your degree and English proof, with a SEK 900 application fee. The KTH Scholarship covers the full tuition: apply 1 December 2026 - 15 January 2027, with the KTH programme as your first choice")
+CH_HOW = ("طلب أونلاين على universityadmissions.se ورفع الشهادات وإثبات الإنجليزية، مع رسوم طلب 900 كرونة سويدية. منح Chalmers للمتقدمين الذين يدفعون المصاريف: التقديم من منتصف ديسمبر 2026 حتى 1 فبراير 2027. قسط الفصل الأول يُدفع قبل 1 مايو 2027",
+          "Apply online at universityadmissions.se and upload your degree and English proof, with a SEK 900 application fee. Chalmers scholarships for fee-paying applicants: apply mid-December 2026 to 1 February 2027. The first semester's fee is due by 1 May 2027")
+KTH_FEE = ("385,000 كرونة سويدية للبرنامج كاملاً لغير الأوروبيين (صفحة رسوم البرنامج الرسمية)", "SEK 385,000 for the full programme for non-EU students (the programme's official fees page)")
+CH_FEE = ("95,000 كرونة سويدية للفصل الدراسي لغير الأوروبيين من العام الدراسي 2027/28 (380,000 للبرنامج كاملاً)", "SEK 95,000 per semester for non-EU students from academic year 2027/28 (SEK 380,000 for the whole programme)")
+CH_FEE_D = ("135,000 كرونة سويدية للفصل الدراسي لغير الأوروبيين من العام الدراسي 2027/28 (540,000 للبرنامج كاملاً)", "SEK 135,000 per semester for non-EU students from academic year 2027/28 (SEK 540,000 for the whole programme)")
+KB = "https://www.kth.se/en/studies/master/"
+kth = [
+    ("ds", "Master's Programme in Machine Learning", KB + "machine-learning/fees-machine-learning-1.909974",
+     ("تعلم الآلة: النماذج والخوارزميات وتطبيقاتها في الرؤية واللغة والبيانات", "Machine learning: models, algorithms and their use in vision, language and data")),
+    ("cs", "Master's Programme in Cybersecurity", KB + "cybersecurity/fees-and-scholarships-for-cybersecurity-1.1076014",
+     ("الأمن السيبراني: حماية الشبكات والأنظمة والبرمجيات", "Cybersecurity: protecting networks, systems and software")),
+    ("eng", "Master's Programme in Systems, Control and Robotics", "https://www.kth.se/en/2.985/systems-control-robotics/fees-and-scholarships-for-systems-control-and-robotics-1.910011",
+     ("الأنظمة والتحكم والروبوتات والمركبات ذاتية القيادة", "Systems, control, robotics and autonomous vehicles")),
+    ("env", "Master's Programme in Sustainable Energy Engineering", KB + "sustainable-energy-engineering/fees-and-scholarships-for-sustainable-energy-engineering-1.910353",
+     ("هندسة الطاقة المستدامة: الطاقة المتجددة وكفاءة الطاقة وأنظمتها", "Sustainable energy engineering: renewables, efficiency and energy systems")),
+    ("env", "Master's Programme in Sustainable Technology", KB + "sustainable-technology/fees-and-scholarships-for-sustainable-technology-1.909867",
+     ("التكنولوجيا المستدامة: تقييم الأثر البيئي وحلول الاستدامة في الصناعة والمدن", "Sustainable technology: environmental assessment and sustainability solutions for industry and cities")),
+    ("cs", "Master's Programme in Interactive Media Technology", KB + "interactive-media-technology/fees-interactive-media-technology-1.909979",
+     ("تكنولوجيا الوسائط التفاعلية: تصميم التفاعل والصوت والصورة والواقع الافتراضي", "Interactive media technology: interaction design, sound, graphics and virtual reality")),
+    ("bus", "Master's Programme in Real Estate and Construction Management", KB + "real-estate-and-construction-management/fees-and-scholarships-for-real-estate-and-construction-management-1.909861",
+     ("إدارة العقارات والتشييد: الاستثمار العقاري وإدارة المشروعات", "Real estate and construction management: property investment and project management")),
+    ("sci", "Master's Programme in Molecular Biotechnology and Bioinformatics", KB + "molecular-biotechnology-and-bioinformatics/fees-and-scholarships-for-molecular-biotechnology-and-bioinformatics-1.1403961",
+     ("التقنية الحيوية الجزيئية والمعلوماتية الحيوية", "Molecular biotechnology and bioinformatics")),
+    ("ph", "Master's Programme in Technology, Work and Health", KB + "technology-work-health/fees-and-scholarships-for-technology-work-and-health-1.910284",
+     ("التكنولوجيا والعمل والصحة: بيئة العمل والسلامة والصحة المهنية", "Technology, work and health: ergonomics, safety and occupational health")),
+]
+for field, name, src, other in kth:
+    ma("se", field, name, "KTH Royal Institute of Technology", "Stockholm", SE_DEG, SE_Y2, KTH_FEE, SE_ADM, SE_DL, SE_EN, other, KTH_HOW, src)
+
+CB = "https://www.chalmers.se/en/education/find-masters-programme/"
+chalmers = [
+    ("ds", "Artificial Intelligence, MSc", "artificial-intelligence-msc", CH_FEE, ("الذكاء الاصطناعي وتعلم الآلة وتصميم أنظمة الذكاء الاصطناعي", "Artificial intelligence, machine learning and the design of AI systems")),
+    ("cs", "Computer Science, MSc", "computer-science-msc", CH_FEE, ("علوم الحاسب: الخوارزميات واللغات والأنظمة", "Computer science: algorithms, languages and systems")),
+    ("cs", "Software Engineering, MSc", "software-engineering-msc", CH_FEE, ("هندسة البرمجيات وتطوير الأنظمة الكبيرة", "Software engineering and developing large systems")),
+    ("cs", "Computing Systems, MSc", "computing-systems-msc", CH_FEE, ("أنظمة الحوسبة: معمارية الحاسب والشبكات والأمن السيبراني", "Computing systems: computer architecture, networks and cybersecurity")),
+    ("ds", "Mathematics, Statistics and Data Science, MSc", "mathematics-statistics-and-data-science-msc", CH_FEE, ("الرياضيات والإحصاء وعلوم البيانات", "Mathematics, statistics and data science")),
+    ("env", "Energy Systems, MSc", "energy-systems-msc", CH_FEE, ("أنظمة الطاقة: النمذجة والتحسين لمستقبل طاقة مستدام", "Energy systems: modelling and optimisation for a sustainable energy future")),
+    ("env", "Industrial Ecology, MSc", "industrial-ecology-msc", CH_FEE, ("البيئة الصناعية: الاستدامة في الإنتاج والاستهلاك", "Industrial ecology: sustainability in production and consumption")),
+    ("eng", "Biomedical Engineering, MSc", "biomedical-engineering-msc", CH_FEE, ("الهندسة الطبية الحيوية: الأجهزة والتصوير الطبي", "Biomedical engineering: devices and medical imaging")),
+    ("sci", "Biotechnology, MSc", "biotechnology-msc", CH_FEE, ("التقنية الحيوية", "Biotechnology")),
+    ("bus", "Technology and Innovation Management, MSc", "technology-and-innovation-management-msc", CH_FEE, ("إدارة التكنولوجيا والابتكار", "Technology and innovation management")),
+    ("bus", "Entrepreneurship and Business Design, MSc", "entrepreneurship-and-business-design-msc", CH_FEE, ("ريادة الأعمال وتصميم نماذج الأعمال", "Entrepreneurship and business design")),
+    ("arch", "Architectural Design, MSc", "architectural-design-msc", CH_FEE_D, ("التصميم المعماري؛ يُطلب ملف أعمال حتى 15 يناير 2027", "Architectural design; a portfolio is due by 15 January 2027")),
+    ("urb", "Urban Design, MSc", "urban-design-msc", CH_FEE_D, ("التصميم العمراني؛ يُطلب ملف أعمال حتى 15 يناير 2027", "Urban design; a portfolio is due by 15 January 2027")),
+]
+for field, name, slug, fee, other in chalmers:
+    ma("se", field, name, "Chalmers University of Technology", "Gothenburg", SE_DEG, SE_Y2, fee, SE_ADM, SE_DL, SE_EN, other, CH_HOW, CB + slug + "/")
+
+
 if __name__ == "__main__":
     for cc, lst in MA.items():
         append_extra(C[cc][0], C[cc][1], lst, REVIEWED)
