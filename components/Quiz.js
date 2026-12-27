@@ -52,10 +52,10 @@ export default function Quiz({ lang }) {
   const [openOnly, setOpenOnly] = useState(false);
   const [openFirst, setOpenFirst] = useState(false);
   const all = useMemo(() => (done && programmes ? match(programmes, a).map((p) => view(p, lang)) : []), [done, a, lang, programmes]);
-  const withSt = useMemo(() => all.map((p) => ({ p, st: today ? appStatus(toDates(p.ds), today) : null })), [all, today]);
-  const openCount = withSt.filter((x) => x.st && (x.st.s === "open" || x.st.s === "soon")).length;
+  const withSt = useMemo(() => all.map((p) => ({ p, st: today ? appStatus(toDates(p.ds), today, Boolean(p.rl)) : null })), [all, today]);
+  const openCount = withSt.filter((x) => x.st && ["open", "rolling", "soon"].includes(x.st.s)).length;
   const results = useMemo(() => {
-    let r = openOnly ? withSt.filter((x) => x.st && (x.st.s === "open" || x.st.s === "soon")) : withSt;
+    let r = openOnly ? withSt.filter((x) => x.st && ["open", "rolling", "soon"].includes(x.st.s)) : withSt;
     if (openFirst || openOnly) r = [...r].sort((x, y) => statusRank(x.st) - statusRank(y.st));
     return r.map((x) => x.p);
   }, [withSt, openOnly, openFirst]);
@@ -235,7 +235,7 @@ function Card({ p, lang }) {
   return (
     <Link className="result" href={`${t.base}/programme/${p.id}`}>
       <div className="name ltr">{p.name}</div>
-      <AppStatus dates={toDates(p.ds)} lang={lang} />
+      <AppStatus dates={toDates(p.ds)} roll={Boolean(p.rl)} lang={lang} />
       <div className="fee">
         {known ? (
           <>

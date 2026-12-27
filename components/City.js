@@ -1,6 +1,6 @@
 import Link from "@/components/Link";
 import AppStatus from "./AppStatus";
-import { datesFor } from "../lib/datesFor";
+import { datesFor, rollFor } from "../lib/datesFor";
 import HeroImg from "./HeroImg";
 import { feeLabel } from "../lib/options";
 import { notFound } from "next/navigation";
@@ -89,7 +89,7 @@ export default function City({ slug, lang }) {
                   <li key={p.id}>
                     <Link href={`${t.base}/programme/${p.id}`}><b><bdi>{p.name}</bdi></b></Link>
                     <small>{s.level[p.level]} · {fee(p)}</small>
-                    <AppStatus dates={datesFor(p.id)} lang={lang} />
+                    <AppStatus dates={datesFor(p.id)} roll={rollFor(p.id)} lang={lang} />
                   </li>
                 ))}
               </ul>

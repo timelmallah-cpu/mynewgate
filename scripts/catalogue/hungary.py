@@ -72,8 +72,8 @@ R.append(P(field="ph", name="Health Policy, Planning and Financing", uni=ELTE, c
 # ---------- Corvinus University of Budapest ----------
 COR = "Corvinus University of Budapest"
 COR_APPLY = "https://www.uni-corvinus.hu/post/landing-page/application/application-information/"
-COR_DL = ("لدفعة سبتمبر 2027: آخر موعد لمن يحتاج تأشيرة 24 مايو 2027؛ موعد التقديم المبكر 30 نوفمبر 2026",
-          "September 2027 intake: final deadline for visa-requiring nationals 24 May 2027; early-bird deadline 30 November 2026")
+COR_DL = ("دفعة سبتمبر 2027 (رسمي): التقديم المبكر حتى 20 يناير 2027، وآخر موعد لمن يحتاج تأشيرة 24 مايو 2027 (موعد أبعد لمن لا يحتاج تأشيرة)؛ امتحانات القبول على فترات",
+          "September 2027 intake (official): early bird applications until 20 January 2027; final deadline for nationals who need a visa 24 May 2027 (later for visa-free nationals); entrance exams in several periods")
 COR_FEE = ("3,700 يورو للفصل الدراسي لغير الأوروبيين", "€3,700 per semester for non-EEA students")
 COR_ADM = ("رسوم طلب 95 يورو غير مستردة", "€95 non-refundable application fee")
 def cor(field, name, url, other):

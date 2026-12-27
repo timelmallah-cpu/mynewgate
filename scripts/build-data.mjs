@@ -254,12 +254,17 @@ const bad = out.filter((p) => !p.country || !p.field);
 if (bad.length) throw new Error("Unmapped country/field in rows: " + bad.map((b) => b.id));
 writeFileSync("lib/programmes.json", JSON.stringify(out, null, 1));
 // Slim list for "My list" and calendar export (client side).
-const DL = out.map((p) => ({
-  id: p.id, level: p.level, country: p.country, name: p.name, university: p.university,
-  ar: p.deadline, en: p.en.deadline, dates: deadlineDates(p.en.deadline),
-}));
+// Rolling admission: the official source says applications are taken all year / on an ongoing basis / with no closing
+// date. Only used when the text gives no date at all; shown as "التقديم مستمر طوال السنة".
+const ROLL_RE = /ongoing basis|on a rolling basis|rolling admission|year-round|all year|no (?:set |fixed |specific )?(?:closing date|deadline)|does not set (?:specific )?closing dates|continuous admission/i;
+const DL = out.map((p) => {
+  const dates = deadlineDates(p.en.deadline);
+  const x = { id: p.id, level: p.level, country: p.country, name: p.name, university: p.university, ar: p.deadline, en: p.en.deadline, dates };
+  if (!dates.length && ROLL_RE.test(p.en.deadline || "")) x.roll = true;
+  return x;
+});
 writeFileSync("lib/deadlines.json", JSON.stringify(DL));
-console.log(`deadlines.json: ${out.filter((p) => deadlineDates(p.en.deadline).length).length} programmes with a parsed deadline date`);
+console.log(`deadlines.json: ${out.filter((p) => deadlineDates(p.en.deadline).length).length} programmes with a parsed deadline date, ${DL.filter((x) => x.roll).length} with rolling admission`);
 
 // English test minimums parsed from the English requirement text (first number after the test name = overall score).
 function englishReq(t) {
@@ -312,11 +317,13 @@ writeFileSync("public/data/deadlines.json", JSON.stringify(DL)); // fetched by t
 {
   const warn = (t, w) => { const i = (t || "").indexOf(w); return i >= 0 ? t.slice(i) : ""; };
   const DATES = new Map(DL.map((x) => [String(x.id), x.dates]));
+  const ROLL = new Set(DL.filter((x) => x.roll).map((x) => String(x.id)));
   writeFileSync("public/data/quiz.json", JSON.stringify(out.map((p) => ({
     id: p.id, level: p.level, field: p.field, country: p.country, countryAr: p.countryAr, fieldAr: p.fieldAr, years: p.years,
     feePerYear: p.feePerYear, feePerYearMax: p.feePerYearMax, feePeriod: p.feePeriod, feeNeedsCheck: p.feeNeedsCheck, feeText: p.feeText,
     name: p.name, university: p.university, city: p.city, duration: p.duration, deadline: p.deadline, other: warn(p.other, "تنبيه"),
     ds: (DATES.get(String(p.id)) || []).map((x) => (x.o ? [x.d, x.est ? 1 : 0, x.o] : [x.d, x.est ? 1 : 0])), // [closing, estimated, opening?] for the status badge
+    ...(ROLL.has(String(p.id)) ? { rl: 1 } : {}), // rolling admission (no fixed deadline)
     en: { countryLabel: p.en.countryLabel, fieldLabel: p.en.fieldLabel, city: p.en.city, duration: p.en.duration, deadline: p.en.deadline, feeText: p.en.feeText, other: warn(p.en.other, "Warning") },
   }))));
 }

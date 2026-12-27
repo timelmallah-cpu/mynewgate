@@ -40,8 +40,8 @@ for field, name, deg, rm, eur, other in [
 USM = "Universiti Sains Malaysia (USM)"
 DUR_NP = NP
 USM_ADM = ("بكالوريوس في مجال مناسب حسب شروط البرنامج", "A bachelor's in a suitable field per the programme's conditions")
-USM_DL = ("غير منشور في المصدر لكل برنامج؛ الجامعة تحدد تاريخ إغلاق لكل دفعة (سبتمبر ومارس)، تحقق من صفحة البرنامج",
-          "Not published per programme in the source; the university sets a cut-off date for each intake (September and March); check the programme page")
+USM_DL = ("التقديم للدراسات العليا مفتوح طوال السنة، لكن لبرامج الماجستير الدراسية آخر موعد لكل دفعة: 15 يونيو لدفعة سبتمبر و15 أكتوبر لدفعة الفصل الثاني (حسب صفحة القبول في كلية العلوم الطبية بالجامعة؛ للتحقق لكليتك). تحتاج موافقة التأشيرة قبل بداية الفصل بـ3 أشهر",
+          "Postgraduate applications are open all year, but coursework master's have a cut-off per intake: 15 June for the September intake and 15 October for the second-semester intake (per USM School of Medical Sciences admission page; to verify for your school). Visa approval must be done 3 months before the semester starts")
 USM_EN = ("الدراسة بالإنجليزية للطلاب الدوليين (للتحقق مع البرنامج)؛ شهادة IELTS أو ما يعادلها، ومن لا يستوفي المستوى يمكنه دراسة برنامج الإنجليزية المكثف (IEP) في الجامعة",
           "Taught in English for international students (check with the programme); IELTS or an equivalent, and those below the level can take the university's Intensive English Programme (IEP)")
 USM_HOW = ("التقديم أونلاين على موقع القبول في الجامعة؛ رسوم تسجيل 225 دولاراً وكفالة شخصية 1,000 دولار للطلاب الدوليين",
