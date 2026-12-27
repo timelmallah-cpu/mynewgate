@@ -74,16 +74,16 @@ DIT_EN = {"International Tourism Management / Health & Medical Tourism": _B2, "H
 ECRI = "Deggendorf Institute of Technology (European Campus Rottal-Inn)"
 for field, name, deg, url, other in [
     ("bus", "International Tourism Management / Health & Medical Tourism", BA_,
-     "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4595/",
+     "https://ec.th-deg.de/itm-b-en",
      ("إدارة السياحة الدولية مع تخصص السياحة الصحية والعلاجية", "International tourism management with health and medical tourism")),
     ("cs", "Health Informatics", BSC,
-     "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4822/",
+     "https://www.th-deg.de/hi-b-en",
      ("المعلوماتية الصحية: البرمجة ونظم المعلومات في القطاع الصحي", "Health informatics: programming and information systems in healthcare")),
     ("eng", "Industrial Engineering", BENG,
      "https://www.myguide.de/en/international-programmes-bachelor/detail/technische-hochschule-deggendorf-beng-industrial-engineering-4668/?ip-id=4668",
      ("الهندسة الصناعية: الهندسة مع الإدارة والإنتاج", "Industrial engineering: engineering with management and production")),
     ("eng", "Building Products and Processes", BENG,
-     "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8439",
+     "https://www.th-deg.de/bpp-b-en",
      ("منتجات وعمليات البناء: مواد البناء وتقنيات التصنيع", "Building products and processes: building materials and manufacturing")),
 ]:
     add("de", field, name, ECRI, "Pfarrkirchen", deg, DUR7, DIT_FEE, DIT_ADM if field != "eng" else DIT_ADM_CHK, DIT_DL, DIT_EN[name], other, DIT_HOW, url, DIT_FEES)
@@ -97,7 +97,7 @@ add("de", "pol", "Liberal Arts and Sciences", "University of Freiburg (Universit
      "English B2 (e.g. IELTS 5.5, PTE 59 or TOEFL iBT 4.0 on the new scale); German A2 must be reached during the programme"),
     ("العلوم والآداب الحرة: مسارات الحوكمة، الثقافة والتاريخ، الأرض والبيئة، علوم الحياة", "Liberal arts and sciences: governance, culture and history, earth and environment, life sciences"),
     ("التقديم المباشر على موقع University College Freiburg", "Apply directly on University College Freiburg's site"),
-    "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4368/")
+    "https://uni-freiburg.de/ucf/las/apply/")
 
 # ---------------- Austria: WU Vienna
 add("at", "bus", "Business and Economics (BBE)", "WU Vienna University of Economics and Business", "Vienna", BSC,

@@ -213,12 +213,12 @@ ma("de", "art", "Digital Media", "University of Bremen", "Bremen", ("ماجست�
                                    "Digital media with the University of the Arts Bremen (MA for art and design, MSc for computer science)"),
    ("التقديم على بوابة moin.uni-bremen.de", "Apply on moin.uni-bremen.de"), DAAD + "3844/")
 ma("de", "art", "Visual Anthropology, Media and Documentary Practices", "University of Münster", "Münster", MAA,
-   ("3 سنوات (6 فصول)، ويمكن الإنهاء في فصلين ونصف", "3 years (6 semesters); can be finished in 5 semesters"),
+   ("3 سنوات (6 فصول)، ويمكن الإنهاء بعد الفصل الخامس", "3 years (6 semesters); can be finished after the fifth semester"),
    ("2,325 يورو للفصل لكل الطلاب، زائد مساهمة فصلية حوالي 355 يورو", "€2,325 per semester for all students, plus a semester contribution of about €355"),
    ("شهادة جامعية (180 ساعة معتمدة) وخبرة عمل سنة على الأقل في إنتاج الوسائط أو العلوم الاجتماعية أو الثقافية",
     "A degree (180 credits) and at least one year of work experience in media production or social or cultural studies"),
    ("الفصل الشتوي: حتى 30 مارس", "Winter semester: by 30 March"),
-   ("B2: IELTS 5.5", "B2: IELTS 5.5"), ("الأنثروبولوجيا البصرية والأفلام الوثائقية والتصوير", "Visual anthropology, documentary film and photography"),
+   ("B2: IELTS 5.5", "B2: IELTS 5.5"), ("الأنثروبولوجيا البصرية والأفلام الوثائقية والتصوير. برنامج بدوام جزئي بجانب العمل تقدمه مدرسة الجامعة المهنية (Professional School) مع نحو 50 يوم حضور في مونستر، لذلك صلاحيته لتأشيرة الدراسة للتحقق مع الجامعة", "Visual anthropology, documentary film and photography. A part-time programme alongside work, run by the university's Professional School with about 50 on-site days in Münster, so whether it qualifies for a student visa is to be checked with the university"),
    ("التقديم أونلاين على بوابة المدرسة المهنية بجامعة مونستر", "Apply online on the University of Münster professional school portal"), DAAD + "4671/")
 ma("hu", "art", "Interaction Design MA", "Moholy-Nagy University of Art and Design (MOME)", "Budapest", MAA, S4, HU("5,000"),
    ("رسوم تسجيل 50 يورو؛ ملف أعمال (10 إلى 50 صفحة) وسيرة ذاتية وخطاب دافع ومقابلة أونلاين", "€50 registration fee; portfolio (10-50 pages), CV, motivation letter and an online interview"),
@@ -276,7 +276,7 @@ ma("de", "food", "Food Science and Technology", "University of Hohenheim", "Stut
    ("لغير الأوروبيين للفصل الشتوي 2027/2028: حتى 15 يونيو 2027", "Non-EU, winter semester 2027/2028: by 15 June 2027"),
    NP, ("علوم وتكنولوجيا الأغذية", "Food science and technology"),
    ("التقديم على بوابة جامعة هوهنهايم", "Apply on the University of Hohenheim portal"),
-   "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/university-of-hohenheim-food-science-and-technology-w30669?hec-id=w30669",
+   "https://www.uni-hohenheim.de/fse",
    "https://uni-hohenheim.de/en/faq-tuition-fees-international-students")
 ma("de", "food", "International Food Business and Consumer Studies (IFBC)", "Fulda University of Applied Sciences", "Fulda", MSC, S4, FREE("400"),
    ("بكالوريوس في التغذية أو تكنولوجيا الأغذية أو الزراعة أو مجال قريب بتقدير 2.4 ألماني أو أفضل", "Bachelor's in nutrition, food technology, agriculture or a related field with a German grade of 2.4 or better"),
@@ -294,7 +294,7 @@ ma("de", "food", "Food System Sciences (MSc)", "University of Bayreuth", "Kulmba
 ma("de", "sw", "MA in International Social Work with Refugees and Migrants", "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)", "Würzburg", MAA, S3, FREE("182"),
    ("شهادة 210 ساعة معتمدة في الخدمة الاجتماعية بتقدير 2.5 ألماني أو أفضل أو ما يعادلها", "A 210-credit degree in social work with a German grade of 2.5 or better, or equivalent"),
    ("15 أكتوبر - 15 ديسمبر", "15 October - 15 December"),
-   ("B2: IELTS 6 أو TOEFL iBT 83", "B2: IELTS 6 or TOEFL iBT 83"), ("الخدمة الاجتماعية الدولية مع اللاجئين والمهاجرين", "International social work with refugees and migrants"),
+   ("B2: IELTS 6 أو TOEFL iBT 83", "B2: IELTS 6 or TOEFL iBT 83"), ("الخدمة الاجتماعية الدولية مع اللاجئين والمهاجرين. الدراسة بالإنجليزية لكن الجامعة تطلب أيضاً مستوى A2 في الألمانية", "International social work with refugees and migrants. Taught in English, but the university also asks for German at level A2"),
    ("التقديم على بوابة THWS", "Apply on the THWS campus portal"), DAAD + "8603")
 ma("de", "sw", "Master's in International Social Work", "University of Applied Sciences Erfurt", "Erfurt", MAA, S4,
    ("غير منشور في المصدر", "Not published in the source"),
