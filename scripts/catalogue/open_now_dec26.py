@@ -10,7 +10,7 @@ from helpers import add, append_extra
 
 REVIEWED = "2026-12-27"
 MA = {}
-C = {"fi": ("فنلندا", "finland"), "dk": ("الدنمارك", "denmark"), "se": ("السويد", "sweden")}
+C = {"fi": ("فنلندا", "finland"), "dk": ("الدنمارك", "denmark"), "se": ("السويد", "sweden"), "nl": ("هولندا", "netherlands")}
 
 
 def ma(cc, field, name, uni, city, deg, dur, fee, adm, dl, en, other, how, src, apply=None):
@@ -152,6 +152,36 @@ chalmers = [
 ]
 for field, name, slug, fee, other in chalmers:
     ma("se", field, name, "Chalmers University of Technology", "Gothenburg", SE_DEG, SE_Y2, fee, SE_ADM, SE_DL, SE_EN, other, CH_HOW, CB + slug + "/")
+
+
+# ---------- Netherlands: University of Twente (Enschede) ----------
+# Non-EU (visa nationality) deadline for September 2027: complete application in Osiris before 1 May 2027;
+# applications open from 1 October 2026 in Studielink (official master's deadlines page). Fees for the September
+# intake, official programme tuition pages: higher rate EUR 22,320 (2027/28, EUR 21,700 in 2026/27), lower rate
+# EUR 18,720 (2027/28, EUR 18,200); the higher/lower lists are on each programme's tuition-fee page.
+# Electrical Engineering factsheet: EUR 22,320 for 2027/2028, non-EU 1 May 2027 (Sept) / 1 October 2026 (Feb).
+UT_DEG = ("ماجستير العلوم (MSc)", "Master of Science (MSc)")
+UT_Y2 = ("سنتان بدوام كامل", "2 years full-time")
+UT_DL = ("لدفعة سبتمبر 2027 لغير الأوروبيين: التقديم من 1 أكتوبر 2026 حتى 1 مايو 2027 (طلب كامل بكل المرفقات عبر Studielink ثم Osiris)",
+         "For September 2027, non-EU applicants: 1 October 2026 - 1 May 2027 (complete application with all uploads, via Studielink then Osiris)")
+UT_EN = ("IELTS أكاديمي 6.5 على الأقل ولا يقل أي جزء عن 6.0 أو ما يعادله، والشهادة لا يزيد عمرها عن سنتين؛ بعض البرامج قد تطلب أكثر (صفحة القبول)",
+         "IELTS Academic at least 6.5 with no section below 6.0, or equivalent, not older than two years; some programmes may ask more (admission page)")
+UT_HOW = ("التقديم عبر Studielink ثم رفع المستندات في Osiris. قد تُطلب رسوم طلب 100 يورو لحملة الشهادات غير الهولندية حسب الكلية. منحة NL Scholarship (5,000 يورو للسنة الأولى) ومنح الجامعة لغير الأوروبيين المتفوقين",
+          "Apply in Studielink, then upload documents in Osiris. A €100 application fee may apply for non-Dutch degrees, depending on the faculty. The NL Scholarship (€5,000 for the first year) and university scholarships go to excellent non-EU applicants")
+UT_HI = ("22,320 يورو سنوياً لغير الأوروبيين في 2027/2028 (21,700 يورو في 2026/2027)، الفئة الأعلى", "€22,320 a year for non-EU students in 2027/2028 (€21,700 in 2026/2027), higher rate")
+UT_LO = ("18,720 يورو سنوياً لغير الأوروبيين في 2027/2028 (18,200 يورو في 2026/2027)، الفئة الأقل", "€18,720 a year for non-EU students in 2027/2028 (€18,200 in 2026/2027), lower rate")
+UB = "https://www.utwente.nl/en/education/master/programmes/"
+twente = [
+    ("eng", "Embedded Systems", "embedded-systems/tuition-fees/", UT_HI, ("الأنظمة المدمجة: العتاد والبرمجيات معاً في الأجهزة الذكية", "Embedded systems: hardware and software together in smart devices")),
+    ("eng", "Electrical Engineering", "electrical-engineering/programme/factsheet", UT_HI, ("الهندسة الكهربائية: الإلكترونيات والرقائق المتقدمة والطاقة", "Electrical engineering: electronics, advanced chips and energy")),
+    ("eng", "Chemical Science & Engineering", "chemical-engineering/admission/tuitionfees", UT_HI, ("العلوم والهندسة الكيميائية: العمليات والمواد الجديدة", "Chemical science and engineering: new processes and materials")),
+    ("env", "Sustainable Energy Technology", "sustainable-energy-technology/admission/application-fee/", UT_HI, ("تكنولوجيا الطاقة المستدامة لمستقبل بلا وقود أحفوري", "Sustainable energy technology for a future without fossil fuels")),
+    ("eng", "Humanitarian Engineering", "humanitarian-engineering/finance/", UT_HI, ("الهندسة الإنسانية: حلول تقنية واجتماعية للأزمات والمجتمعات المهمشة", "Humanitarian engineering: socio-technical solutions for crises and underserved communities")),
+    ("bus", "Business Administration", "business-administration/tuition-fees/", UT_LO, ("إدارة الأعمال، مع رسوم طلب 100 يورو من دفعة سبتمبر 2027", "Business administration, with a €100 application fee from the September 2027 intake")),
+    ("pol", "European Studies", "european-studies/admission/international/", UT_LO, ("الدراسات الأوروبية: السياسات العامة والحوكمة في أوروبا", "European studies: public policy and governance in Europe")),
+]
+for field, name, path, fee, other in twente:
+    ma("nl", field, name, "University of Twente", "Enschede", UT_DEG, UT_Y2, fee, SE_ADM, UT_DL, UT_EN, other, UT_HOW, UB + path)
 
 
 if __name__ == "__main__":
