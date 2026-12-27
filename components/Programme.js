@@ -114,6 +114,7 @@ export default function Programme({ id, lang }) {
       </div>
       <div className="notice">
         {t.source} <a className="ltr" href={url} target="_blank" rel="noopener noreferrer">{url}</a>
+        {/daad\.de/.test(url) && <span className="dl-passed">{lang === "ar" ? "موقع DAAD متوقف مؤقتاً منذ 21 ديسمبر 2026 بعد حادث أمني إلكتروني، فقد لا يفتح هذا الرابط الآن. راجع صفحة البرنامج على موقع الجامعة." : "The DAAD website has been offline since 21 December 2026 after an IT security incident, so this link may not open now. Check the programme page on the university's website."}</span>}
         <br />
         {t.reviewed} {p.reviewed} · {lang === "ar" ? "مصدر البيانات:" : "Data source:"} {sourceNote(raw.status, lang)}
       </div>
