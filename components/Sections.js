@@ -3,6 +3,7 @@ import { T } from "../lib/i18n";
 import { SECTIONS, SECTION_TEXT, SECTION_LIVE } from "../lib/sections";
 import Newsletter from "./Newsletter";
 import RegionInterest from "./RegionInterest";
+import HeroPhoto, { HERO_ALT } from "./HeroPhoto";
 
 const Icon = ({ d }) => <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
 
@@ -46,6 +47,7 @@ export default function SoonSection({ id, lang }) {
   const name = s.names[id];
   return (
     <>
+      {HERO_ALT[id] && <div className="soon-photo"><HeroPhoto name={id} lang={lang} className="" /></div>}
       <h1>{s.pageTitle(name)}</h1>
       <p className="lead">{s.blurbs[id]}</p>
       <p>{s.pageLead}</p>

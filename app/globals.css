@@ -1481,3 +1481,12 @@ h1.quiz-q { font-size: 1.35rem; line-height: 1.45; font-weight: 600; margin: 0 0
 .app-st-later, .app-st-next { background: #eef2f8; color: var(--navy); border-color: var(--line); }
 .app-st-closed { background: #f3f3f3; color: #555; border-color: #ddd; }
 .open-filter { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; margin: 6px 0; cursor: pointer; }
+
+/* Photo at the top of a gate hero (study home, visas hub, coming-soon sections); AI-generated pictures, fade into navy under the text */
+.gate.has-photo { padding-top: clamp(150px, 27vw, 250px); background: var(--navy); }
+.hero-photo { position: absolute; inset: 0 0 auto 0; width: 100%; height: clamp(220px, 40vw, 360px); object-fit: cover; object-position: center 40%; z-index: 0; mask-image: linear-gradient(#000 40%, transparent 100%); -webkit-mask-image: linear-gradient(#000 40%, transparent 100%); }
+.gate.has-photo::before, .gate.has-photo::after { z-index: 2; }
+.gate.has-photo > * { position: relative; z-index: 3; }
+.gate.has-photo > .hero-photo { position: absolute; z-index: 0; }
+.soon-photo { position: relative; margin: 6px 0 18px; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 7; background: var(--navy); }
+.soon-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }

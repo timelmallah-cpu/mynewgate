@@ -8,6 +8,7 @@ import Newsletter from "./Newsletter";
 import SoonDeadlines from "./SoonDeadlines";
 import deadlines from "../lib/deadlines.json";
 import { OriginPicker } from "./Origin";
+import HeroPhoto from "./HeroPhoto";
 import { TOOLS, TOOL_ICONS } from "../lib/tools";
 import { STEPS } from "../lib/journey";
 import { SECTORS } from "../lib/ausbildungGuide";
@@ -49,7 +50,8 @@ export default function Landing({ lang }) {
   const tool = (id) => TOOLS[lang].find((x) => x.id === id);
   return (
     <>
-      <section className="gate">
+      <section className="gate has-photo">
+        <HeroPhoto name="study" lang={lang} />
         <h1>{h.title}</h1>
         <p className="lead">{h.lead(programmes.length, COUNTRY_IDS.length)}</p>
         <form className="gate-ask" action={`${t.base}/ask`} method="get" role="search">

@@ -3,6 +3,7 @@
 // "or", the questions tool, and the numbers. A typed question opens the assistant right under the box.
 import { useState } from "react";
 import VisaAsk from "./VisaAsk";
+import HeroPhoto from "./HeroPhoto";
 
 export default function VisaHero({ lang, title, lead, text, stats, base, studyBase }) {
   const [q, setQ] = useState("");
@@ -16,7 +17,8 @@ export default function VisaHero({ lang, title, lead, text, stats, base, studyBa
   };
   return (
     <>
-      <section className="gate vz-gate">
+      <section className="gate vz-gate has-photo">
+        <HeroPhoto name="visas" lang={lang} />
         <h1>{title}</h1>
         <p className="lead">{lead}</p>
         <form className="gate-ask" role="search" onSubmit={submit}>
