@@ -20,6 +20,7 @@ const TX = {
     dir: "rtl", name: "بوابة السفر", latin: "Bawabat AlSafar", tagline: "اكتشف فرص الدراسة والعمل والهجرة حول العالم، وقارن الشروط والتكاليف وخطوات التقديم في مكان واحد وباللغة العربية.",
     lead: "اختر القسم الذي تريده. كل المعلومات من المصادر الرسمية فقط، منظمة ومكتوبة بالعربية.",
     pick: "الأقسام", study: "بوابة الدراسة", studyBlurb: "الدراسة في الخارج بالإنجليزية في الجامعات الحكومية: البرامج والرسوم والمواعيد والمنح والتأشيرة، لكل دولة.",
+    heroAlt: "منظر من نافذة طائرة عند الغروب فوق مدينة أوروبية، وعلى الطاولة جواز سفر وخطاب قبول جامعي وبطاقة صعود (صورة مولدة بالذكاء الاصطناعي)",
     who: "للطلاب والعائلات والمسافرين العرب. كل معلومة مأخوذة من المصدر الرسمي، مع رابطه.",
     photosTitle: "من الدول التي نغطيها في الدراسة", photos: "الصور", countryHref: (c) => `${BASE}/country/${c}`,
     open: "ادخل", soon: "قريباً", other: "English", otherHref: "/en", powered: "Powered by WithHatem", sec: (id) => `${BASE}/soon/${id}`, studyHref: BASE,
@@ -28,6 +29,7 @@ const TX = {
     dir: "ltr", name: "Bawabat AlSafar", latin: "بوابة السفر", tagline: "Discover study, work and immigration opportunities around the world, and compare requirements, costs and application steps in one place, in Arabic.",
     lead: "Choose a section. All information comes from official sources only, organised and written in Arabic.",
     pick: "Sections", study: "Study abroad", studyBlurb: "Studying abroad in English at public universities: programmes, fees, deadlines, scholarships and visas for each country.",
+    heroAlt: "View from a plane window at sunset over a European city, with a passport, a university acceptance letter and a boarding pass on the tray table (AI-generated image)",
     who: "For Arab students, families and travellers. Every fact comes from the official source, with its link.",
     photosTitle: "Some of the countries we cover for study", photos: "Photos", countryHref: (c) => `${BASE}/en/country/${c}`,
     open: "Open", soon: "Coming soon", other: "العربية", otherHref: "/", powered: "Powered by WithHatem", sec: (id) => `${BASE}/en/soon/${id}`, studyHref: `${BASE}/en`,
@@ -55,6 +57,7 @@ export default function Portal({ lang }) {
         </header>
         <main>
           <section className="gate pt-hero">
+            <img className="pt-hero-img" src={`${BASE}/portal-hero-1280.jpg`} srcSet={`${BASE}/portal-hero-720.jpg 720w, ${BASE}/portal-hero-1280.jpg 1280w`} sizes="(max-width: 820px) 100vw, 780px" alt={x.heroAlt} width="1280" height="720" fetchPriority="high" decoding="async" />
             <h1>{x.name}</h1>
             <p className="lead">{x.tagline}</p>
             <p className="pt-who">{x.who}</p>
