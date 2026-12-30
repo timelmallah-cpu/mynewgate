@@ -21,11 +21,12 @@ import { NOMADS, NTEXT, NOMAD_HUB } from "../lib/nomadVisas";
 import { DEST, ORIGINS, ORIGIN_NAME, KIND, VTEXT, VISIT_REVIEWED, statusFor } from "../lib/visit";
 import { BASE } from "../lib/site";
 import { REFUSAL_SLUG, REFUSAL_STEPS, SCHENGEN_GROUNDS, SCHENGEN_SRC, REFUSAL_ROUTES, REFUSAL_TEXT, REFUSAL_REVIEWED } from "../lib/visaRefusal";
-import "@fontsource-variable/readex-pro/index.css";
 import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
 import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-600.css";
+import "@fontsource/ibm-plex-sans-arabic/latin-700.css";
 import "../app/globals.css";
 
 const ID = "visas-immigration";

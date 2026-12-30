@@ -15,9 +15,9 @@ import FrQuiz from "./FrQuiz";
 import FrCost from "./FrCost";
 import { COSTS } from "../lib/costs";
 import { rows as qRows } from "../lib/questions";
-import "@fontsource-variable/readex-pro/index.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-600.css";
+import "@fontsource/ibm-plex-sans-arabic/latin-700.css";
 import "../app/globals.css";
 
 // French pages (version 1): their own root layout, so links to the Arabic/English pages are plain <a> with BASE.

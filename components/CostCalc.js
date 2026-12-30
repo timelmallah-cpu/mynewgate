@@ -37,7 +37,7 @@ const S = {
   },
   en: {
     title: "Cost calculator",
-    intro: "Starting figures come from the programme page and official bodies. Change them to fit your situation; the result updates instantly.",
+    intro: "Starting figures come from the programme page and official bodies. Change them to fit your situation; the result changes as you type.",
     tuition: "Tuition per year",
     tuitionNone: "Fee not published; enter the figure from the university",
     living: "Living costs incl. housing, per month",

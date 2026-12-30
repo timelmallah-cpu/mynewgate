@@ -9,11 +9,12 @@ import AskFab from "./AskFab";
 import AccountSync from "./AccountSync";
 import SiteMenu from "./SiteMenu";
 import { MENU } from "../lib/homeText";
-import "@fontsource-variable/readex-pro/index.css";
 import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
 import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-600.css";
+import "@fontsource/ibm-plex-sans-arabic/latin-700.css";
 import "../app/globals.css";
 
 // The brand mark: an arched gate with its keystone.

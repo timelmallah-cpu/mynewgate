@@ -15,6 +15,7 @@ Read this first in every new session. Keep it up to date: when a decision is mad
 - Never ask for, read, show or store keys or passwords. Hatem enters secrets in Vercel himself. Never write his personal email anywhere public.
 - After each piece of work: build, test, commit, push to main, check the Vercel status, run the link check, then report with sources.
 - Don't raise visa consultation for Hatem himself.
+- Design rules (Hatem, 30 Dec: "not vibe-coded looking"): one font only (IBM Plex Sans Arabic 400/600/700; Readex Pro removed; --display = --body) and one colour (navy; --gold is now an alias of navy, real gold only inside the logo marks in components/Shell.js; green/amber/red only for status meaning). No purple glow, no gradient on text (dark overlays under photo captions are fine), no italic or differently coloured word in a heading, no small capital "eyebrow" label above headings, no glowing/pulsing dot, no star badges (the save button says ✓), no hype copy ("ذكي", "instantly", effortless growth): say what the site does and for whom ("دليل للطلاب العرب"). Use real photos (Wikimedia, credited) instead of empty decorative pages: the portal shows 4 country photos with credits instead of the old animated plane.
 - Never add a country at war or under sanctions (e.g. Ukraine, Russia, Belarus) (Hatem, 20 Nov). Western Balkans, Moldova, Georgia, Armenia added 20 Nov; Albania skipped (no English programme at a public university found).
 
 ## How to work

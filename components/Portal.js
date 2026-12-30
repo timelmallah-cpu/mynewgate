@@ -3,11 +3,13 @@ import { Mark, StudyMark, SectionMark } from "./Shell";
 import SoonSection from "./Sections";
 import { SECTIONS, SECTION_TEXT } from "../lib/sections";
 import { BASE } from "../lib/site";
-import "@fontsource-variable/readex-pro/index.css";
+import { COUNTRY_INFO } from "../lib/countryInfo";
 import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
 import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
 import "@fontsource/ibm-plex-sans-arabic/latin-600.css";
+import "@fontsource/ibm-plex-sans-arabic/latin-700.css";
 import "../app/globals.css";
 
 // The umbrella home page of bawabatalsafar.com (served at "/" and "/en" through rewrites in next.config.mjs):
@@ -18,15 +20,22 @@ const TX = {
     dir: "rtl", name: "بوابة السفر", latin: "Bawabat AlSafar", tagline: "اكتشف فرص الدراسة والعمل والهجرة حول العالم، وقارن الشروط والتكاليف وخطوات التقديم في مكان واحد وباللغة العربية.",
     lead: "اختر القسم الذي تريده. كل المعلومات من المصادر الرسمية فقط، منظمة ومكتوبة بالعربية.",
     pick: "الأقسام", study: "بوابة الدراسة", studyBlurb: "الدراسة في الخارج بالإنجليزية في الجامعات الحكومية: البرامج والرسوم والمواعيد والمنح والتأشيرة، لكل دولة.",
+    who: "للطلاب والعائلات والمسافرين العرب. كل معلومة مأخوذة من المصدر الرسمي، مع رابطه.",
+    photosTitle: "من الدول التي نغطيها في الدراسة", photos: "الصور", countryHref: (c) => `${BASE}/country/${c}`,
     open: "ادخل", soon: "قريباً", other: "English", otherHref: "/en", powered: "Powered by WithHatem", sec: (id) => `${BASE}/soon/${id}`, studyHref: BASE,
   },
   en: {
     dir: "ltr", name: "Bawabat AlSafar", latin: "بوابة السفر", tagline: "Discover study, work and immigration opportunities around the world, and compare requirements, costs and application steps in one place, in Arabic.",
     lead: "Choose a section. All information comes from official sources only, organised and written in Arabic.",
     pick: "Sections", study: "Study abroad", studyBlurb: "Studying abroad in English at public universities: programmes, fees, deadlines, scholarships and visas for each country.",
+    who: "For Arab students, families and travellers. Every fact comes from the official source, with its link.",
+    photosTitle: "Some of the countries we cover for study", photos: "Photos", countryHref: (c) => `${BASE}/en/country/${c}`,
     open: "Open", soon: "Coming soon", other: "العربية", otherHref: "/", powered: "Powered by WithHatem", sec: (id) => `${BASE}/en/soon/${id}`, studyHref: `${BASE}/en`,
   },
 };
+
+// Real photos of places we cover (Wikimedia Commons, free licences, credited under the strip).
+const PHOTO_PICKS = ["de", "gb", "ca", "tr"];
 
 const SHORT = {
   ar: { study: "الدراسة", "visas-immigration": "التأشيرات والهجرة", work: "العمل", tourism: "السياحة" },
@@ -48,22 +57,7 @@ export default function Portal({ lang }) {
           <section className="gate pt-hero">
             <h1>{x.name}</h1>
             <p className="lead">{x.tagline}</p>
-            <svg className="pt-art" viewBox="0 0 320 84" aria-hidden="true" focusable="false">
-              <path d="M10 70 H310" stroke="rgba(233,185,73,.35)" strokeWidth="1" />
-              <path d="M40 66 Q160 -6 280 66" fill="none" stroke="#E9B949" strokeWidth="2" strokeDasharray="4 6" strokeLinecap="round" className="pt-dash" />
-              <circle cx="40" cy="66" r="6" fill="#E9B949" /><circle cx="40" cy="66" r="2.4" fill="#15234B" />
-              <circle cx="280" cy="66" r="6" fill="#E9B949" /><circle cx="280" cy="66" r="2.4" fill="#15234B" />
-              <circle cx="100" cy="45" r="3" fill="#C9D1E6" /><circle cx="220" cy="45" r="3" fill="#C9D1E6" />
-              <path id="pt-route" d="M40 66 Q160 -6 280 66" fill="none" stroke="none" />
-              <g className="pt-plane-fly" opacity="0">
-                <path d="M15 0 C15 -2 12 -2.6 9 -2.6 L4 -2.6 L-4 -12 L-8 -12 L-3 -2.6 L-11 -2.6 L-14 -6.5 L-17 -6.5 L-15 0 L-17 6.5 L-14 6.5 L-11 2.6 L-3 2.6 L-8 12 L-4 12 L4 2.6 L9 2.6 C12 2.6 15 2 15 0 Z" fill="#FFFFFF" />
-                <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1"><mpath href="#pt-route" /></animateMotion>
-                <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.72;0.8;1" />
-              </g>
-              <g className="pt-plane-still" transform="translate(160 30)">
-                <path d="M15 0 C15 -2 12 -2.6 9 -2.6 L4 -2.6 L-4 -12 L-8 -12 L-3 -2.6 L-11 -2.6 L-14 -6.5 L-17 -6.5 L-15 0 L-17 6.5 L-14 6.5 L-11 2.6 L-3 2.6 L-8 12 L-4 12 L4 2.6 L9 2.6 C12 2.6 15 2 15 0 Z" fill="#FFFFFF" />
-              </g>
-            </svg>
+            <p className="pt-who">{x.who}</p>
           </section>
           <ul className="pt-grid">
             <li>
@@ -86,6 +80,23 @@ export default function Portal({ lang }) {
               );
             })}
           </ul>
+          <section className="pt-photos" aria-labelledby="pt-photos-h">
+            <h2 id="pt-photos-h">{x.photosTitle}</h2>
+            <ul className="photo-strip">
+              {PHOTO_PICKS.map((c) => (
+                <li key={c}>
+                  <a href={x.countryHref(c)}>
+                    <img src={COUNTRY_INFO[c].photo[0].replace("/1280px-", "/960px-")} alt={COUNTRY_INFO[c].landmark[lang]} loading="lazy" decoding="async" />
+                    <span>{COUNTRY_INFO[c].landmark[lang]}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p className="credit small">{x.photos}: {PHOTO_PICKS.map((c, i) => {
+              const [, page, author, lic, licUrl] = COUNTRY_INFO[c].photo;
+              return <span key={c}>{i > 0 ? (lang === "ar" ? "، " : ", ") : ""}<a href={page}>{author}</a> (<a href={licUrl}>{lic}</a>)</span>;
+            })}</p>
+          </section>
         </main>
         <footer className="foot pt-foot">
           <p className="foot-powered"><bdi>{x.powered}</bdi></p>
