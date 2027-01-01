@@ -47,6 +47,9 @@ export default {
       { source: "/:path((?!study(?:/|$)|en$|visas(?:/|$)|en/visas(?:/|$)|_next/|favicon).+)", destination: `${BASE}/:path`, permanent: false, basePath: false },
       // The visas section left "coming soon": its old placeholder pages go to the live section.
       { source: "/study/soon/visas-immigration", destination: "/visas", permanent: false, basePath: false },
+      // Iceland repealed its long-term visa for remote workers (Visa Act No. 37/2026); the page moved to the nomad hub.
+      { source: "/visas/iceland-remote-work", destination: "/visas/digital-nomad-visas", permanent: true, basePath: false },
+      { source: "/en/visas/iceland-remote-work", destination: "/en/visas/digital-nomad-visas", permanent: true, basePath: false },
       { source: "/study/en/soon/visas-immigration", destination: "/en/visas", permanent: false, basePath: false },
       // The search landing pages moved from /study/<slug> to /search/<slug> (inside the study site).
       { source: "/study", destination: "/search", permanent: true },

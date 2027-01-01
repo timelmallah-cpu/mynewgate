@@ -31,7 +31,7 @@ add("med", "Medicine, Program in English (MD)", "Jagiellonian University Medical
     NP, NP, NP,
     ("يتطلب درجات في الكيمياء والأحياء أو الفيزياء في الشهادة الثانوية؛ القسط الأول خلال 7 أيام من التسجيل والثاني حتى 15 فبراير",
      "Requires secondary-school grades in Chemistry and Biology or Physics; first instalment within 7 days of registration, second by 15 February"),
-    IRK, "https://medschool.uj.edu.pl/practical-info/tuition-fees/", "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_26/programme/medici_sjm_PC_en/")
+    IRK, "https://medschool.uj.edu.pl/practical-info/tuition-fees/", "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_27/programme/medici_sjm_PC_en/")
 add("med", "Medicine, English Division (MD)", "Medical University of Gdańsk", "Gdańsk", MD, MED, PLNS("7,295", "32,100"),
     NP, ("لدفعة 2026/2027 كان رفع المستندات إلكترونياً من 18 مارس إلى 15 يوليو 2026 (2027 للتحقق)", "For 2026/2027, documents were uploaded online from 18 March to 15 July 2026 (2027 to verify)"),
     NP, ("من قرار رئيس الجامعة رقم 41/2026 لرسوم 2026/2027", "From Rector's Order No. 41/2026 on 2026/2027 fees"), IRK,
