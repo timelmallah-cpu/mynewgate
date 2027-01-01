@@ -24,7 +24,7 @@ def add(cc, field, name, uni, city, deg, dur, fee, adm, dl, en, other, how, src,
 
 # ---------------- Finland: Tampere University (joint application 7-21 Jan 2027)
 TAU_FEE = ("10,000 يورو سنوياً لغير الأوروبيين المقبولين في 2027", "€10,000 a year for non-EU students admitted in 2027")
-TAU_DL = ("من 7 يناير 2027 الساعة 8:00 حتى 21 يناير 2027 الساعة 15:00 بتوقيت فنلندا (التقديم المشترك)، والدراسة تبدأ في أغسطس 2027", "7 January 2027 at 8:00 to 21 January 2027 at 15:00 Finnish time (joint application); studies start in August 2027")
+TAU_DL = ("من 7 يناير 2027 الساعة 8:00 حتى 21 يناير 2027 الساعة 15:00 بتوقيت فنلندا (التقديم المشترك)، والدراسة تبدأ في أغسطس 2027", "7 January 2027 - 21 January 2027 (joint application, opens 8:00, closes 15:00 Finnish time); studies start in August 2027")
 TAU_ADM = ("شروط القبول ومعايير الاختيار (مثل SAT) منشورة في Studyinfo.fi وليست في صفحة البرنامج", "Admission criteria (such as SAT) are published on Studyinfo.fi, not on the programme page")
 TAU_EN = ("مطلوب إثبات الإنجليزية حسب صفحة متطلبات اللغة للبكالوريوس (المستوى غير منشور في صفحة البرنامج)", "Proof of English per the bachelor's language requirements page (level not on the programme page)")
 TAU_HOW = ("التقديم في Studyinfo.fi خلال فترة التقديم المشترك؛ يمكن اختيار حتى 6 برامج في طلب واحد", "Apply on Studyinfo.fi during the joint application; up to six programmes in one application")
