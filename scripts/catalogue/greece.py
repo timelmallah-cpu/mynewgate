@@ -34,7 +34,7 @@ add(MA, "bus", "MSc in Financial Management", "Athens University of Economics an
     NP,
     ("مطلوب كشف درجات رسمي مترجم للإنجليزية وسيرة ذاتية بالإنجليزية؛ " + DOATAP[0], "Official transcripts (translated into English) and a CV in English are required; " + DOATAP[1]),
     ("التقديم أونلاين مع رفع الأوراق", "Apply online and upload the documents"), NP, NP,
-    "https://apply.studyingreece.edu.gr/en/programmes/msc/1187/details/pms-sti-chrimatooikonomiki-dioikisi", "https://www.dept.aueb.gr/el/node/34438")
+    "https://apply.studyingreece.edu.gr/en/programmes/msc/1187/details/msc-in-financial-management", "https://www.dept.aueb.gr/el/node/34438")
 
 # University of Piraeus, Department of Maritime Studies (Study in Greece portal pages 1201 and 1202 and the programme's
 # 2025-2026 study guide, checked 2026-11-20). No 2027/28 call is open yet; earlier calls took applications in rounds until places were filled.

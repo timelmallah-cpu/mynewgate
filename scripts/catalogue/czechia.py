@@ -20,7 +20,7 @@ MSC = ("ماجستير", "Master's degree")
 BSC = ("بكالوريوس", "Bachelor's degree")
 
 # ---------- Master's ----------
-FIT_M = "https://fit.cvut.cz/en/applicants/admissions-procedure/master-study-program"
+FIT_M = "https://fit.cvut.cz/en/applicants/admissions-procedure/master-study-program/informatics"
 add(MA, "cs", "Informatics (Master's, in English)", "Czech Technical University in Prague (CTU)", "Prague", MSC,
     ("سنتان حسب بوابة Studyportals (للتحقق)", "2 years per Studyportals (to verify)"),
     ("64,000 كرونة تشيكية للفصل الدراسي", "CZK 64,000 per semester"),

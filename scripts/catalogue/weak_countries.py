@@ -44,7 +44,7 @@ ba("hr", "dent", "Dental Medicine (in English)", "University of Rijeka, Faculty 
     "Only 12 places; an on-site entrance exam and an online psychomotor test; at least two years each of Biology, Chemistry and Physics at secondary school"),
    ("التقديم على البوابة الوطنية postani-student.hr وإرسال الأوراق بالبريد إلى الكلية (لا يُقبل البريد الإلكتروني)",
     "Apply on the national portal postani-student.hr and post the documents to the faculty (email is not accepted)"),
-   "https://fdmri.uniri.hr/en/?p=1333", "https://fdmri.uniri.hr/wp-content/uploads/2026/02/Call_for_Applications-2026-2027.pdf")
+   "https://fdmri.uniri.hr/en/admission/call-for-applications/", "https://fdmri.uniri.hr/wp-content/uploads/2026/02/Call_for_Applications-2026-2027.pdf")
 
 # ---------- Malta: University of Malta ----------
 UM = "University of Malta (UM), Faculty of ICT"

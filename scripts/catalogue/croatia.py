@@ -17,7 +17,7 @@ def add(lst, field, name, uni, city, deg, dur, fee, adm, dl, en, other, how, liv
 MD = ("طب بشري (دكتور في الطب، دراسة متكاملة)", "Medicine (Doctor of Medicine, integrated study)")
 RECOG = ("يجب الاعتراف بشهادة الثانوية الأجنبية في كرواتيا عن طريق منصة Postani student ووكالة العلوم والتعليم العالي (AZVO) قبل القيد", "Your foreign school certificate must be recognised in Croatia through the Postani student platform and the Agency for Science and Higher Education (AZVO) before enrolment")
 
-ZG = "https://mse.mef.unizg.hr/admission-requirements/"
+ZG = "https://mse.mef.unizg.hr/admission/admission-requirements/"
 add(BA, "med", "Medical Studies in English", "University of Zagreb School of Medicine", "Zagreb", MD, MED6,
     ("12,000 يورو سنوياً إذا دُفعت مرة واحدة، أو 12,200 يورو على قسطين", "€12,000 per year if paid at once, or €12,200 in two instalments"),
     ("عرض القبول المشروط يتأكد بدفع أول قسط 2,500 يورو", "The conditional offer is confirmed by paying a first instalment of €2,500"),

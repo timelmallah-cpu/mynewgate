@@ -22,7 +22,7 @@ add(BA, "med", "Medicine (in English)", "Medical University of Sofia", "Sofia", 
     NP, ("مواعيد امتحانات القبول لعام 2027/2028 لم تُنشر بعد في المصدر. بدأت الدراسة في 2026/2027 في أكتوبر؛ راجع صفحة القبول في الجامعة من أوائل 2027", "Entrance exam dates for 2027/2028 not yet published in the source. Teaching in 2026/2027 began in October; check the university's admissions page from early 2027"),
     ("امتحان إنجليزي ضمن القبول، وفيه سنة تحضيرية للإنجليزية لمن يحتاجها", "An English test is part of admission; there is a preparatory English year for those who need it"),
     ("امتحانات قبول في الأحياء والكيمياء بالإنجليزية لغير الأوروبيين (حسب مصادر غير رسمية، للتحقق)", "Entrance exams in Biology and Chemistry in English for non-EU applicants (per unofficial sources, to verify)"),
-    VISA, NP, NP, "https://mu-sofia.bg/en/admissions/", "https://mu-sofia.bg/en/admissions/")
+    VISA, NP, NP, "https://mu-sofia.bg/en/admission/admissions-of-foreign-citizen/", "https://mu-sofia.bg/en/admission/admissions-of-foreign-citizen/")
 add(BA, "med", "Medicine (in English)", "Medical University of Plovdiv", "Plovdiv", MD, MED6, NP, NP,
     ("لعام 2026/2027 كانت الامتحانات أونلاين في 15 أبريل و15 مايو 2026، وآخر موعد للتقديم 11 سبتمبر؛ مواعيد 2027/2028 غير منشورة بعد", "For 2026/2027 the online exams were on 15 April and 15 May 2026 and the application deadline was 11 September; 2027/2028 dates are not published yet"),
     ("امتحان إنجليزي ضمن امتحانات القبول", "English is part of the entrance exams"),

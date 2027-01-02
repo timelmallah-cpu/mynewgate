@@ -26,16 +26,16 @@ SI = "https://studyinfo.fi/konfo/en/"
 add("nurs", "Nursing", "Metropolia University of Applied Sciences", "Helsinki", BHC, NP,
     ("11,500 يورو سنوياً لغير الأوروبيين لمن يبدأ بعد 31 يوليو 2027", "€11,500 per year for non-EU/EEA students starting after 31 July 2027"),
     APPFEE, JOINT, NP, (FIN[0] + "؛ الجامعة تشترط إجادة الفنلندية أو السويدية للعمل في الرعاية الصحية", FIN[1] + "; the university says health care work requires sufficient Finnish or Swedish"),
-    HOW, "https://www.metropolia.fi/en/academics/bachelors-degrees/nursing", SI)
+    HOW, "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/nursing", SI)
 add("nurs", "Bilingual Degree Programme in Nursing", "Tampere University of Applied Sciences (TAMK)", "Tampere", BHC, NP, Y("12,000"),
     APPFEE, JOINT, NP, ("البرنامج ثنائي اللغة: الإنجليزية والفنلندية", "The programme is bilingual: English and Finnish"),
-    HOW, "https://www.tuni.fi/en/study-with-us/nursing", SI)
+    HOW, "https://www.tuni.fi/en/tamk/bachelors-degrees/bilingual-degree-programme-nursing", SI)
 add("nurs", "Bachelor of Health Care, Nursing", "Centria University of Applied Sciences", "Kokkola", BHC, D35, Y("9,500"),
     APPFEE, JOINT, NP, (FIN[0] + "؛ 15 مقعداً؛ القبول 100% عبر International UAS Exam", FIN[1] + "; 15 places; 100% of places through the International UAS Exam"),
     HOW, "https://net.centria.fi/en/koulutukset/bachelor-of-health-care-nursing-2/", SI)
 add("nurs", "Nursing", "Satakunta University of Applied Sciences (SAMK)", "Pori", BHC, ("3 سنوات و6 أشهر", "3 years 6 months"), Y("9,500"),
     APPFEE, NP, NP, (FIN[0] + "؛ 40 مقعداً؛ اختبار قبول أونلاين", FIN[1] + "; 40 places; online entrance exam"),
-    HOW, "https://www.samk.fi/en/study/nursing", SI)
+    HOW, "https://www.samk.fi/en/degree/nursing-bachelor-of-health-care/", SI)
 add("nurs", "Bachelor of Health Care, Nursing", "Diaconia University of Applied Sciences (Diak)", "Helsinki", BHC, NP, Y("10,500"),
     NP, ("قبول مستمر من 30 أكتوبر 2026 لدفعة أغسطس 2027", "Rolling admission from 30 October 2026 for the August 2027 start"), NP,
     (FIN[0] + "؛ القبول بنتيجة SAT ومقابلة أونلاين", FIN[1] + "; admission by SAT score and an online interview"),

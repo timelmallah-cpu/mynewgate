@@ -61,7 +61,7 @@ IMAT_OTHER = ("مقاعد منفصلة لغير الأوروبيين المقي�
 FLAT = ("الرسوم تعتمد على نظام الرسوم الثابتة (Flat Rate) حسب تصنيف بلد الجنسية؛ المبالغ في لائحة رسوم الجامعة", "Fees follow the Flat Rate brackets by country of citizenship; amounts are in the university's fee regulation")
 add(BA, "med", "Medicine and Surgery (Harvey course, in English)", "University of Pavia", "Pavia", ("ماجستير موحد في الطب والجراحة (LM-41)", "Single-cycle master's in Medicine and Surgery (LM-41)"), MED6, FLAT, NP, IMAT_DL,
     ("لا يشترط شهادة إنجليزي للتسجيل في IMAT؛ بعض الجامعات تطلب B2 عند التسجيل النهائي", "No English certificate needed to sit the IMAT; some universities ask for B2 at enrolment"), IMAT_OTHER,
-    "https://medicineandsurgeryharvey.cdl.unipv.it/en/node/124", "https://en.unipv.it/sites/sten/files/2026-05/Fla%20Rate%20brackets%20a.y.%202026-27.pdf")
+    "https://medicineandsurgeryharvey.cdl.unipv.it/en/enroll/admission-test", "https://en.unipv.it/sites/sten/files/2026-05/Fla%20Rate%20brackets%20a.y.%202026-27.pdf")
 add(BA, "med", "Medicine and Surgery (in English)", "University of Messina", "Messina", ("ماجستير موحد في الطب والجراحة (LM-41)", "Single-cycle master's in Medicine and Surgery (LM-41)"), MED6, FLAT, NP, IMAT_DL,
     ("لا يشترط شهادة إنجليزي للتسجيل في IMAT؛ بعض الجامعات تطلب B2 عند التسجيل النهائي", "No English certificate needed to sit the IMAT; some universities ask for B2 at enrolment"), IMAT_OTHER,
     "https://international.unime.it/study-us/english-taught-programmes/imat-test-info-page", "https://international.unime.it/study-us/english-taught-programmes/imat-test-info-page")

@@ -66,8 +66,8 @@ add(PHD, "eng", "Doctoral studies at KTH (employed doctoral students)", "KTH Roy
 add(PHD, "cs", "Doctoral positions at Lund University", "Lund University", "Lund", PHD_DEG, DUR4, FREE, NP, JOB, NP,
     ("طالب الدكتوراه المقبول على وظيفة منتظمة يُعيَّن موظفاً في الجامعة براتب ومزايا؛ الوظائف في كل التخصصات", "Students accepted for a regular doctoral position are employed by the university with salary and benefits; positions cover all fields"),
     ("قدّم من صفحة الوظائف فقط؛ الجامعة لا تقبل الطلبات بالإيميل", "Apply only through the vacancies page; applications by email are not accepted"),
-    "https://www.lunduniversity.lu.se/about-university/work-us/careers-lund-university/employment-doctoral-student",
-    "https://www.lunduniversity.lu.se/about-university/work-us/careers-lund-university/employment-doctoral-student", ("صفحة وظائف الدكتوراه", "Doctoral vacancies"))
+    "https://www.lunduniversity.lu.se/about-university/work-us/career-paths-lund-university/employment-doctoral-student",
+    "https://www.lunduniversity.lu.se/about-university/work-us/career-paths-lund-university/employment-doctoral-student", ("صفحة وظائف الدكتوراه", "Doctoral vacancies"))
 
 write("السويد", "Sweden", "sweden", MA, level="master")
 write("السويد", "Sweden", "sweden", PHD, level="doctorate")
