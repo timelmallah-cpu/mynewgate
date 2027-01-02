@@ -55,7 +55,7 @@ LSMU_HOW = ("نظام التقديم الأونلاين للجامعة", "Univer
 add(BA, "med", "Medicine", LSMU, "Kaunas", ("ماجستير العلوم الصحية - طبيب (برنامج متكامل)", "MSc in Health Sciences, Medical Doctor (integrated)"), MED6,
     ("12,800 يورو سنوياً للسنوات 1-3 و13,300 يورو للسنوات 4-6 (2026/2027)", "€12,800 per year for years I-III and €13,300 for years IV-VI (2026/2027)"),
     ("رسوم تسجيل 250 يورو بعد القبول، ودفعة مقدمة لغير الأوروبيين تساوي نصف الرسوم السنوية", "€250 registration fee after acceptance, and a non-EU deposit equal to half the yearly fee"),
-    ("30 يوليو (آخر موعد لدفعة 2026)، مع اختبار قبول أونلاين؛ موعد 2027 للتحقق", "30 July (the 2026 intake deadline), with an online entrance test; 2027 date to verify"), NP, NP, LSMU_HOW, "https://lsmu.lt/en/studies/medicine/", "https://lsmu.lt/en/admission/admission-process/")
+    ("30 يوليو (آخر موعد لدفعة 2026)، مع اختبار قبول أونلاين؛ موعد 2027 للتحقق", "30 July (the 2026 intake deadline), with an online entrance test; 2027 date to verify"), NP, NP, LSMU_HOW, "https://lsmu.lt/en/admission/integrated-studies/medicine/", "https://lsmu.lt/en/admission/admission-process/")
 add(MA, "ph", "Lifestyle Medicine", LSMU, "Kaunas", ("ماجستير العلوم الصحية", "Master in Health Sciences"), MSC2, ("5,641 يورو سنوياً (2026/2027)", "€5,641 per year (2026/2027)"),
     ("رسوم تسجيل 250 يورو بعد القبول، ودفعة مقدمة لغير الأوروبيين تساوي الرسوم السنوية كاملة", "€250 registration fee after acceptance, and a non-EU deposit equal to the full yearly fee"), NP, NP, NP, LSMU_HOW,
     "https://lsmu.lt/en/admission/tuition-fees/", "https://lsmu.lt/en/admission/admission-process/")

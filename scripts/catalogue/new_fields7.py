@@ -267,7 +267,7 @@ ma("hu", "sport", "MSc Sports Coaching", "Hungarian University of Sports Science
    ("بكالوريوس (أو في السنة الأخيرة منه) مع ساعات معتمدة في علوم الرياضة والصحة والتربية", "Bachelor's (or final year) with credits in sport, health and education sciences"),
    ("غير منشور في المصدر", "Not published in the source"), NP,
    ("التدريب الرياضي: كرة القدم وكرة اليد والكانو", "Sports coaching: football, handball and canoe sprint"),
-   ("التقديم أونلاين على apply.tf.hu", "Apply online on apply.tf.hu"), "https://apply.tf.hu/courses/course/17")
+   ("التقديم أونلاين على apply.tf.hu", "Apply online on apply.tf.hu"), "https://apply.tf.hu/courses/course/17-msc-sports-elite-coaching")
 
 # ======================= FOOD SCIENCE (master's) =======================
 ma("de", "food", "Food Science and Technology", "University of Hohenheim", "Stuttgart", MSC, S4,

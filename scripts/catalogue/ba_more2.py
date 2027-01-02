@@ -68,7 +68,7 @@ add("fi", "eng", "Energy Technology", "LUT University", "Lappeenranta", BSCT, Y3
     NP,
     ("هندسة الطاقة: الديناميكا الحرارية وميكانيكا الموائع وهندسة محطات الطاقة والطاقة النووية (الجامعة الوحيدة في فنلندا التي تدرّس أمان الطاقة النووية)", "Energy technology: thermodynamics, fluid mechanics, power plant and nuclear engineering (the only Finnish university teaching nuclear safety)"),
     ("التقديم أونلاين على نموذج جامعة LUT ورفع المستندات؛ كلما قدّمت أبكر كانت فرصة الأماكن أكبر", "Apply online on LUT's form and upload documents; earlier is better as places fill"),
-    "https://www.lut.fi/en/studies/tekniikka/bachelors-programme-energy-technology", "https://elut.lut.fi/en/node/732")
+    "https://www.lut.fi/en/studies/technology/bachelors-programmes-technology/bachelors-programme-energy-technology", "https://elut.lut.fi/en/node/732")
 
 # ---------------- Italy: University of Bologna
 BO_FEE = ("1,000 + 157.04 يورو سنوياً: رسوم ثابتة مخفضة لمواطني الدول خارج منظمة OECD إذا كان دخل الأسرة وأملاكها خارج إيطاليا فقط (2026/2027)؛ وغير ذلك حسب دخل الأسرة",
@@ -84,7 +84,7 @@ add("it", "pol", "International Studies", "University of Bologna", "Forlì", BA_
     ("قبول محدود العدد باختبار TOLC-E", "Restricted access with the TOLC-E test"), BO_DL,
     ("غير منشور في صفحة القسم (راجع دعوة البرنامج)", "Not on the department page (see the programme call)"),
     ("دراسات دولية بالإنجليزية في حرم فورلي", "International studies in English at the Forlì campus"),
-    BO_HOW, "https://dsps.unibo.it/en/teaching/degree")
+    BO_HOW, "https://dsps.unibo.it/en/study/degree")
 
 # ---------------- Italy: Politecnico di Torino (English track)
 PT_FEE = ("رسوم ثابتة لغير الأوروبيين المقيمين خارج إيطاليا حسب دولة الجنسية (الملحق 2): 761 يورو سنوياً للدول غير المذكورة في القائمة، والحد الأقصى 3,600 يورو (2026/2027)",

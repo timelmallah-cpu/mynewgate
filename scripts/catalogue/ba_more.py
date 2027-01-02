@@ -35,7 +35,7 @@ MU_FEE = ("3,500 يورو سنوياً (1,750 يورو كل فصل) حسب صف�
 MU_DL = ("لدفعة خريف 2027: من 1 نوفمبر 2026 حتى 15 مايو 2027؛ ومن يحتاج تأشيرة يقدّم قبل ذلك بشهر على الأقل", "Autumn 2027 intake: 1 November 2026 - 15 May 2027; visa-requiring applicants should apply at least a month earlier")
 MU_EN = ("مستوى B2، مثلاً IELTS Academic من 5.5 إلى 6.5 أو Duolingo 105، ولا يزيد عمر الشهادة عن سنتين", "B2, e.g. IELTS Academic 5.5-6.5 or Duolingo 105; the test must be under two years old")
 MU_HOW = ("التقديم أونلاين على نظام جامعة ماساريك، ورسوم الطلب 800 كرونة تشيكية", "Apply online in the Masaryk University system; application fee CZK 800")
-MU_SRC = "https://www.fss.muni.cz/en/faculty-of-social-studies/admissions/bachelors-studies"
+MU_SRC = "https://www.fss.muni.cz/en/faculty-of-social-studies/admissions-and-study-programs/bachelors-studies"
 add("cz", "pol", "International Relations and European Politics", "Masaryk University, Faculty of Social Studies", "Brno", BA_, Y3, MU_FEE,
     ("رسوم طلب 800 كرونة تشيكية", "CZK 800 application fee"), MU_DL, MU_EN,
     ("المرحلة الأولى: إثبات الإنجليزية والجواز وكشف درجات الثانوية وخطاب تعريفي (30 من 40 للتأهل)، ثم مقابلة أونلاين (30 من 40 للقبول)", "Round 1: proof of English, passport, school transcript and a cover letter (30 of 40 to go on), then an online interview (30 of 40 to be admitted)"),
@@ -81,7 +81,7 @@ add("lv", "eng", "Engineering Technology, Mechanics and Mechanical Engineering",
     ("دفعتان: سبتمبر ويناير؛ مواعيد دفعة سبتمبر 2027 لم تُنشر بعد في صفحة البرنامج", "Two intakes, September and January; September 2027 dates are not yet on the programme page"),
     ("IELTS 5.5 أو TOEFL iBT 72 أو PTE 59 أو كامبريدج B2 First، أو ما يثبت أن دراستك السابقة كلها بالإنجليزية", "IELTS 5.5, TOEFL iBT 72, PTE 59 or Cambridge B2 First, or proof that all your previous education was in English"),
     ("شهادة ثانوية بنتائج جيدة خاصة في الرياضيات والفيزياء، وتوصية واحدة على الأقل، وخطاب دافع، ومقابلة أونلاين، واختبار رياضيات أونلاين (10 أسئلة)", "A school certificate with good results, especially in mathematics and physics, at least one reference, a motivation letter, an online interview and a short online maths test (10 questions)"),
-    ("التقديم أونلاين على apply.rtu.lv", "Apply online at apply.rtu.lv"), "https://apply.rtu.lv/courses/course/9")
+    ("التقديم أونلاين على apply.rtu.lv", "Apply online at apply.rtu.lv"), "https://apply.rtu.lv/courses/course/9-bsc-engineering-technology-mechanics-and-mechanical-engineering")
 add("lv", "eng", "Biotechnology and Bioengineering (with Riga Technical University)", "University of Latvia", "Riga", BSC, Y3,
     ("4,200 يورو سنوياً", "€4,200 a year"),
     ("رسوم طلب 170 يورو غير مستردة، وعربون 500 يورو لغير الأوروبيين يُدفع مع رسوم السنة كاملة عند الوصول", "€170 non-refundable application fee; non-EU students pay a €500 deposit together with the full year's fee on arrival"),

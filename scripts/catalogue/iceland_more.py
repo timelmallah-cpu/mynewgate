@@ -64,7 +64,7 @@ add(MA, "psych", "Psychology (research MS)", UNAK, "Akureyri", MS, Y2, UNAK_FEE,
     ("1 أبريل لغير الأوروبيين؛ لدفعة 2027 يُتوقع 1 أبريل 2027 (للتحقق)", "1 April for non-EU applicants; 1 April 2027 expected for 2027 (to verify)"), UNAK_EN,
     ("ماجستير بحثي بالإنجليزية بالكامل؛ الخطوة الأولى قبل التقديم هي إيجاد مشرف من قسم علم النفس يقبل الإشراف على مشروعك، ثم توافق لجنة الدراسة على المقترح. يشترط بكالوريوس بتقدير جيد جداً (7.25)",
      "A research master's taught entirely in English; before applying you must find a supervisor in the psychology department who agrees to guide your project, then the study committee approves the proposal. Requires a bachelor's degree with a first-class grade (7.25)"),
-    UNAK_HOW, NP, NP, "https://www.unak.is/english/moya/page/handbook-of-graduate-studies-in-psychology-at-the-university-of-akureyri", UNAK_FEES)
+    UNAK_HOW, NP, NP, "https://www.unak.is/english/university/schools-and-faculties/school-of-humanities-and-social-sciences/faculty-of-psychology/handbook-of-graduate-studies-in-psychology-at-the-university-of-akureyri", UNAK_FEES)
 add(MA, "law", "Polar Law", UNAK, "Akureyri", MAD, Y2, UNAK_FEE,
     ("رسوم معالجة 50 يورو لغير الأوروبيين غير مستردة، ورسوم التسجيل السنوية تُدفع حتى 15 يونيو من تأكيد القبول", "Non-refundable €50 processing fee for non-EEA applicants; the annual registration fee is due by 15 June after admission"),
     ("1 مارس لغير الأوروبيين حسب صفحة التقديم؛ التقديم مغلق الآن وبوابة التقديم يُتوقع فتحها ربيع 2027 (للتحقق)", "1 March for non-EU applicants per the application page; applications are closed now and the portal is expected to open in spring 2027 (to verify)"),

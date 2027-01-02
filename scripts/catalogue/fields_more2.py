@@ -150,7 +150,7 @@ ma("ee", "law", "Information Technology Law (MA)", "University of Tartu", "Tartu
    ("غير منشور في المصدر لدفعة 2027", "Not published in the source for 2027"), NP,
    ("قانون تقنية المعلومات في سنة؛ يشترط بكالوريوس قانون 4 سنوات (240 ساعة)", "IT law in one year; requires a 4-year (240 ECTS) law bachelor's"),
    ("التقديم على DreamApply، ثم تصريح الإقامة من سفارة إستونيا", "Apply on DreamApply, then the residence permit via an Estonian embassy"),
-   "https://estonia.dreamapply.com/courses/course/361-ma-information-technology-law")
+   "https://estonia.dreamapply.com/en_GB/courses/course/361-ma-information-technology-law")
 
 # ---- Education ----
 ma("fi", "edu", "Master's Programme in Changing Education", "University of Helsinki", "Helsinki", ("ماجستير الآداب في التربية (MA)", "Master of Arts in Education (MA)"), Y2,
@@ -189,7 +189,7 @@ ba("lt", "arch", "Architecture (integrated studies)", "VILNIUS TECH", "Vilnius",
    ("15 يونيو لغير الأوروبيين (للتحقق لدفعة 2027)", "15 June for non-EU applicants (to verify for 2027)"), NP,
    ("يُطلب 60% على الأقل في الرياضيات ومادة علمية والإنجليزية في شهادة الثانوية", "At least 60% in mathematics, a science subject and English in the school certificate"),
    ("التقديم على نظام القبول الإلكتروني للجامعة لغير الأوروبيين، ثم الفاتورة قبل بدء إجراءات التأشيرة", "Apply in the university's online system for non-EU applicants, then the invoice before the visa procedure"),
-   "https://vilniustech.lt/for-international-students/admission-20262027-------scholarships/tuition-and-other-fees/9603",
+   "https://vilniustech.lt/en/international-students/full-time-students/tuition-and-other-fees/",
    "https://vilniustech.lt/for-international-students/programmes-in-english-20262027/undergraduate-studies-/architecture/50786")
 ba("pl", "arch", "Architecture (first-cycle, in English)", "Warsaw University of Technology, Faculty of Architecture", "Warsaw",
    ("بكالوريوس عمارة", "Bachelor's in Architecture"), ("4 سنوات (8 فصول)", "4 years (8 semesters)"),

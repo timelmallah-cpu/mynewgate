@@ -112,7 +112,7 @@ add(PHD, "bus", "Aalto Doctoral Programme in Business, Economics and Finance (BI
     ("اختبار اللغة يجب أن يكون قبل 5 يناير 2027", "Language test must be taken by 5 January 2027"),
     ("يتطلب GMAT أو GRE قبل 5 يناير 2027. " + SUPER[0], "Requires GMAT or GRE taken by 5 January 2027. " + SUPER[1]),
     ("طلب عبر Studyinfo", "Application through Studyinfo"),
-    "https://www.aalto.fi/en/study-options/doctoral-programme-in-business-economics-and-finance", STUDYINFO)
+    "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance", STUDYINFO)
 add(PHD, "eng", "Aalto Doctoral Programme in Engineering (ENG)", AA, "Espoo", PHD_DEG, DUR4C, FREE, NP,
     ("4 فترات تقديم في السنة؛ مواعيد 2027 غير منشورة في المصدر", "Four application periods a year; 2027 dates not published in the source"), NP, SUPER,
     ("طلب حسب تعليمات برنامج الدكتوراه", "Apply following the doctoral programme's instructions"),
@@ -132,7 +132,7 @@ add(PHD, "ph", "Doctoral Programme in Health Sciences (DPHS)", TAU, "Tampere", P
 add(PHD, "bus", "Doctoral degree programme in economics and business administration", OU, "Oulu", PHD_DEG, DUR4C, FREE, NP,
     ("فترتان كل سنة: من 1 يناير حتى 30 أبريل، ومن 1 يوليو حتى 31 أكتوبر", "Two periods every year: 1 January - 30 April and 1 July - 31 October"), NP, SUPER,
     ("طلب حق الدراسة عبر Studyinfo.fi (ابحث عن UniOGS)", "Apply for the study right on Studyinfo.fi (search for UniOGS)"),
-    "https://www.oulu.fi/en/doctoral-programme-business-and-economics", "https://www.oulu.fi/en/research/graduate-school/admissions")
+    "https://www.oulu.fi/en/university/faculties-and-units/oulu-business-school/doctoral-programme-economics-and-business-administration", "https://www.oulu.fi/en/research/graduate-school/admissions")
 
 write("فنلندا", "Finland", "finland", MA, level="master")
 write("فنلندا", "Finland", "finland", PHD, level="doctorate")

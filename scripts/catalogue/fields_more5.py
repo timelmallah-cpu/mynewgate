@@ -31,7 +31,7 @@ ba("lt", "sw", "Social Work and Human Rights", "Mykolas Romeris University (MRU)
    ("مستوى B2: IELTS 5.5 إلى 6.5 أو TOEFL iBT 72 إلى 94", "B2: IELTS 5.5-6.5 or TOEFL iBT 72-94"),
    ("العمل الاجتماعي وحقوق الإنسان بالإنجليزية في فيلنيوس؛ الدراسة تبدأ 1 سبتمبر", "Social work and human rights taught in English in Vilnius; studies start on 1 September"),
    ("التقديم على apply.mruni.eu ودفع رسوم الطلب، ثم دفع رسوم السنة الأولى وتوقيع العقد وتصريح الإقامة المؤقتة", "Apply on apply.mruni.eu and pay the application fee, then the first-year tuition, the contract and the temporary residence permit"),
-   "https://apply.mruni.eu/courses/course/8")
+   "https://apply.mruni.eu/courses/course/8-bachelor-social-work-and-human-rights")
 
 ba("lt", "sw", "Social Work (Social Work in Community / Social Work in Health Care)", "Klaipeda University", "Klaipeda", ("بكالوريوس العلوم الاجتماعية", "Bachelor of Social Sciences"),
    ("3.5 سنوات (210 ساعات معتمدة)", "3.5 years (210 credits)"),
@@ -58,7 +58,7 @@ ba("lt", "ph", "Public Health BSc", "Klaipeda University", "Klaipeda", ("بكا�
    KU_ADM, KU_DL, KU_EN,
    ("الصحة العامة: الإحصاء الحيوي وتعزيز الصحة وإدارتها والوبائيات والوقاية من الأمراض", "Public health: biostatistics, health promotion and management, epidemiology and disease prevention"),
    KU_HOW,
-   "https://apply.ku.lt/courses/course/328")
+   "https://apply.ku.lt/courses/course/328-bsc-public-health")
 
 C = {"hu": ("المجر", "hungary"), "lt": ("ليتوانيا", "lithuania")}
 

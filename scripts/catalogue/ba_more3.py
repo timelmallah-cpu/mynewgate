@@ -146,7 +146,7 @@ IS_DL = ("المرحلة الأولى 4 يناير - 5 فبراير 2027 (امت
          "1st call 4 January - 5 February 2027 (maths exam 19 February 2027); 2nd call 5 April - 21 May 2027 without exams")
 IS_EN = ("مستوى B2 على الأقل (لا يُطلب من الدول الناطقة بالإنجليزية أو البرتغالية)", "At least B2 (not required from English- or Portuguese-speaking countries)")
 IS_HOW = ("التقديم أونلاين على بوابة ISEG مع خطاب دافع (صفحة واحدة) وسيرة ذاتية وإقرار الأهلية ورسوم 60 يورو", "Apply online on ISEG's portal with a one-page motivation letter, CV, eligibility declaration and the €60 fee")
-IS_SRC = "https://www.iseg.ulisboa.pt/secretaria/en/?p=56"
+IS_SRC = "https://www.iseg.ulisboa.pt/secretaria/en/applications/crediting/international-students/"
 for field, name, seats, url, other in [
     ("econ", "Economics (English)", "10", "https://www.iseg.ulisboa.pt/study/undergraduate/economics/", ("الاقتصاد بالكامل بالإنجليزية", "Economics fully in English")),
     ("bus", "Management (English)", "10", "https://www.iseg.ulisboa.pt/study/undergraduate/management/", ("الإدارة بالكامل بالإنجليزية", "Management fully in English")),

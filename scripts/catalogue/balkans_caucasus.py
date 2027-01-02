@@ -61,7 +61,7 @@ add(RS, "dent", "Dental Medicine (Integrated Studies in English)", "University o
     ("7,000 يورو سنوياً", "€7,000 a year"), ("13 مقعداً؛ رسوم طلب 55 يورو", "13 places; €55 application fee"), NS_DL,
     ("الدراسة بالإنجليزية؛ مستوى الإنجليزية المطلوب حسب إعلان الكلية (للتحقق)", "Taught in English; required English level per the faculty's call (to verify)"),
     ("امتحان قبول أونلاين", "Online entrance exam"), ("التقديم حسب صفحة القبول في كلية الطب بنوفي ساد", "Apply per the Novi Sad Faculty of Medicine admission page"), NP, NP, NS_SRC, NS_SRC)
-KG_SRC = "https://www.medf.kg.ac.rs/iasm/enrollment/3-IASM%202026%20(en).pdf"
+KG_SRC = "https://www.medf.kg.ac.rs/iasm/enrollment/2-IASM%202026%20(en).pdf"
 add(RS, "med", "Medicine (Integrated Academic Studies in English)", "University of Kragujevac", "Kragujevac", MD, Y6,
     ("6,000 يورو سنوياً للأجانب (إعلان القبول 2026/2027 يذكر 6,000 يورو والقسط الأول عند التسجيل، ولا يحدد أنها سنوية، للتحقق)", "€6,000 a year for foreign students (the 2026/2027 call gives €6,000 with a first instalment at enrolment and does not say it is per year, to verify)"), ("رسوم امتحان 100 يورو", "€100 exam fee"),
     ("في 2026 كانت الفترة الثالثة: الأوراق من 7 إلى 11 سبتمبر والامتحان 16 سبتمبر؛ مواعيد 2027 لم تُنشر بعد", "In 2026 the third period took documents from 7 to 11 September 2026 with the exam on 16 September 2026; 2027 dates are not out yet"),
@@ -147,7 +147,7 @@ add(MK, "law", "International Law and International Relations (English)", "Goce 
     ("1,000 يورو سنوياً", "€1,000 a year"), NP,
     ("مواعيد 2027 لم تُنشر بعد؛ راجع إعلان التسجيل", "2027 dates are not out yet; see the enrolment call"), NP,
     ("معادلة شهادة الثانوية من وزارة التعليم", "Nostrification of the secondary certificate by the Ministry of Education"),
-    ("حسب إعلان التسجيل في موقع الجامعة", "Per the enrolment call on the university website"), NP, NP, "https://www.ugd.edu.mk/?p=12928", UGD_CALL)
+    ("حسب إعلان التسجيل في موقع الجامعة", "Per the enrolment call on the university website"), NP, NP, "https://www.ugd.edu.mk/en/faculty-of-law-international-law-and-international-relations/", UGD_CALL)
 write("مقدونيا الشمالية", "North Macedonia", "north-macedonia", MK, level="bachelor")
 
 # ============ Bosnia and Herzegovina (University of Sarajevo; University of East Sarajevo in Foča: public) ============

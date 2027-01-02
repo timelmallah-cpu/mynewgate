@@ -141,7 +141,7 @@ add("med", "General Medicine (MD)", PTE, "Pécs", MD, MED,
     ("رسوم امتحان القبول 250 دولار إذا أُجري في بيتش", "Entrance exam fee $250 if taken in Pécs"), NP, NP,
     ("180 مقعداً في برنامج الطب بالإنجليزية؛ معتمد من الاتحاد العالمي للتعليم الطبي (WFME)", "180 places in the English Medicine programme; accredited under WFME criteria"),
     ("التقديم الإلكتروني على موقع القبول في كلية الطب", "Online on the medical school admissions site"), NP, NP,
-    "https://admissions.medschool.pte.hu/en/menupont/65", "https://admissions.medschool.pte.hu/en/menupont/77")
+    "https://admissions.medschool.pte.hu/tuition-fees-and-costs", "https://admissions.medschool.pte.hu/en/menupont/77")
 
 # ---------- Dentistry and Pharmacy in English, added 2026-11-15 ----------
 DMD = ("طبيب أسنان (DMD) - برنامج متكامل", "Doctor of Dental Medicine (DMD) - integrated programme")
@@ -162,7 +162,7 @@ add("dent", "Dentistry (DMD)", DEB, "Debrecen", DMD, S10, USDY("15,770", "17,500
     DEB_HOW, LIV_DEB, NP, "https://edu.unideb.hu/p/dentistry-full-time-graduate-program", DEB_APPLY)
 add("pharm", "Pharmacy (PharmD)", DEB, "Debrecen", PHD_, S10, USDY("7,210", "8,000"), DEB_ADM, DEB_DL, DEB_EN,
     ("امتحان كتابي وشفوي في الأحياء والفيزياء أو الكيمياء، أو إتمام الدورة الطبية التأسيسية في الجامعة؛ البرامج تحت 10,000 دولار تُدفع رسوم سنة كاملة وتأمين قبل أوراق التأشيرة", "Written and oral exam in Biology and Physics or Chemistry, or completing the university's Basic Medicine Course; for programmes under $10,000 the full year's fee and a deposit are paid before the visa documents"),
-    DEB_HOW, LIV_DEB, NP, "https://edu.unideb.hu/page.php?id=52", DEB_APPLY)
+    DEB_HOW, LIV_DEB, NP, "https://edu.unideb.hu/p/pharmacy-full-time-graduate-program", DEB_APPLY)
 add("dent", "Dental Medicine (DMD)", SZ, "Szeged", DMD, S10, SEM("8,000"), NP, NP, NP, ("من جدول رسوم الجامعة الدولي 2026/2027", "From the university's 2026/2027 international fee table"), NP, NP, NP, SZ_FEES, SZ_FEES)
 add("pharm", "Pharmacy (PharmD)", SZ, "Szeged", PHD_, S10, SEM("5,420"), NP, NP, NP, ("من جدول رسوم الجامعة الدولي 2026/2027", "From the university's 2026/2027 international fee table"), NP, NP, NP, SZ_FEES, SZ_FEES)
 add("dent", "Dentistry in English", PTE, "Pécs", DMD, S10,

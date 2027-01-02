@@ -74,7 +74,7 @@ add("ds", "Econometrics and Operations Research", UM, "Maastricht", ("فئة ه�
 # ---------- Erasmus University Rotterdam ----------
 EUR = "Erasmus University Rotterdam"
 add("bus", "International Business Administration (IBA)", EUR, "Rotterdam", Y("15,200"), ("15 يناير 2027 (750 مقعداً مع إجراءات اختيار)", "15 January 2027 (750 places with selection)"), NP,
-    ("تقدمه كلية روتردام للإدارة (RSM)", "Offered by Rotterdam School of Management (RSM)"), "https://www.rsm.nl/bachelor/international-business-administration")
+    ("تقدمه كلية روتردام للإدارة (RSM)", "Offered by Rotterdam School of Management (RSM)"), "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/")
 for f, n in [("bus", "International Bachelor Economics and Business Economics (IBEB)"), ("ds", "Econometrics and Operations Research")]:
     add(f, n, EUR, "Rotterdam", Y("14,700", chk=" (الرسم العام لبكالوريوس الجامعة)"), NP, NP,
         ("لا توجد ترتيبات انتقالية للطلاب الجدد في 2027-2028", "No transitional arrangement for new students in 2027-2028"),

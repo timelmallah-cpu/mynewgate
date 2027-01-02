@@ -66,7 +66,7 @@ add("med", "Medicine (MD)", "Medical University of Lodz", "Łódź", MD, MED,
 add("med", "Medicine, 6-year MD Program", "Poznan University of Medical Sciences", "Poznań", MD, MED,
     ("الرسوم على موقع مركز التعليم الطبي بالإنجليزية (لم نطّلع على رقم 2026/2027)", "Fees are on the Center for Medical Education in English website (we have not read the 2026/2027 figure)"),
     NP, NP, NP, ("أول جامعة حكومية في بولندا قدّمت دراسة كاملة بالإنجليزية؛ كل المدفوعات بالزلوتي", "The first public university in Poland to offer full-time studies in English; all payments in PLN"), IRK,
-    "https://pums.ump.edu.pl/programs/adv-md-program/admission/", "https://pums.ump.edu.pl/programs/adv-md-program/admission/")
+    "https://pums.edu.pl/admissions/medicine-program/admission-requirements/", "https://pums.edu.pl/admissions/medicine-program/admission-requirements/")
 add("med", "Medicine (MD)", "Medical University of Lublin", "Lublin", MD, MED,
     ("الرسوم في جدول الدفع للمقبولين منذ 2026/2027 على صفحة رسوم الطب (لم نطّلع على الرقم)", "Fees are in the payment schedule for students admitted from 2026/2027 on the medicine fees page (we have not read the figure)"),
     NP, NP, NP, ("برنامج 6 سنوات و360 ساعة معتمدة بالإنجليزية", "6-year, 360-credit programme in English"), IRK,

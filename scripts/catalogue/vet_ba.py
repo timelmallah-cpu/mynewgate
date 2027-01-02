@@ -86,7 +86,7 @@ add("pl", "Veterinary Medicine (DVM, in English)", "Wrocław University of Envir
     ("مستوى B2 (IELTS أو TOEFL أو Cambridge B2 First أو أعلى)", "B2 level (IELTS, TOEFL, or Cambridge B2 First or higher)"),
     ("مرحلتان: مراجعة الشهادات مع التركيز على درجات الأحياء والكيمياء والإنجليزية، ثم مقابلة أونلاين؛ معتمد من EAEVE", "Two stages: review of certificates focusing on Biology, Chemistry and English grades, then an online interview; EAEVE-accredited"),
     ("التقديم الإلكتروني على apply.upwr.edu.pl", "Online at apply.upwr.edu.pl"),
-    "https://apply.upwr.edu.pl/en_US/courses/course/209-dvm-veterinary-medicine")
+    "https://apply.upwr.edu.pl/en_GB/courses/course/209-dvm-veterinary-medicine")
 add("pl", "Veterinary Medicine (in English)", "University of Life Sciences in Lublin", "Lublin", S11,
     ("8,000 يورو سنوياً (4,000 يورو كل فصل دراسي)", "€8,000 a year (€4,000 each semester)"),
     ("رسوم قبول 20 يورو", "€20 admission fee"),
@@ -105,7 +105,7 @@ add("pl", "Veterinary Medicine (long-cycle, in English)", "Warsaw University of 
     ("شهادة إنجليزية بمستوى B2 أو أعلى", "English certificate at B2 level or higher"),
     ("امتحان قبول (معلومات عامة وتفكير منطقي)؛ 10 مقاعد في المرحلة الأولى؛ الشهادة الثانوية الأجنبية تحتاج معادلة أو تصديقاً/أبوستيل", "Entrance exam (general knowledge and logical thinking); 10 places in phase 1; a foreign school certificate needs recognition or legalisation/apostille"),
     ("التسجيل في نظام IRK للجامعة", "Registration in the university's IRK system"),
-    "https://www.sggw.edu.pl/en/?p=17586", "https://www.sggw.edu.pl/en/recruitment/recruitment-calendar-bachelors-degree")
+    "https://www.sggw.edu.pl/en/studies/study-fees/", "https://www.sggw.edu.pl/en/recruitment/recruitment-calendar-bachelors-degree")
 add("pl", "Veterinary Medicine (English-taught Program)", "University of Warmia and Mazury in Olsztyn", "Olsztyn", CHK("11 فصلاً دراسياً (5.5 سنوات)", "11 semesters (5.5 years)"),
     ("الرسوم غير منشورة في صفحة مواعيد القبول التي اطلعنا عليها؛ تُدفع رسوم الفصل الأول عند تأكيد الالتحاق", "Fee not published on the admission schedule we read; the first semester's fee is paid on confirming the place"),
     NP,
